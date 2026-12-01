@@ -1,0 +1,155 @@
+No.	Topic	Test	Status	Pre-specification document	Data	Main result	Outcome
+1	Skeleton	Height: recessive dysplasia genes vs matched controls (z²)	exploratory	–	Genebass pLoF	Z_perm +7.1 (vs genes without Mendelian disease), +10.0 (vs recessive nonskeletal genes); synonymous −1.2	met
+2	Skeleton	Sitting height	exploratory	–	Genebass	Z_perm +3.9/+5.4	met
+3	Skeleton	Heel bone mineral density (eBMD)	exploratory	–	Genebass	Z_perm +1.5 to +2.8; strictly recessive subset not significant	not met
+4	Skeleton	Osteoarthritis, osteoporosis, fracture	exploratory	–	Genebass		not met
+5	Skeleton	Alkaline phosphatase	exploratory	–	Genebass	synonymous variants also enriched	not met (discarded)
+6	Skeleton	Skeletal organ specificity (recessive nonskeletal and recessive skeletal-syndromic genes null)	exploratory	–	Genebass	OR 1.8, P 0.002	met
+7	Skeleton	Matrix vs cilium and lysosome genes	exploratory	–	Genebass	adjusted OR 4.4, P 7 × 10⁻⁴	met
+8	Mechanism	Kacser-Burns: enzyme vs nonenzyme genes	exploratory	–	Genebass		not met
+9	Dose	Dose curve using the AstraZeneca recessive model	exploratory	–	AstraZeneca PheWAS	dominated by hypomorphic homozygotes	not met
+10	organ-matched enrichment	organ-matched enrichment, 1,972 organ-assigned recessive genes (z²)	exploratory	–	Genebass, 31 traits	Z_perm 10.4 pLoF, 11.1 missense; synonymous 2.6	met
+11	Selection	Constraint of skeletal dysplasia genes (s_het)	exploratory	–	GeneBayes	P 6 × 10⁻⁴	met
+12	Selection	Constraint, generalized	exploratory	–	GeneBayes	follows general dosage sensitivity	descriptive
+13	Skeleton	IGF-1: local rather than systemic effect	exploratory	–	Genebass	median in the opposite direction	met
+14	Skeleton	Leg share of the height effect	exploratory	–	Genebass	Nosology genes with a height association (27) vs other height genes (256): 0.64 vs 0.57, P 0.016; recessive dysplasia genes only (15): P 0.093 (corrected; the previous version assigned P 0.016 to the 15 genes)	met
+15	Skeleton	Matrix rule outside the nosology	exploratory	–	Genebass	OR 2.6, P 0.005	met
+16	Skeleton	Time split: newly described dysplasia genes	exploratory	–	Genebass	adjusted P 0.08, weak AUC	not met
+17	Mouse	Heterozygous mice (IMPC)	exploratory	–	IMPC	group null; direction ρ 0.28, P 0.04	descriptive
+18	Ancestry	Non-European ancestries (AstraZeneca)	exploratory	–	AstraZeneca PheWAS	7 of 9 pairs, P 0.09	not met (power)
+19	organ-matched enrichment	Robustness of the organ-matched enrichment (12 variants)	exploratory	–	Genebass	all P ≤ 0.04	met
+20	Cell-type specificity	Mechanism: secreted vs catabolic classes across organs	pre-specified	PRAEREG_mechanismus.md	Genebass	P 0.31	not met
+21	Cell-type specificity	W1, Gene Ontology main product	pre-specified	PRAEREG_hauptprodukt.md	Genebass	P 0.008; missense 0.004	met
+22	Cell-type specificity	W2a, absolute expression	pre-specified	PRAEREG_hauptprodukt.md	Genebass	pLoF P 0.12	not met
+23	Cell-type specificity	W2b, organ-specific expression	pre-specified	PRAEREG_hauptprodukt.md	Genebass	P 0.007; missense 0.0001	met
+24	Cell-type specificity	W3, W1 and W2a	pre-specified	PRAEREG_hauptprodukt.md	Genebass	pLoF P 0.09	not met
+25	Replication	Height, GIANT exome chip	exploratory	–	exome chip	Z_perm +4.0, P 6 × 10⁻⁴	met
+26	Replication	Lipid organ-matched enrichment, GLGC	exploratory	–	GLGC	HDL P 4 × 10⁻⁴	met
+27	Replication	Height in G&H, FMS and exome chip (variant level)	exploratory	–	G&H, FMS, exome chip	Fisher P 7 × 10⁻⁶	met
+28	Replication	organ-matched enrichment, coding variants (variant level)	exploratory	–	FMS, exome chip	Z_perm +4.3/+5.0 (pLoF not met)	met
+29	Replication	main-product genes, coding variants (variant level)	exploratory	–	G&H, FMS, exome chip	W1 Fisher P 2 × 10⁻⁴ (pLoF not met)	met
+30	Replication	G&H gene burden: height, organ-matched enrichment, rule	exploratory	–	G&H	missense met; pLoF height P 0.04, others not significant	partly met
+31	Cell-type specificity	W4, cell type of the main product	pre-specified	PRAEREG_stufe9.md (A)	Genebass, HPA	P 0.010; missense 0.0001	met
+32	Population	Population-level summaries	pre-specified (descriptive); deviation: triglycerides, platelets, creatinine and white pair count added	PRAEREG_stufe9.md (B)	Genebass	18.6% carry a rare pLoF variant in a recessive dysplasia gene (corrected from 59%, which included common variants not in the burden tests); carriers in genes with a height association: 0.39% of the lower tail	descriptive
+33	Dominance	H1: h > 0 and < 0.5 (height)	pre-specified; deviation: restricted to height; β_het from Genebass with ≥ 5 carriers without quality flags	PRAEREG_stufe9.md (C)	literature, Genebass	median h 0.0117, P 0.0003	met
+34	Dominance	H2: h higher for main-product genes	pre-specified	PRAEREG_stufe9.md (C)	literature, Genebass	P 0.22	not met
+35	Dominance	H3: h correlated with s_het	pre-specified	PRAEREG_stufe9.md (C)	literature, Genebass	ρ 0.07, P 0.28	not met
+36	Direction	T10-1 to T10-5: directed, organ level	pre-specified	PRAEREG_vorzeichen.md	Genebass	Z_perm +3.0, P 0.002	met
+37	Direction	T10-4b: sign fraction against permutation	post hoc	–	Genebass	null 0.52–0.63, not 0.5	descriptive (methodological finding)
+38	Direction	T10-6: mixed pairs	pre-specified (descriptive)	PRAEREG_vorzeichen.md	Genebass	P 0.13	descriptive
+39	Direction	T10-7: gene-specific direction (primary)	pre-specified	PRAEREG_vorzeichen.md	Genebass	Z_perm +5.5, P 0.001; without top 25 genes Z_perm +4.0	met
+40	Direction	T10-8a: G&H gene burden, directed	pre-specified	PRAEREG_vorzeichen.md (addendum A)	G&H	mask A P 0.013, C P 0.005, D P 0.24	met
+41	Direction	T10-8b: variant level, directed	pre-specified	PRAEREG_vorzeichen.md (addendum B)	G&H, FMS, exome chip	coding Fisher P 0.0025; pLoF P 0.40	partly met
+42	Selection	Specificity predicts LOEUF	pre-specified	PRAEREG_gnomad.md	gnomAD, HPA	P 0.36	not met
+43	Selection	Specificity predicts s_het, pair-type specificity, observed/expected	pre-specified (secondary)	PRAEREG_gnomad.md	GeneBayes, gnomAD, HPA	P 0.12–0.29	not met
+44	Cell-type specificity	Direction × specificity, UKB	post hoc	–	Genebass	top tertile 0.68 vs bottom 0.51, P 0.0006 (recomputed in the public code; previously reported 0.0002)	met (exploratory)
+45	Cell-type specificity	Direction × specificity, G&H	pre-specified	PRAEREG_gnomad.md (addendum)	G&H	+0.16, P 0.12	not met (same direction)
+46	Mouse	Heterozygous mouse organ-matched enrichment	pre-specified; deviations: significance flag instead of assertion file, no viability stratification	PRAEREG_maus.md	IMPC	P 0.17 (homozygous control Z_perm +7.0)	not met
+47	Diagnoses	organ-matched enrichment on ICD-10 diagnoses, directed	pre-specified	PRAEREG_diagnosen.md	Genebass ICD-10	P 0.40	not met
+48	Yeast	Yeast organ-matched enrichment T16-1	pre-specified (batch control and conservative yeast h not pre-specified)	PRAEREG_hefe.md	Hoepfner et al.	Z_perm +64; other batch Z_perm +15.8	met
+49	Yeast	Yeast specificity rule T16-4	pre-specified	PRAEREG_hefe.md	Hoepfner et al.	wrong direction	not met
+50	Yeast	Yeast replication T16-R1	pre-specified	PRAEREG_hefe.md (addendum)	Hillenmeyer et al.	Z_perm +40; gene concordance ρ 0.32	met
+51	Dose	AlphaMissense T17-1	pre-specified	PRAEREG_alphamissense.md	G&H, FMS, exome chip	P 0.032 (control T17-3 not met)	partly met
+52	Dose	AlphaMissense T17-4, gene specific	pre-specified	PRAEREG_alphamissense.md (addendum)	Backman et al. (UKB)	Z_perm +4.0, P 0.002	met
+53	Replication	P2: cross-cohort consistency (UKB, G&H)	pre-specified	PRAEREG_stufe19.md	UKB, G&H	UKB–G&H ρ 0.09, P 0.014 (707 genes); the criterion (three cohort pairs) is not evaluable with one pair	not evaluable
+54	Yeast	P3: yeast-human gene level (UKB)	pre-specified	PRAEREG_stufe19.md	orthologs, UKB	Hoepfner ρ −0.04, P 0.77; Hillenmeyer ρ +0.03, P 0.29	not met
+55	Yeast	Yeast measurement-day control	pre-specified (permutation number and same-compound comparison not specified)	PRAEREG_hefe.md (addendum)	Hillenmeyer et al.	same day, other compound −0.001 (Z_perm 0.0); expected null	met (null as expected)
+56	Replication	F1: height enrichment, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen	pLoF vs pool P 0.052, vs AR_nonskel P 0.0002; coding both P 0.0002	not met (pLoF); met (coding)
+57	Replication	F2: organ-matched enrichment, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen	pLoF Z_perm +4.2, P 0.0005; coding Z_perm +6.1	met
+58	Replication	F3: main-product genes W1/W2b, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen	pLoF P 0.13/0.15; coding P 0.0014/0.0028	not met (pLoF); met (coding)
+59	Replication	F4: gene-specific direction, FinnGen (primary)	pre-specified	PRAEREG_finngen.md	FinnGen	pLoF Z_perm +2.7, P 0.007; coding Z_perm +3.3, P 0.001	met
+60	Replication	F5: recorded prediction, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen	pLoF Z_perm +1.4, P 0.087; coding Z_perm +1.9, P 0.029	not met (pLoF); met (coding)
+61	Replication	F6: cross-cohort consistency, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen, UKB, G&H	UKB–FinnGen ρ 0.02, P 0.44; FinnGen–G&H ρ −0.03, P 0.60	not met
+62	Replication	F7: growth-plate contrast, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen	pLoF 2 matrix genes; coding P 0.51	not testable (pLoF); not met (coding)
+63	Replication	F8: h for height, FinnGen	pre-specified	PRAEREG_finngen.md	FinnGen, literature	8 genes (< 10)	not testable
+64	Replication	B1: height enrichment, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan	pLoF 10 genes; coding P 0.0012/0.0002	not testable (pLoF); met (coding)
+65	Replication	B2: organ-matched enrichment, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan	pLoF Z_perm +0.9, P 0.18; coding Z_perm +4.6, P 0.0005	not met (pLoF); met (coding)
+66	Replication	B3: main-product genes W1/W2b, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan	pLoF W2b P 0.75 (W1 < 5 genes); coding P 0.016/0.20	not met
+67	Replication	B4: gene-specific direction, BioBank Japan (primary)	pre-specified	PRAEREG_bbj.md	BioBank Japan	pLoF Z_perm +1.8, P 0.035 (73 pairs); coding Z_perm −0.6, P 0.71	met (narrowly)
+68	Replication	B5: recorded prediction, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan	pLoF 67 pairs (< 100); coding Z_perm −1.6, P 0.94	not testable (pLoF); not met (coding)
+69	Replication	B6: cross-cohort consistency, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan, UKB, G&H	UKB–BBJ ρ 0.18, P 0.17; BBJ–G&H ρ −0.03, P 0.56	not met
+70	Replication	B7: growth-plate contrast, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan	pLoF 0 matrix genes; coding P 0.54	not testable (pLoF); not met (coding)
+71	Replication	B8: h for height, BioBank Japan	pre-specified	PRAEREG_bbj.md	BioBank Japan	trait scaling not documented as rank normalized	not testable
+72	Replication	X1: gene values FinnGen vs BioBank Japan	pre-specified	PRAEREG_bbj.md	FinnGen, BioBank Japan	pLoF ρ −0.68 (7 genes); coding ρ 0.01, P 0.41	not met
+73	Replication	X2: direction combined over FinnGen, BioBank Japan and G&H (Fisher)	pre-specified (second line)	PRAEREG_bbj.md	FinnGen, BioBank Japan, G&H	pLoF P 0.0021; coding P 0.0015	met
+74	Revision: test 1 as regression	Organ-matched enrichment, gene and trait fixed effects, pLoF	post hoc (requested by reviewers)	–	Genebass	δ +0.503 (95% CI 0.337 to 0.669), Wald P 3e-09, Z_perm +10.4, P_perm 0.001	reported
+75	Revision: test 1	Stratified permutation (N1s), pLoF	post hoc	–	Genebass	δ +0.503 (95% CI 0.337 to 0.669), Wald P 3e-09, Z_perm +8.7, P_perm 0.001	reported
+76	Revision: test 1	Effect-size outcome |z|/√n, stratified, pLoF	post hoc	–	Genebass	δ +0.013 (95% CI 0.009 to 0.016), Wald P 8e-10, Z_perm +6.9, P_perm 0.001	reported
+77	Revision: test 1	Missense / synonymous	post hoc	–	Genebass	δ +0.541 (95% CI 0.360 to 0.723), Wald P 5e-09, Z_perm +11.5, P_perm 0.001 / δ +0.088 (95% CI 0.007 to 0.169), Wald P 0.03, Z_perm +2.6, P_perm 0.008	reported
+78	Revision: test 2 as regression	Direction, gene and trait fixed effects, pLoF	post hoc	–	Genebass	γ +0.118 (95% CI 0.070 to 0.165), Wald P 1e-06, Z_perm +5.6, P_perm 0.001	reported
+79	Revision: test 2	Stratified permutation (N2s), pLoF	post hoc	–	Genebass	γ +0.118 (95% CI 0.070 to 0.165), Wald P 1e-06, Z_perm +4.9, P_perm 0.001	reported
+80	Revision: test 2	Within-trait permutation (N2w), 11 traits with both directions, pLoF	post hoc	–	Genebass	γ +0.262 (95% CI 0.162 to 0.361), Wald P 2e-07, Z_perm +4.8, P_perm 0.001	reported
+81	Revision: test 2	Synonymous, 11 traits, N2w	post hoc	–	Genebass	γ +0.033 (95% CI -0.046 to 0.112), Wald P 0.4, Z_perm +1.5, P_perm 0.067	reported
+82	Revision: test 2	Synonymous z as covariate, pLoF	post hoc	–	Genebass	γ +0.118 (95% CI 0.070 to 0.165), Wald P 1e-06, Z_perm +5.6, P_perm 0.001	reported
+83	Revision: test 2 per trait	Contrast, chol, pLoF	post hoc	–	Genebass	increase +0.93 (19 genes) vs decrease -0.35 (6); contrast +1.28, P 0.044	reported
+84	Revision: test 2 per trait	Contrast, ebmd, pLoF	post hoc	–	Genebass	increase +0.19 (25 genes) vs decrease +0.03 (140); contrast +0.16, P 0.261	reported
+85	Revision: test 2 per trait	Contrast, glucose, pLoF	post hoc	–	Genebass	increase +0.69 (8 genes) vs decrease -0.01 (97); contrast +0.71, P 0.025	reported
+86	Revision: test 2 per trait	Contrast, height, pLoF	post hoc	–	Genebass	increase +1.17 (16 genes) vs decrease -0.23 (456); contrast +1.40, P 0.000	reported
+87	Revision: test 2 per trait	Contrast, ldl, pLoF	post hoc	–	Genebass	increase +0.66 (19 genes) vs decrease -0.54 (6); contrast +1.20, P 0.046	reported
+88	Revision: test 2 per trait	Contrast, mcv, pLoF	post hoc	–	Genebass	increase -0.07 (15 genes) vs decrease -0.49 (19); contrast +0.42, P 0.240	reported
+89	Revision: test 2 per trait	Contrast, phosphate, pLoF	post hoc	–	Genebass	increase -0.99 (4 genes) vs decrease -0.77 (11); contrast -0.22, P 0.677	reported
+90	Revision: test 2 per trait	Contrast, plt, pLoF	post hoc	–	Genebass	increase +0.11 (9 genes) vs decrease -0.18 (138); contrast +0.29, P 0.286	reported
+91	Revision: test 2 per trait	Contrast, sitheight, pLoF	post hoc	–	Genebass	increase +0.57 (16 genes) vs decrease -0.16 (456); contrast +0.73, P 0.012	reported
+92	Revision: test 2 per trait	Contrast, urate, pLoF	post hoc	–	Genebass	increase +0.42 (10 genes) vs decrease -1.90 (7); contrast +2.32, P 0.037	reported
+93	Revision: test 2 per trait	Contrast, wbc, pLoF	post hoc	–	Genebass	increase +0.32 (17 genes) vs decrease -0.21 (95); contrast +0.53, P 0.048	reported
+94	Revision: test 2 per trait	Contrast, chol, synonymous	post hoc	–	Genebass	increase +0.21 (23 genes) vs decrease -0.40 (6); contrast +0.62, P 0.163	reported
+95	Revision: test 2 per trait	Contrast, ebmd, synonymous	post hoc	–	Genebass	increase -0.36 (25 genes) vs decrease -0.07 (150); contrast -0.29, P 0.898	reported
+96	Revision: test 2 per trait	Contrast, glucose, synonymous	post hoc	–	Genebass	increase +0.73 (9 genes) vs decrease -0.06 (101); contrast +0.79, P 0.014	reported
+97	Revision: test 2 per trait	Contrast, height, synonymous	post hoc	–	Genebass	increase +0.51 (17 genes) vs decrease -0.05 (480); contrast +0.56, P 0.024	reported
+98	Revision: test 2 per trait	Contrast, ldl, synonymous	post hoc	–	Genebass	increase +0.21 (23 genes) vs decrease -0.24 (6); contrast +0.45, P 0.251	reported
+99	Revision: test 2 per trait	Contrast, mcv, synonymous	post hoc	–	Genebass	increase -0.10 (15 genes) vs decrease +0.50 (21); contrast -0.59, P 0.948	reported
+100	Revision: test 2 per trait	Contrast, phosphate, synonymous	post hoc	–	Genebass	increase +0.55 (4 genes) vs decrease -0.56 (11); contrast +1.11, P 0.095	reported
+101	Revision: test 2 per trait	Contrast, plt, synonymous	post hoc	–	Genebass	increase -0.16 (9 genes) vs decrease +0.05 (148); contrast -0.21, P 0.710	reported
+102	Revision: test 2 per trait	Contrast, sitheight, synonymous	post hoc	–	Genebass	increase +0.29 (17 genes) vs decrease -0.01 (480); contrast +0.31, P 0.130	reported
+103	Revision: test 2 per trait	Contrast, urate, synonymous	post hoc	–	Genebass	increase -0.79 (10 genes) vs decrease -1.11 (7); contrast +0.33, P 0.317	reported
+104	Revision: test 2 per trait	Contrast, wbc, synonymous	post hoc	–	Genebass	increase +0.51 (18 genes) vs decrease -0.06 (100); contrast +0.58, P 0.010	reported
+105	Revision: test 1 per organ	blood, plof, all traits	post hoc	–	Genebass	δ +0.598 (95% CI 0.046 to 1.150), Z_perm +4.2, P 0.002; 197 genes	reported
+106	Revision: test 1 per organ	immune, plof, all traits	post hoc	–	Genebass	δ +0.649 (95% CI 0.334 to 0.964), Z_perm +4.5, P 0.001; 261 genes	reported
+107	Revision: test 1 per organ	kidney, plof, all traits	post hoc	–	Genebass	δ +0.667 (95% CI -0.083 to 1.417), Z_perm +3.8, P 0.005; 80 genes	reported
+108	Revision: test 1 per organ	liver, plof, all traits	post hoc	–	Genebass	δ +0.921 (95% CI -0.016 to 1.858), Z_perm +4.3, P 0.001; 38 genes	reported
+109	Revision: test 1 per organ	lipids, plof, all traits	post hoc	–	Genebass	δ +3.724 (95% CI 0.297 to 7.152), Z_perm +10.0, P 0.001; 17 genes	reported
+110	Revision: test 1 per organ	glucose, plof, all traits	post hoc	–	Genebass	δ -0.707 (95% CI -2.877 to 1.464), Z_perm -1.0, P 0.897; 5 genes	reported
+111	Revision: test 1 per organ	lung, plof, all traits	post hoc	–	Genebass	δ -0.159 (95% CI -0.480 to 0.161), Z_perm -0.7, P 0.742; 102 genes	reported
+112	Revision: test 1 per organ	muscle, plof, all traits	post hoc	–	Genebass	δ +0.043 (95% CI -0.247 to 0.334), Z_perm +0.2, P 0.396; 211 genes	reported
+113	Revision: test 1 per organ	nervous, plof, all traits	post hoc	–	Genebass	δ +0.197 (95% CI 0.055 to 0.339), Z_perm +2.7, P 0.003; 1144 genes	reported
+114	Revision: test 1 per organ	skeletal, plof, all traits	post hoc	–	Genebass	δ +0.747 (95% CI 0.410 to 1.084), Z_perm +5.9, P 0.001; 429 genes	reported
+115	Revision: test 1 per organ	circulatory, plof, all traits	post hoc	–	Genebass	δ -0.004 (95% CI -0.393 to 0.385), Z_perm -0.0, P 0.500; 137 genes	reported
+116	Revision: test 1 per organ	blood, mislc, all traits	post hoc	–	Genebass	δ +0.535 (95% CI 0.069 to 1.002), Z_perm +4.0, P 0.001; 197 genes	reported
+117	Revision: test 1 per organ	immune, mislc, all traits	post hoc	–	Genebass	δ +1.008 (95% CI 0.406 to 1.610), Z_perm +6.0, P 0.001; 261 genes	reported
+118	Revision: test 1 per organ	kidney, mislc, all traits	post hoc	–	Genebass	δ +0.956 (95% CI 0.030 to 1.882), Z_perm +4.8, P 0.001; 80 genes	reported
+119	Revision: test 1 per organ	liver, mislc, all traits	post hoc	–	Genebass	δ +0.820 (95% CI -0.165 to 1.805), Z_perm +3.7, P 0.002; 38 genes	reported
+120	Revision: test 1 per organ	lipids, mislc, all traits	post hoc	–	Genebass	δ +4.948 (95% CI 0.007 to 9.888), Z_perm +12.1, P 0.001; 17 genes	reported
+121	Revision: test 1 per organ	glucose, mislc, all traits	post hoc	–	Genebass	δ +0.067 (95% CI -0.624 to 0.758), Z_perm +0.2, P 0.361; 5 genes	reported
+122	Revision: test 1 per organ	lung, mislc, all traits	post hoc	–	Genebass	δ -0.026 (95% CI -0.366 to 0.315), Z_perm -0.1, P 0.540; 102 genes	reported
+123	Revision: test 1 per organ	muscle, mislc, all traits	post hoc	–	Genebass	δ +0.250 (95% CI -0.136 to 0.636), Z_perm +1.7, P 0.050; 211 genes	reported
+124	Revision: test 1 per organ	nervous, mislc, all traits	post hoc	–	Genebass	δ +0.128 (95% CI 0.003 to 0.252), Z_perm +2.1, P 0.027; 1144 genes	reported
+125	Revision: test 1 per organ	skeletal, mislc, all traits	post hoc	–	Genebass	δ +0.643 (95% CI 0.319 to 0.967), Z_perm +5.0, P 0.001; 429 genes	reported
+126	Revision: test 1 per organ	circulatory, mislc, all traits	post hoc	–	Genebass	δ -0.138 (95% CI -0.450 to 0.173), Z_perm -0.8, P 0.798; 137 genes	reported
+127	Revision: gene lists	Kirk2021_screening_1300, test 1 organ enrichment, plof	post hoc	–	Genebass	estimate +0.600 (95% CI 0.342 to 0.858), Z_perm +8.3, P 0.001; 824 genes	reported
+128	Revision: gene lists	Kirk2021_screening_1300, test 2 direction, plof	post hoc	–	Genebass	estimate +0.103 (95% CI 0.035 to 0.172), Z_perm +3.2, P 0.002; 821 genes	reported
+129	Revision: gene lists	Fridman2021_AR_1929, test 1 organ enrichment, plof	post hoc	–	Genebass	estimate +0.582 (95% CI 0.358 to 0.805), Z_perm +9.9, P 0.001; 1263 genes	reported
+130	Revision: gene lists	Fridman2021_AR_1929, test 2 direction, plof	post hoc	–	Genebass	estimate +0.110 (95% CI 0.051 to 0.169), Z_perm +4.7, P 0.001; 1207 genes	reported
+131	Revision: gene lists	Fridman2021_severe, test 1 organ enrichment, plof	post hoc	–	Genebass	estimate +0.605 (95% CI 0.343 to 0.867), Z_perm +8.4, P 0.001; 797 genes	reported
+132	Revision: gene lists	Fridman2021_severe, test 2 direction, plof	post hoc	–	Genebass	estimate +0.098 (95% CI 0.029 to 0.167), Z_perm +3.2, P 0.002; 797 genes	reported
+133	Revision: gene lists	Kirk2021_screening_1300, test 1 organ enrichment, mislc	post hoc	–	Genebass	estimate +0.683 (95% CI 0.368 to 0.997), Z_perm +8.8, P 0.001; 824 genes	reported
+134	Revision: gene lists	Kirk2021_screening_1300, test 2 direction, mislc	post hoc	–	Genebass	estimate +0.074 (95% CI 0.005 to 0.142), Z_perm +2.8, P 0.004; 821 genes	reported
+135	Revision: gene lists	Fridman2021_AR_1929, test 1 organ enrichment, mislc	post hoc	–	Genebass	estimate +0.698 (95% CI 0.446 to 0.949), Z_perm +11.2, P 0.001; 1263 genes	reported
+136	Revision: gene lists	Fridman2021_AR_1929, test 2 direction, mislc	post hoc	–	Genebass	estimate +0.096 (95% CI 0.037 to 0.154), Z_perm +3.9, P 0.001; 1207 genes	reported
+137	Revision: gene lists	Fridman2021_severe, test 1 organ enrichment, mislc	post hoc	–	Genebass	estimate +0.676 (95% CI 0.355 to 0.998), Z_perm +8.7, P 0.001; 797 genes	reported
+138	Revision: gene lists	Fridman2021_severe, test 2 direction, mislc	post hoc	–	Genebass	estimate +0.075 (95% CI 0.006 to 0.144), Z_perm +2.6, P 0.002; 797 genes	reported
+139	Revision: trait extension	T22.1 new traits, plof, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.326 (95% CI 0.137 to 0.515), Wald P 0.00072, Z_perm +6.1, P_perm 0.0010	reported
+140	Revision: trait extension	T22.1 new traits, plof, stratified LOEUF x CDS x carriers	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.326 (95% CI 0.137 to 0.515), Wald P 0.00072, Z_perm +4.6, P_perm 0.0010	reported
+141	Revision: trait extension	T22.1 new traits, mislc, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.439 (95% CI 0.260 to 0.618), Wald P 1.5e-06, Z_perm +6.8, P_perm 0.0010	reported
+142	Revision: trait extension	T22.1 new traits, mislc, stratified LOEUF x CDS x carriers	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.439 (95% CI 0.260 to 0.618), Wald P 1.5e-06, Z_perm +6.8, P_perm 0.0010	reported
+143	Revision: trait extension	T22.1 new traits, syn, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.013 (95% CI -0.072 to 0.098), Wald P 0.76, Z_perm +0.4, P_perm 0.3556	reported
+144	Revision: trait extension	T22.1 new traits, syn, stratified LOEUF x CDS x carriers	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.013 (95% CI -0.072 to 0.098), Wald P 0.76, Z_perm +0.7, P_perm 0.2557	reported
+145	Revision: trait extension	T22.3 all traits, plof, free	pre-specified, secondary	–	Genebass	δ +0.431 (95% CI 0.271 to 0.591), Wald P 1.3e-07, Z_perm +10.2, P_perm 0.0010	reported
+146	Revision: trait extension	T22.3 all traits, mislc, free	pre-specified, secondary	–	Genebass	δ +0.496 (95% CI 0.344 to 0.648), Wald P 1.8e-10, Z_perm +11.3, P_perm 0.0010	reported
+147	Revision: trait extension	T22.3 all traits, syn, free	pre-specified, secondary	–	Genebass	δ +0.048 (95% CI -0.017 to 0.114), Wald P 0.15, Z_perm +1.6, P_perm 0.0589	reported
+148	Revision: trait extension	T22.2 ear, plof, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.056 (95% CI -0.126 to 0.238), Wald P 0.54, Z_perm +0.5, P_perm 0.3236	reported
+149	Revision: trait extension	T22.2 eye, plof, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.011 (95% CI -0.077 to 0.099), Wald P 0.81, Z_perm +0.2, P_perm 0.4150	reported
+150	Revision: trait extension	T22.2 ear, mislc, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.210 (95% CI -0.064 to 0.484), Wald P 0.13, Z_perm +1.7, P_perm 0.0452	reported
+151	Revision: trait extension	T22.2 eye, mislc, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ -0.019 (95% CI -0.111 to 0.073), Wald P 0.69, Z_perm -0.4, P_perm 0.6537	reported
+152	Revision: trait extension	T22.2 ear, syn, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.121 (95% CI -0.141 to 0.383), Wald P 0.37, Z_perm +1.0, P_perm 0.1558	reported
+153	Revision: trait extension	T22.2 eye, syn, free	pre-specified (PRAEREG_revision.md)	PRAEREG_revision.md	Genebass	δ +0.044 (95% CI -0.062 to 0.150), Wald P 0.42, Z_perm +0.9, P_perm 0.1856	reported
+154	Revision: direction terms	Without the 11 pairs of HP:0003234 (listed as elevated GGT; denotes decreased carnitine)	post hoc (deviation)	–	Genebass	pLoF Z_perm +5.5 (unchanged), missense +4.0, synonymous −0.5	reported

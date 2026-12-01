@@ -1,0 +1,11 @@
+possible source of bias	analysis	result (pLoF)
+Differences in power between genes (carriers, constraint)	Gene fixed effects; permutation within strata (N1s, N2s); δ within carrier tertiles	Test 1: δ +0.503 (95% CI 0.337 to 0.669), Wald P 3e-09, Z_perm +8.7, P_perm 0.001; tertiles Z_perm +7.9/+4.4/+5.9. Test 2: γ +0.118 (95% CI 0.070 to 0.165), Wald P 1e-06, Z_perm +4.9, P_perm 0.001
+Evidence instead of effect size	Outcomes |z|/√n and winsorized |β|	Test 1: δ +0.013 (95% CI 0.009 to 0.016), Wald P 8e-10, Z_perm +6.9, P_perm 0.001; Test 2: γ +0.012 (95% CI 0.007 to 0.017), Wald P 9e-07, Z_perm +5.0, P_perm 0.001
+Differences between traits	Trait fixed effects; one fixed trait per organ; 40 traits selected by rule	Fixed trait: Z_perm 7.4 (p 0.001); new traits: see Table S3
+Few genes with strong effects	Removal of the 10, 25, 50 genes with the largest contribution; cap on z²	Z_perm 7.6 (p 0.001), 4.3 (p 0.001), 2.6 (p 0.003)
+Arbitrary organ threshold	Thresholds 0.1, 0.35, 0.5	Z_perm 9.2 (p 0.001), 7.9 (p 0.001), 7.3 (p 0.001)
+A single organ drives the result	Leaving out one organ (six organs with most genes); each organ separately	Z_perm 8.7 to 9.8 when one organ is left out; per organ see Figure 1D
+Linkage disequilibrium with nearby common variants	Synonymous negative control; subtraction of the synonymous signal; synonymous z as covariate	Synonymous: δ +0.088 (95% CI 0.007 to 0.169), Wald P 0.03, Z_perm +2.6, P_perm 0.008; pLoF after subtraction Z_perm 8.2 (p 0.001)
+Carriers of two qualifying variants	Counting homozygotes from variant-level data; Hardy-Weinberg expectation	0.07% observed homozygous; about 0.2% expected biallelic
+Common variants in carrier numbers	Carrier numbers from rare variants only (124 genes corrected)	Main tests unchanged; population summaries and power corrected
+Choice of recessive gene list	Tests restricted to genes of Kirk et al. and Fridman et al.	Both tests significant on each list

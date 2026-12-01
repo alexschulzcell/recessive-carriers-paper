@@ -1,0 +1,76 @@
+code	uk_biobank_field	organ	organ_hpo_term	organ_hpo_name	set	fixed_trait_of_the_organ	description	n
+hb	30020	blood	HP:0001871	Abnormality of blood and blood-forming tissues	original 31 traits	True		
+mcv	30040	blood	HP:0001871	Abnormality of blood and blood-forming tissues	original 31 traits	False		
+rbc	30010	blood	HP:0001871	Abnormality of blood and blood-forming tissues	original 31 traits	False		
+plt	30080	blood	HP:0001871	Abnormality of blood and blood-forming tissues	original 31 traits	False		
+wbc	30000	immune	HP:0002715	Abnormality of the immune system	original 31 traits	True		
+lymph	30120	immune	HP:0002715	Abnormality of the immune system	original 31 traits	False		
+creat	30700	kidney	HP:0000077	Abnormality of the kidney	original 31 traits	False		
+cysc	30720	kidney	HP:0000077	Abnormality of the kidney	original 31 traits	True		
+urate	30880	kidney	HP:0000077	Abnormality of the kidney	original 31 traits	False		
+urea	30670	kidney	HP:0000077	Abnormality of the kidney	original 31 traits	False		
+phosphate	30810	kidney	HP:0000077	Abnormality of the kidney	original 31 traits	False		
+alt	30620	liver	HP:0001392	Abnormality of the liver	original 31 traits	True		
+ast	30650	liver	HP:0001392	Abnormality of the liver	original 31 traits	False		
+ggt	30730	liver	HP:0001392	Abnormality of the liver	original 31 traits	False		
+bili	30840	liver	HP:0001392	Abnormality of the liver	original 31 traits	False		
+albumin	30600	liver	HP:0001392	Abnormality of the liver	original 31 traits	False		
+ldl	30780	lipids	HP:0003119	Abnormal circulating lipid concentration	original 31 traits	True		
+hdl	30760	lipids	HP:0003119	Abnormal circulating lipid concentration	original 31 traits	False		
+tg	30870	lipids	HP:0003119	Abnormal circulating lipid concentration	original 31 traits	False		
+chol	30690	lipids	HP:0003119	Abnormal circulating lipid concentration	original 31 traits	False		
+glucose	30740	glucose	HP:0011014	Abnormal glucose homeostasis	original 31 traits	False		
+hba1c	30750	glucose	HP:0011014	Abnormal glucose homeostasis	original 31 traits	True		
+fev1	3063	lung	HP:0002086	Abnormality of the respiratory system	original 31 traits	True		
+fvc	3062	lung	HP:0002086	Abnormality of the respiratory system	original 31 traits	False		
+grip	47	muscle	HP:0003011	Abnormality of the musculature	original 31 traits	True		
+fluidint	20016	nervous	HP:0000707	Abnormality of the nervous system	original 31 traits	True		
+reaction	20023	nervous	HP:0000707	Abnormality of the nervous system	original 31 traits	False		
+height	50	skeletal	HP:0000924	Abnormality of the skeletal system	original 31 traits	True		
+sitheight	20015	skeletal	HP:0000924	Abnormality of the skeletal system	original 31 traits	False		
+ebmd	Genebass custom phenotype bone_mineral_density_custom	skeletal	HP:0000924	Abnormality of the skeletal system	original 31 traits	False		
+sbp	4080	circulatory	HP:0001626	Abnormality of the cardiovascular system	original 31 traits	True		
+hct	30030	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Haematocrit percentage	383469.0
+mch	30050	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Mean corpuscular haemoglobin	383466.0
+mchc	30060	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Mean corpuscular haemoglobin concentration	383462.0
+rdw	30070	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Red blood cell (erythrocyte) distribution width	383467.0
+pct	30090	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Platelet crit	383462.0
+mpv	30100	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Mean platelet (thrombocyte) volume	383461.0
+pdw	30110	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Platelet distribution width	383461.0
+retic_pct	30240	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Reticulocyte percentage	377154.0
+retic	30250	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Reticulocyte count	377154.0
+mrv	30260	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Mean reticulocyte volume	377154.0
+mscv	30270	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Mean sphered cell volume	377155.0
+irf	30280	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	Immature reticulocyte fraction	377154.0
+hlsr_pct	30290	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	High light scatter reticulocyte percentage	377155.0
+hlsr	30300	blood	HP:0001871	Abnormality of blood and blood-forming tissues	added by pre-specified rule	False	High light scatter reticulocyte count	377154.0
+mono	30130	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Monocyte count	382765.0
+neut	30140	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Neutrophill count	382765.0
+eos	30150	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Eosinophill count	382765.0
+lymph_pct	30180	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Lymphocyte percentage	382770.0
+mono_pct	30190	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Monocyte percentage	382770.0
+neut_pct	30200	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Neutrophill percentage	382770.0
+eos_pct	30210	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Eosinophill percentage	382770.0
+baso_pct	30220	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	Basophill percentage	382770.0
+crp	30710	immune	HP:0002715	Abnormality of the immune system	added by pre-specified rule	False	C-reactive protein	376005.0
+ualb	30500	kidney	HP:0000077	Abnormality of the kidney	added by pre-specified rule	False	Microalbumin in urine	119013.0
+ucreat	30510	kidney	HP:0000077	Abnormality of the kidney	added by pre-specified rule	False	Creatinine (enzymatic) in urine	383774.0
+upot	30520	kidney	HP:0000077	Abnormality of the kidney	added by pre-specified rule	False	Potassium in urine	382934.0
+usod	30530	kidney	HP:0000077	Abnormality of the kidney	added by pre-specified rule	False	Sodium in urine	382952.0
+dbili	30660	liver	HP:0001392	Abnormality of the liver	added by pre-specified rule	False	Direct bilirubin	320418.0
+tprot	30860	liver	HP:0001392	Abnormality of the liver	added by pre-specified rule	False	Total protein	344688.0
+apoa	30630	lipids	HP:0003119	Abnormal circulating lipid concentration	added by pre-specified rule	False	Apolipoprotein A	343018.0
+apob	30640	lipids	HP:0003119	Abnormal circulating lipid concentration	added by pre-specified rule	False	Apolipoprotein B	374968.0
+lpa	30790	lipids	HP:0003119	Abnormal circulating lipid concentration	added by pre-specified rule	False	Lipoprotein A	299759.0
+pef	3064	lung	HP:0002086	Abnormality of the respiratory system	added by pre-specified rule	False	Peak expiratory flow (PEF)	360076.0
+pulse	102	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Pulse rate, automated reading	372555.0
+dbp	4079	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Diastolic blood pressure, automated reading	372555.0
+pw_reflection	4195	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Pulse wave reflection index	129986.0
+pw_peak	4196	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Pulse wave peak to peak time	129917.0
+pw_notch	4199	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Position of pulse wave notch	129986.0
+pw_shoulder	4200	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Position of the shoulder on the pulse waveform	129986.0
+asi	21021	circulatory	HP:0001626	Abnormality of the cardiovascular system	added by pre-specified rule	False	Pulse wave Arterial Stiffness index	129590.0
+H90	131258	ear	HP:0000598	Abnormality of the ear	ICD-10 diagnosis (ear/eye), pre-specified	False	Date H90 first reported (conductive and sensorineural hearing loss)	5967.0
+H91	131260	ear	HP:0000598	Abnormality of the ear	ICD-10 diagnosis (ear/eye), pre-specified	False	Date H91 first reported (other hearing loss)	10662.0
+H35	131182	eye	HP:0000478	Abnormality of the eye	ICD-10 diagnosis (ear/eye), pre-specified	False	Date H35 first reported (other retinal disorders)	8973.0
+H54	131212	eye	HP:0000478	Abnormality of the eye	ICD-10 diagnosis (ear/eye), pre-specified	False	Date H54 first reported (blindness and low vision)	2016.0

@@ -1,0 +1,15 @@
+test	question	statistic	null model	permutations	P value	figure panels
+Test 1	Organ-matched enrichment	δ, coefficient of organ-matched pairs in z² ~ gene + trait + δ·x	N1: organ-label sets of whole genes permuted between genes; N1s: within strata of LOEUF decile × coding-length quintile × carrier-number quintile	1,000	Wald (cluster-robust by gene); permutation, one-sided	1C, 1D, 3C
+Test 1, per organ	Enrichment for one organ	δ with x = 1 for genes and traits of one organ	N1	1,000	Wald; permutation	1D
+T22.1	Organ-matched enrichment, 40 new traits (pre-specified)	δ as test 1	N1, N1s	1,000	Wald; permutation	1C
+T22.2	Ear and eye diagnoses (pre-specified)	δ, excess signed z in pairs of organ gene × organ diagnosis, gene and diagnosis fixed effects	organ membership permuted between genes	10,000	Wald; permutation	–
+Test 2	Direction	γ, coefficient of the expected direction s in z ~ gene + trait + γ·s	N2: direction rows of whole genes permuted between the 1,830 genes with a direction; N2s: within strata as N1s; N2w: directions permuted among genes of the same trait	1,000	Wald; permutation	2D, 3D
+Test 2, per trait	Contrast in traits with genes of both directions	mean centered z (increase) − mean centered z (decrease); bootstrap CI	N2w	10,000	permutation, one-sided	2B, 2C
+Height enrichment	Skeletal gene sets	mean height z² of the set, standardized against matched control sets	N4: control gene drawn from the same LOEUF decile × coding-length quintile stratum	2,000 (UKB); 5,000 (replication)	one-sided	6A, 3B
+Cell-type specificity	Definitions W1, W2a, W2b, W3 and cell type W4	D = mean v (members) − mean v (nonmembers)	N3: membership permuted within organs	10,000	one-sided; Bonferroni α = 0.0125	5A–C
+Specificity × direction	Fraction of |z| > 2 pairs in expected direction, top vs bottom tertile	difference of fractions	N5: tertile labels permuted within organs	5,000	one-sided	5D
+Variant deleteriousness	AlphaMissense classes and slope	class difference within pairs; within-pair slope	N6: scores permuted within pairs; directions permuted within traits	500–1,000	one-sided	4B–E
+Cross-cohort consistency	Gene values between cohorts	Spearman ρ	N7: gene labels of one cohort permuted	2,000	one-sided	3E
+Recorded prediction	Directions recorded before download	mean z in predicted direction	expected directions permuted within traits	2,000	one-sided	3F
+Dominance coefficient h	Median h for height	median h	–	–	one-sided Wilcoxon signed-rank tests (h > 0; h < 0.5)	4F
+Yeast	HIP sensitivity in the conditions of the HOP strain	mean centered HIP sensitivity	N8: condition sets permuted between genes	1,000	one-sided	5E, S5
