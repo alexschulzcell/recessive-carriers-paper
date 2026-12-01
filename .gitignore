@@ -9,3 +9,5 @@ data/raw/
 results/
 *.parquet
 *.gz
+# ...except the long association table of the paper
+!tables/Table_S14_Associations.tsv.gz

@@ -1,0 +1,83 @@
+old_script	new_script	section
+analysis/00_download_reference_files.sh	workflow/01_download/01_reference_files.sh	Download of the public inputs
+analysis/01_download_genebass_skeletal.py	workflow/01_download/02_genebass_skeletal_traits.py	Download of the public inputs
+analysis/13_download_genebass_organ_traits.py	workflow/01_download/03_genebass_organ_traits.py	Download of the public inputs
+analysis/39a_download_genebass_icd10.py	workflow/01_download/04_genebass_icd10_diagnoses.py	Download of the public inputs
+analysis/50_download_genebass_variant_qc.py	workflow/01_download/05_genebass_variant_qc.py	Download of the public inputs
+analysis/55a_download_revision_traits.py	workflow/01_download/06_genebass_additional_traits.py	Download of the public inputs
+analysis/06_download_azphewas.py	workflow/01_download/07_azphewas.py	Download of the public inputs
+analysis/24_download_replication_cohorts.sh	workflow/01_download/08_replication_cohorts.sh	Download of the public inputs
+analysis/49a_download_finngen.py	workflow/01_download/09_finngen.py	Download of the public inputs
+analysis/49b_download_biobank_japan.py	workflow/01_download/10_biobank_japan.py	Download of the public inputs
+analysis/02_skeletal_nosology_gene_sets.py	workflow/02_gene_sets/01_skeletal_nosology.py	Gene sets, gene annotation and carrier numbers
+analysis/03_gene_annotation.py	workflow/02_gene_sets/02_gene_annotation.py	Gene sets, gene annotation and carrier numbers
+analysis/51_rare_variant_carriers.py	workflow/02_gene_sets/03_rare_variant_carriers.py	Gene sets, gene annotation and carrier numbers
+analysis/59_gene_list_comparison.py	workflow/02_gene_sets/04_published_gene_lists.py	Gene sets, gene annotation and carrier numbers
+analysis/14_organ_trait_matrix.py	workflow/03_organ_matched_test/01_gene_trait_matrix.py	Test 1: stronger associations in traits of the affected organs
+analysis/52_organ_enrichment_models.py	workflow/03_organ_matched_test/02_enrichment_models.py	Test 1: stronger associations in traits of the affected organs
+analysis/20_organ_diagonal_robustness.py	workflow/03_organ_matched_test/03_enrichment_sources_of_bias.py	Test 1: stronger associations in traits of the affected organs
+analysis/20b_organ_diagonal_without_chip_genes.py	workflow/03_organ_matched_test/04_enrichment_without_chip_genes.py	Test 1: stronger associations in traits of the affected organs
+analysis/46_clonal_hematopoiesis_sensitivity.py	workflow/03_organ_matched_test/05_clonal_hematopoiesis_both_tests.py	Test 1: stronger associations in traits of the affected organs
+analysis/55_trait_extension.py	workflow/03_organ_matched_test/06_additional_traits.py	Test 1: stronger associations in traits of the affected organs
+analysis/30_directional_organ_diagonal.py	workflow/04_direction_test/01_direction_by_organ.py	Test 2: associations in the direction of the disease
+analysis/30b_directional_post_hoc.py	workflow/04_direction_test/02_direction_by_organ_post_hoc.py	Test 2: associations in the direction of the disease
+analysis/31_gene_specific_direction.py	workflow/04_direction_test/03_direction_by_gene.py	Test 2: associations in the direction of the disease
+analysis/53_direction_models.py	workflow/04_direction_test/04_direction_models.py	Test 2: associations in the direction of the disease
+analysis/54_direction_contrasts.py	workflow/04_direction_test/05_traits_with_both_directions.py	Test 2: associations in the direction of the disease
+analysis/25_independent_cohort_replication.py	workflow/05_replication/01_independent_cohorts.py	Replication in cohorts without UK Biobank participants
+analysis/26_genes_and_health_burden_replication.py	workflow/05_replication/02_genes_and_health_burden.py	Replication in cohorts without UK Biobank participants
+analysis/33_genes_and_health_directional.py	workflow/05_replication/03_genes_and_health_direction.py	Replication in cohorts without UK Biobank participants
+analysis/35_directional_variant_replication.py	workflow/05_replication/04_direction_variant_level.py	Replication in cohorts without UK Biobank participants
+analysis/23_exome_chip_replication.py	workflow/05_replication/05_exome_chip.py	Replication in cohorts without UK Biobank participants
+analysis/17_non_european_replication.py	workflow/05_replication/06_non_european_ancestry.py	Replication in cohorts without UK Biobank participants
+analysis/49_finngen_bbj_replication.py	workflow/05_replication/07_finngen_biobank_japan.py	Replication in cohorts without UK Biobank participants
+analysis/49c_finngen_vs_biobank_japan.py	workflow/05_replication/08_finngen_vs_biobank_japan.py	Replication in cohorts without UK Biobank participants
+analysis/45_cross_cohort_and_yeast_human_consistency.py	workflow/05_replication/09_gene_level_consistency.py	Replication in cohorts without UK Biobank participants
+analysis/42_alphamissense_dose.py	workflow/06_variant_damage/01_alphamissense_replication_cohorts.py	More damaging variants, stronger effects
+analysis/43_alphamissense_backman.py	workflow/06_variant_damage/02_alphamissense_uk_biobank.py	More damaging variants, stronger effects
+analysis/32_literature_merge_extraction.py	workflow/07_effect_size/01_patient_values.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/32b_literature_sds_scale_correction.py	workflow/07_effect_size/02_patient_values_scale.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/29_dominance_coefficient_h.py	workflow/07_effect_size/03_dominance_coefficient.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/29b_dominance_h_main_test.py	workflow/07_effect_size/04_dominance_coefficient_height.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/36_carrier_atlas.py	workflow/07_effect_size/05_carrier_atlas_and_power.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/39_icd10_diagnoses_diagonal.py	workflow/07_effect_size/06_diagnoses.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/38_mouse_organ_diagonal.py	workflow/07_effect_size/07_mouse_knockouts.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/38b_mouse_organ_diagonal_continuous.py	workflow/07_effect_size/08_mouse_knockouts_continuous.py	Size of carrier effects: dominance coefficient h, power, diagnoses and mice
+analysis/22_main_product_rule.py	workflow/08_cell_type_specificity/01_main_product_genes.py	Genes specific to the organ's main product
+analysis/22b_main_product_confounders.py	workflow/08_cell_type_specificity/02_main_product_confounders.py	Genes specific to the organ's main product
+analysis/27_producer_cell_type_w4.py	workflow/08_cell_type_specificity/03_main_product_cell_type.py	Genes specific to the organ's main product
+analysis/36b_direction_by_specificity.py	workflow/08_cell_type_specificity/04_specificity_and_direction.py	Genes specific to the organ's main product
+analysis/37_direction_specificity_genes_and_health.py	workflow/08_cell_type_specificity/05_specificity_and_direction_genes_and_health.py	Genes specific to the organ's main product
+analysis/21_mechanism_across_organs.py	workflow/08_cell_type_specificity/06_mechanism_classes.py	Genes specific to the organ's main product
+analysis/21b_skeletal_mechanism_corrected.py	workflow/08_cell_type_specificity/07_mechanism_classes_skeletal.py	Genes specific to the organ's main product
+analysis/34_gnomad_constraint_prediction.py	workflow/08_cell_type_specificity/08_specificity_and_constraint.py	Genes specific to the organ's main product
+analysis/18_organ_matched_selection.py	workflow/08_cell_type_specificity/09_carrier_effects_and_selection.py	Genes specific to the organ's main product
+analysis/40_yeast_hoepfner_diagonal.py	workflow/09_yeast/01_hoepfner.py	Heterozygous and homozygous deletion strains in yeast
+analysis/40b_yeast_batch_control.py	workflow/09_yeast/02_hoepfner_batch_control.py	Heterozygous and homozygous deletion strains in yeast
+analysis/40c_yeast_conservative_h.py	workflow/09_yeast/03_hoepfner_conservative_h.py	Heterozygous and homozygous deletion strains in yeast
+analysis/41_yeast_hillenmeyer_replication.py	workflow/09_yeast/04_hillenmeyer.py	Heterozygous and homozygous deletion strains in yeast
+analysis/41b_yeast_measurement_day_control.py	workflow/09_yeast/05_hillenmeyer_day_control.py	Heterozygous and homozygous deletion strains in yeast
+analysis/04_skeletal_enrichment.py	workflow/10_skeletal_example/01_height_enrichment.py	Recessive skeletal dysplasia genes and height
+analysis/05_skeletal_robustness.py	workflow/10_skeletal_example/02_height_robustness.py	Recessive skeletal dysplasia genes and height
+analysis/07_skeletal_sensitivity.py	workflow/10_skeletal_example/03_height_sensitivity.py	Recessive skeletal dysplasia genes and height
+analysis/08_gene_x_phenotype_table_and_dose.py	workflow/10_skeletal_example/04_gene_by_trait_table.py	Recessive skeletal dysplasia genes and height
+analysis/09_kacser_burns_enzymes.py	workflow/10_skeletal_example/05_enzymes.py	Recessive skeletal dysplasia genes and height
+analysis/10_matrix_flux_go_classes.py	workflow/10_skeletal_example/06_matrix_genes.py	Recessive skeletal dysplasia genes and height
+analysis/11_selection_against_heterozygotes.py	workflow/10_skeletal_example/07_selection_against_heterozygotes.py	Recessive skeletal dysplasia genes and height
+analysis/12_prediction_new_dysplasia_genes.py	workflow/10_skeletal_example/08_new_dysplasia_genes.py	Recessive skeletal dysplasia genes and height
+analysis/15_mouse_heterozygous_knockouts.py	workflow/10_skeletal_example/09_mouse_body_length.py	Recessive skeletal dysplasia genes and height
+analysis/16_body_proportion_and_igf1.py	workflow/10_skeletal_example/10_leg_length_and_igf1.py	Recessive skeletal dysplasia genes and height
+analysis/28_population_impact.py	workflow/10_skeletal_example/11_population_impact.py	Recessive skeletal dysplasia genes and height
+analysis/47_definition_tables.py	workflow/11_supplemental_tables/01_definition_tables.py	Supplemental tables
+analysis/48_supplemental_tables.py	workflow/11_supplemental_tables/02_tables_of_first_submission.py	Supplemental tables
+analysis/56_gene_table.py	workflow/11_supplemental_tables/03_gene_table.py	Supplemental tables
+analysis/57_association_table.py	workflow/11_supplemental_tables/04_association_table.py	Supplemental tables
+analysis/58_replication_gene_table.py	workflow/11_supplemental_tables/05_replication_gene_table.py	Supplemental tables
+analysis/config.py	src/rcarriers/config.py	shared code
+analysis/common.py	src/rcarriers/definitions.py	shared code
+analysis/direction_map.py	src/rcarriers/direction_map.py	shared code
+analysis/fe_models.py	src/rcarriers/fe_models.py	shared code
+analysis/replication_tests.py	src/rcarriers/replication_tests.py	shared code
+analysis/alphamissense_dose.py	src/rcarriers/alphamissense_dose.py	shared code
+analysis/impc_mouse.py	src/rcarriers/impc_mouse.py	shared code
+analysis/yeast_data.py	src/rcarriers/yeast_data.py	shared code
