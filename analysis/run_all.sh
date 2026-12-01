@@ -6,7 +6,7 @@
 #   export RC_RESULTS_DIR=/path/to/results      # all results, logs and intermediate files go here
 #   bash analysis/run_all.sh [--download]
 #
-#   --download  also downloads Genebass (01, 13, 39a) and the AstraZeneca PheWAS portal (06) through their public APIs
+#   --download  also downloads Genebass (01, 13, 39a, 50, 55a) and the AstraZeneca PheWAS portal (06) through their public APIs
 #               (takes hours). Reference files and replication cohorts are downloaded separately with
 #               00_download_reference_files.sh, 24_download_replication_cohorts.sh, 49a_download_finngen.py and
 #               49b_download_biobank_japan.py; files that have to be obtained manually are listed in data/README.md.
@@ -33,11 +33,14 @@ if [ "${1:-}" = "--download" ]; then
   run 06_download_azphewas.py
   run 13_download_genebass_organ_traits.py
   run 39a_download_genebass_icd10.py
+  run 50_download_genebass_variant_qc.py
+  run 55a_download_revision_traits.py
 fi
 
 # UK Biobank discovery: skeletal dysplasia genes
 run 02_skeletal_nosology_gene_sets.py
 run 03_gene_annotation.py
+run 51_rare_variant_carriers.py   # carrier numbers from the rare variants of the burden tests (needs 50)
 run 04_skeletal_enrichment.py 10
 run 05_skeletal_robustness.py
 run 07_skeletal_sensitivity.py
@@ -78,6 +81,7 @@ run 33_genes_and_health_directional.py
 run 34_gnomad_constraint_prediction.py
 run 35_directional_variant_replication.py
 run 36_carrier_atlas.py
+run 36b_direction_by_specificity.py
 run 37_direction_specificity_genes_and_health.py
 # mouse, diagnoses, yeast
 run 38_mouse_organ_diagonal.py
@@ -97,7 +101,17 @@ run 46_clonal_hematopoiesis_sensitivity.py
 LOG_SUFFIX=_finngen run 49_finngen_bbj_replication.py FG
 LOG_SUFFIX=_biobank_japan run 49_finngen_bbj_replication.py BBJ
 run 49c_finngen_vs_biobank_japan.py
-# supplemental tables (Tables S3-S7)
+# models and sensitivity analyses added for the AJHG revision
+run 52_organ_enrichment_models.py
+run 53_direction_models.py
+run 54_direction_contrasts.py
+run 59_gene_list_comparison.py
+# pre-specified trait extension (PRAEREG_revision.md)
+run 55_trait_extension.py
+# supplemental tables (Tables S3-S7; gene, association and replication tables of the revision)
 run 47_definition_tables.py
 run 48_supplemental_tables.py
+run 56_gene_table.py
+run 57_association_table.py
+run 58_replication_gene_table.py
 echo "== $(date +%T) done"

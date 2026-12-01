@@ -7,7 +7,8 @@ IGF-1: carrier effect on IGF-1 (Genebass field 30770). Local growth-plate genes 
 through feedback); genes of the GH/IGF axis (IGF1R, PAPPA, IRS1, GHSR, GHRH, ...) serve as the opposite pole.
 
 Inputs: shet_merged.tsv.gz (script 11); config.GENEBASS_DIR / genebass_<trait>_<set>.tsv.gz (scripts 01, 13)
-Output: printed only.
+Outputs: printed; 16_leg_fraction_genes_{plof,mislc}.tsv and 16_igf1_genes.tsv (gene-level values of all height hits, source data for
+        Figure 5E; added for the AJHG revision).
 Usage:  python 16_body_proportion_and_igf1.py
 """
 import numpy as np
@@ -47,9 +48,21 @@ for s in ["plof", "mislc"]:
               f"(IQR {y.leg_fraction.quantile(.25):.2f}-{y.leg_fraction.quantile(.75):.2f})")
     y = hit[hit.set == "AR_nos"].sort_values("Pvalue_Burden")
     print(y[["symbol", "category", "dH", "dS", "leg_fraction"]].round(2).head(20).to_string(index=False))
-    a = hit[hit.set.isin(["AR_nos", "AD_nos", "nos_other"])].leg_fraction
-    b = hit[~hit.set.isin(["AR_nos", "AD_nos", "nos_other"])].leg_fraction
-    print(f"  nosology genes vs other hits: leg fraction {a.median():.2f} vs {b.median():.2f}, MW p {mannwhitneyu(a, b).pvalue:.3f}")
+    nos = hit.set.isin(["AR_nos", "AD_nos", "nos_other"])
+    a, b = hit[nos].leg_fraction, hit[~nos].leg_fraction
+    print(f"  nosology genes (AR+AD+other, n {len(a)}) vs other hits (n {len(b)}): leg fraction {a.median():.2f} vs "
+          f"{b.median():.2f}, MW p {mannwhitneyu(a, b).pvalue:.3f}")
+    # AJHG revision (audit A2, F1): the manuscript paired the AR_nos median with the p of the nosology contrast above.
+    # The AR_nos-only contrasts are reported here explicitly (two-sided Mann-Whitney, as above).
+    ar = hit.set == "AR_nos"
+    for label, ref in [("other hits", ~ar), ("hits outside the nosology", ~nos)]:
+        c, d = hit[ar].leg_fraction, hit[ref].leg_fraction
+        print(f"  AR_nos (n {len(c)}) vs {label} (n {len(d)}): leg fraction {c.median():.2f} vs {d.median():.2f}, "
+              f"MW p {mannwhitneyu(c, d).pvalue:.3f}")
+    hit.assign(mask=s)[["gene_id", "symbol", "set", "category", "mask", "BETA_Burden", "b_s", "Pvalue_Burden", "z", "dH", "dS",
+                        "leg_fraction"]].rename(columns={"BETA_Burden": "beta_height", "b_s": "beta_sitting_height",
+                                                         "Pvalue_Burden": "p_height", "z": "z_height"}) \
+        .to_csv(config.results(f"16_leg_fraction_genes_{s}.tsv"), sep="\t", index=False)
 
 print("\nIGF-1: carrier effect (z) among height hits")
 if (config.GENEBASS_DIR / "genebass_igf1_plof.tsv.gz").exists():
@@ -66,3 +79,7 @@ if (config.GENEBASS_DIR / "genebass_igf1_plof.tsv.gz").exists():
         print(f"  {label:12s} n {len(y):3d}: |z_IGF1| > 1.96 in {(y.z_igf.abs() > 1.96).mean():.2f}; same direction as height {conc:.2f}; "
               f"median z_IGF1 x sign(z_h) {(y.z_igf * np.sign(y.z_h)).median():+.2f}")
     print(hit[hit.set == "AR_nos"].sort_values("Pvalue_Burden")[["symbol", "category", "z_h", "z_igf"]].round(2).head(20).to_string(index=False))
+    hit.assign(gh_igf_axis_reference=hit.symbol.isin(axis.symbol))[
+        ["gene_id", "symbol", "set", "category", "gh_igf_axis_reference", "Pvalue_Burden", "z_h", "z_igf"]].rename(
+        columns={"Pvalue_Burden": "p_height", "z_h": "z_height", "z_igf": "z_igf1"}).to_csv(
+        config.results("16_igf1_genes.tsv"), sep="\t", index=False)

@@ -38,6 +38,8 @@ FROZEN_PREDICTION_SHA256_PREFIX = "7694042a7c18266b"
 
 # pre-specified selection of 122 ICD-10 first-occurrence phenotypes (PRAEREG_diagnosen.md), shipped with the repository
 ICD10_SELECTION = REPO_DIR / "data" / "icd10_selection.tsv"
+# trait extension of the revision (PRAEREG_revision.md): 40 continuous traits + 4 ICD-10 diagnoses (ear, eye)
+REVISION_TRAITS = REPO_DIR / "data" / "revision_trait_selection.tsv"
 
 # results
 CACHE_DIR = RESULTS_DIR / "cache"

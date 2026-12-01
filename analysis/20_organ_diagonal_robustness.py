@@ -15,7 +15,7 @@ Statistic: mean of the doubly centred z^2 (gene and trait effect removed) in mat
 Finally, per organ (primary trait, locus-adjusted): the single diagonal cell against the organ-label permutation.
 
 Inputs: organ_fractions_recessive.tsv.gz (14), gene_annotation.tsv.gz (03), Genebass burden files.
-Output: 20_organ_diagonal_robustness.tsv
+Outputs: 20_organ_diagonal_robustness.tsv; 20_locus_adjustment_b.tsv (b per trait, added for the AJHG revision)
 Call: python 20_organ_diagonal_robustness.py
 """
 import numpy as np
@@ -128,3 +128,23 @@ for mask in ["plof", "mislc"]:
         obs, dz, p, n = run(mask, traits={o: ts}, locus=True)
         out.append(f"{o} {dz:+.1f} (p {p:.3f})")
     print(f"  {mask}: " + " | ".join(out))
+
+# --- AJHG revision (reviewer 2, point 9): report the locus-adjustment coefficient b per trait (deterministic; no effect on
+# the permutations above). b = OLS slope of z^2 (pLoF or missense) on the synonymous z^2 of the same gene over all organ-
+# assigned genes with both values (frac >= 0.2), set to 0 below 51 genes and floored at 0, exactly as in run(locus=True).
+members0 = organ_fractions[organ_fractions.frac >= 0.2]
+b_rows = []
+for mask in ["plof", "mislc"]:
+    genes0 = sorted(set(members0.gene_id) & set(ZS[mask].index))
+    Z2 = ZS[mask].reindex(genes0) ** 2
+    S0 = ZS["syn"].reindex(genes0)
+    for t in Z2.columns:
+        ok = Z2[t].notna() & S0[t].notna()
+        bb = np.polyfit(S0.loc[ok, t] ** 2, Z2.loc[ok, t], 1)[0] if ok.sum() > 50 else 0
+        b_rows.append(dict(mask=mask, trait=t, organ=next(o for o, ts in ORGAN_TRAITS.items() if t in ts), n_genes=int(ok.sum()), b_ols=bb,
+                           b_used=max(bb, 0), pairs_removed_syn_z_gt_1_96=int((S0[t].abs() > 1.96).sum())))
+Bt = pd.DataFrame(b_rows)
+Bt.to_csv(config.results("20_locus_adjustment_b.tsv"), sep="\t", index=False, float_format="%.4f")
+print("\nLocus adjustment b per trait (median b used: pLoF "
+      f"{Bt[Bt['mask'] == 'plof'].b_used.median():.3f}, missense {Bt[Bt['mask'] == 'mislc'].b_used.median():.3f}); "
+      "written to 20_locus_adjustment_b.tsv")

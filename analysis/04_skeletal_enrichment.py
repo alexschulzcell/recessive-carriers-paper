@@ -50,6 +50,7 @@ for s in SETS:
               & g.Pvalue_Burden.between(0, 1, inclusive="right")]
         g["z"] = np.sign(g.BETA_Burden) * norm.isf(g.Pvalue_Burden.clip(1e-300) / 2)
         g["z2"] = g.z ** 2
+        g["z2_capped"] = np.minimum(g.z2, 50)   # AJHG revision: same cap as the organ analyses (sensitivity)
         g["sig"] = (g.Pvalue_Burden < 0.01).astype(float)
         nos = g[g.set.isin(["AR_nos", "AD_nos", "nos_other"])]
         genes.append(nos.assign(pheno=ph, bset=s)[["gene_id", "symbol", "set", "nos_groups", "pheno", "bset", f"carriers_{s}",
@@ -59,14 +60,14 @@ for s in SETS:
             T = g[g.set == t]
             if len(T) < 5:
                 continue
-            obs = T[["z", "z2", "sig"]].mean()
+            obs = T[["z", "z2", "sig", "z2_capped"]].mean()
             need = T.stratum.value_counts()
             for c in CONTROLS:
                 if c == t:
                     continue
                 C = g[g.set == c]
-                by_stratum = {k: v[["z", "z2", "sig"]].to_numpy() for k, v in C.groupby("stratum")}
-                draws = np.zeros((B, 3))
+                by_stratum = {k: v[["z", "z2", "sig", "z2_capped"]].to_numpy() for k, v in C.groupby("stratum")}
+                draws = np.zeros((B, 4))
                 used = 0
                 for k, n in need.items():
                     if k not in by_stratum:  # stratum missing among the controls -> nearest stratum
@@ -76,7 +77,7 @@ for s in SETS:
                     draws += arr[idx].sum(axis=1)
                     used += n
                 draws /= used
-                for j, st in enumerate(["z", "z2", "sig"]):
+                for j, st in enumerate(["z", "z2", "sig", "z2_capped"]):
                     mu, sd = draws[:, j].mean(), draws[:, j].std()
                     p_hi = (1 + (draws[:, j] >= obs.iloc[j]).sum()) / (B + 1)
                     p_lo = (1 + (draws[:, j] <= obs.iloc[j]).sum()) / (B + 1)

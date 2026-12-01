@@ -10,7 +10,9 @@ Statistic = mean of S*Zc over the cells with an expectation. Permutation = shuff
 (B = 1000). Also: robustness (locus-adjusted, without the top genes), sign fractions, and a table per trait x direction.
 
 Inputs:  direction_map.py inputs (HPO, OMIM via HPO, Genebass), gene_annotation.tsv.gz, organ_fractions_recessive.tsv.gz
-Outputs: 31_gene_specific_direction.tsv (per set x trait x expected sign: n, mean directed z, fraction positive)
+Outputs: 31_gene_specific_direction.tsv (per set x trait x expected sign: n, mean directed z, fraction positive);
+         added for the AJHG revision (audit A2, F2/F3): 31_direction_terms.tsv (the 50 pre-specified HPO terms) and
+         31_gene_direction_values.tsv (per gene x trait with an expected direction: raw and centred z per mask)
 Usage:   python 31_gene_specific_direction.py
 """
 import numpy as np
@@ -18,7 +20,7 @@ import pandas as pd
 from scipy.stats import binomtest
 
 import config
-from direction_map import build_direction_map
+from direction_map import build_direction_map, direction_terms_table
 
 dm = build_direction_map()
 GENES, S, TRAITS, RAW, CEN = dm.genes, dm.S, dm.traits, dm.raw, dm.centred
@@ -102,3 +104,20 @@ print("\n=== Per trait x expected direction (pLoF), by contribution ===", flush=
 print(T[T.set == "plof"].sort_values("d_mean", ascending=False).round(3).to_string(index=False), flush=True)
 print("\n=== Traits with both directions, pLoF ===", flush=True)
 print(T[(T.set == "plof") & T.trait.isin(dm.bidirectional_traits)].sort_values(["trait", "expected_sign"]).round(3).to_string(index=False), flush=True)
+
+# --- AJHG revision (audit A2, F2/F3): term list and gene-level values as tables (no effect on the tests above)
+terms = direction_terms_table()
+terms.to_csv(config.results("31_direction_terms.tsv"), sep="\t", index=False)
+print(f"\nPre-specified direction-bearing HPO terms: {terms.hpo_id.nunique()} "
+      f"({len(terms)} term x trait pairs); written to 31_direction_terms.tsv", flush=True)
+sym = dm.annotation.set_index("gene_id").symbol
+gi, ti = np.nonzero(S)
+V = pd.DataFrame({"gene_id": np.array(GENES)[gi], "trait": np.array(TRAITS)[ti], "expected_direction": S[gi, ti].astype(int)})
+V.insert(1, "symbol", V.gene_id.map(sym))
+for s, label in [("plof", "plof"), ("mislc", "missense"), ("syn", "synonymous")]:
+    V[f"z_{label}"] = RAW[s][gi, ti]
+    V[f"z_centred_{label}"] = CEN[s][gi, ti]
+    V[f"directed_centred_{label}"] = V.expected_direction * V[f"z_centred_{label}"]
+V["bidirectional_trait"] = V.trait.isin(dm.bidirectional_traits)
+V.to_csv(config.results("31_gene_direction_values.tsv"), sep="\t", index=False, float_format="%.4f")
+print(f"Gene x trait values with an expected direction: {len(V)} rows; written to 31_gene_direction_values.tsv", flush=True)

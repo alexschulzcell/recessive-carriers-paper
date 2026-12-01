@@ -100,6 +100,22 @@ def signed_ukb_z(annotation, trait, mask, index):
     return pd.Series(np.sign(g.BETA_Burden.values) * z, index=g.index).reindex(index)
 
 
+def direction_terms_table(ref_dir=config.REF_DIR):
+    """Table of the pre-specified direction-bearing HPO terms: term, name, trait, expected direction, number of
+    descendants (term included). Added for the AJHG revision (audit A2, F2): the term list was in no table."""
+    children = hpo_children(ref_dir)
+    names, current = {}, None
+    for line in open(ref_dir / "hp.obo", encoding="utf-8"):
+        if line.startswith("id: HP:"):
+            current = line.split()[1]
+        elif line.startswith("name:") and current and current not in names:
+            names[current] = line[5:].strip()
+    rows = [dict(hpo_id=term, hpo_name=names.get(term, ""), trait=trait, expected_direction=sign,
+                 n_terms_with_descendants=len(descendants(term, children)))
+            for term, trait_signs in HPO_DIRECTION_MAP.items() for trait, sign in trait_signs.items()]
+    return pd.DataFrame(rows)
+
+
 def build_direction_map(ref_dir=config.REF_DIR):
     """Build the gene-specific direction map and the UK Biobank z matrices (prints a short summary)."""
     children = hpo_children(ref_dir)
@@ -108,7 +124,8 @@ def build_direction_map(ref_dir=config.REF_DIR):
         for d in descendants(term, children):
             for trait, sign in trait_signs.items():
                 expected[d][trait].append(sign)
-    print(f"Direction-bearing HPO terms including descendants: {len(expected)}", flush=True)
+    print(f"Direction-bearing HPO terms: {len(HPO_DIRECTION_MAP)} pre-specified; including descendants: {len(expected)}",
+          flush=True)
 
     hpoa = pd.read_csv(ref_dir / "phenotype.hpoa", sep="\t", comment="#", dtype=str)
     hpoa = hpoa[hpoa.database_id.str.startswith("OMIM") & (hpoa.aspect == "P") & (hpoa.qualifier != "NOT")]

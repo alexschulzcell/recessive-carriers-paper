@@ -5,15 +5,20 @@ expected direction, observed signed z (UK Biobank pLoF / missense / synonymous),
 effect (MDE, 80 % power, alpha 0.05), organ specificity (tissue, as in script 22), and a status: confirmed / opposite /
 silent but measurable / not yet measurable (TET2 cells are excluded because of clonal haematopoiesis).
 Prospective part: for the open cells, the predicted direction and the cohort size from which a uniform effect of
-0.043 SD (median carrier effect on height, 0.40 cm / 9.3 cm) becomes detectable with 80 % power. The prediction table
-is frozen with its date and SHA-256 (36_atlas_prediction_<date>.tsv; an existing file is never overwritten).
+0.043 SD (median carrier effect on height, 0.40 cm / 9.3 cm) becomes detectable with 80 % power. The prediction that was
+frozen before the revision is tables/ATLAS_VORHERSAGE_2026-10-20.tsv (Table S5, unchanged). With the argument --freeze
+the script writes a new dated prediction file (36_atlas_prediction_<date>.tsv; an existing file is never overwritten);
+without it, it writes the open pairs to 36_atlas_open_pairs.tsv.
+Carrier numbers (revision): pLoF carriers from rare variants (script 51, carriers_final_plof) when available, because the
+Genebass gene-QC carrier frequency includes common variants for 135 genes; otherwise 2 * CAF * N from the gene QC.
 
 Inputs: direction map (HPO, Genebass, gene annotation), HPA tissue consensus (reference folder, hpa_tissue.zip).
-Outputs: 36_carrier_atlas.tsv, 36_atlas_prediction_<today>.tsv.
-Call: python 36_carrier_atlas.py
+Outputs: 36_carrier_atlas.tsv and 36_atlas_open_pairs.tsv (with --freeze: 36_atlas_prediction_<today>.tsv).
+Call: python 36_carrier_atlas.py [--freeze]
 """
 import datetime
 import hashlib
+import sys
 import zipfile
 
 import numpy as np
@@ -38,6 +43,15 @@ hpa = pd.read_csv(z.open(z.namelist()[0]), sep="\t").pivot_table(index="Gene", c
 hpa_median = hpa.median(axis=1)
 
 ann = annotation.set_index("gene_id")
+N_EXOMES = 394841
+rare_file = config.results("51_rare_variant_carriers.tsv")
+if rare_file.exists():
+    rare = pd.read_csv(rare_file, sep="	").set_index("gene_id").carriers_final_plof
+    carriers = rare.reindex(ann.index).fillna(ann.carriers_plof)
+    print("pLoF carriers from rare variants (script 51)")
+else:
+    carriers = ann.carriers_plof
+    print("pLoF carriers from the Genebass gene QC (script 51 output not found)")
 rows = []
 for i, g in enumerate(GENES):
     for j, t in enumerate(TRAITS):
@@ -49,7 +63,7 @@ for i, g in enumerate(GENES):
               if (o in TISSUES and g in hpa.index) else np.nan)
         rows.append(dict(gene_id=g, symbol=ann.symbol.get(g), trait=t, organ=o, expected_direction=int(s),
                          z_plof=RAW["plof"][i, j], z_missense=RAW["mislc"][i, j], z_synonymous=RAW["syn"][i, j],
-                         carriers_plof=ann.carriers_plof.get(g), carrier_frequency_plof=ann.caf_plof.get(g),
+                         carriers_plof=carriers.get(g), carrier_frequency_plof=carriers.get(g) / (2 * N_EXOMES),
                          tissue_specificity=sp))
 X = pd.DataFrame(rows)
 # z_a/2 1.96 + z_b 0.84; SE ~ 1/sqrt(carriers) for a rank-normalised trait
@@ -94,10 +108,15 @@ cols = ["gene_id", "symbol", "organ", "trait", "expected_direction", "tissue_spe
 today = datetime.date.today().isoformat()
 V = X[OPEN][["gene_id", "symbol", "organ", "trait", "expected_direction", "specificity_tertile",
              "expected_effect_sd", "carriers_needed", "cohort_size_needed"]].sort_values("cohort_size_needed")
-fv = config.results(f"36_atlas_prediction_{today}.tsv")
-if fv.exists():
-    print(f"Prediction {fv.name} already exists (frozen) -> NOT overwritten")
+if "--freeze" in sys.argv:
+    fv = config.results(f"36_atlas_prediction_{today}.tsv")
+    if fv.exists():
+        print(f"Prediction {fv.name} already exists (frozen) -> NOT overwritten")
+    else:
+        V.to_csv(fv, sep="\t", index=False, float_format="%.4g")
+    print(f"\nPrediction frozen: {fv.name}, {len(V)} cells, {V.gene_id.nunique()} genes, "
+          f"SHA-256 {hashlib.sha256(fv.read_bytes()).hexdigest()}")
 else:
-    V.to_csv(fv, sep="\t", index=False, float_format="%.4g")
-print(f"\nPrediction frozen: {fv.name}, {len(V)} cells, {V.gene_id.nunique()} genes, "
-      f"SHA-256 {hashlib.sha256(fv.read_bytes()).hexdigest()}")
+    V.to_csv(config.results("36_atlas_open_pairs.tsv"), sep="\t", index=False, float_format="%.4g")
+    print(f"\nOpen pairs: {len(V)} cells, {V.gene_id.nunique()} genes (36_atlas_open_pairs.tsv; no new prediction "
+          f"frozen; the frozen prediction is Table S5)")

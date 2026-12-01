@@ -33,6 +33,7 @@ Files shipped in this folder:
 | File | Content |
 |---|---|
 | `icd10_selection.tsv` | The 122 ICD-10 codes selected before analysis, with their organ block (pre-specification `PRAEREG_diagnosen.md`) |
+| `revision_trait_selection.tsv` | The 40 continuous traits and 4 ICD-10 diagnoses (ear, eye) selected by the rule of `PRAEREG_revision.md` from Genebass metadata before any association result was downloaded; files are fetched by `analysis/55a_download_revision_traits.py` into `genebass/` and `genebass_icd10/` |
 | `literature_extraction/batch*.tsv` | Patient values extracted from the literature by large-language-model agents, five batches, as extracted (column headers and free-text notes in German; read by script 32) |
 | `literature_notes_english.tsv` | English versions of the free-text notes of the literature extraction (used for Table S4) |
 | `backman_accessions.tsv` | GWAS Catalog accession and URL of each Backman et al. trait |
