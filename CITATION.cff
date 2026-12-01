@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper and the Zenodo record of this repository."
-title: "Carriers of recessive disease are a mild form of the same disease – code and data"
+message: "If you use this code or data, please cite the paper."
+title: "Heterozygous carriers of recessive disease genes show small trait differences that mirror the disease – code and data"
 authors:
   - family-names: Zentgraf
     given-names: Alexander
@@ -13,9 +13,8 @@ authors:
     affiliation: "Institute of Human Genetics, Universitätsklinikum Erlangen, Friedrich-Alexander-Universität Erlangen-Nürnberg"
 license: MIT
 repository-code: "https://github.com/alexschulzcell/recessive-carriers-paper"
-doi: "10.5281/zenodo.23759254"
-version: "2.0.0"
-date-released: 2026-10-28
+version: "2.1.0"
+date-released: 2026-12-01
 keywords:
   - recessive disease
   - heterozygous carriers
