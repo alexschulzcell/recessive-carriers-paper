@@ -1,0 +1,45 @@
+code	kind	field	analysis_id	description	n	organ
+hct	continuous	30030	continuous-30030-both_sexes--irnt	Haematocrit percentage	383469	blood
+mch	continuous	30050	continuous-30050-both_sexes--irnt	Mean corpuscular haemoglobin	383466	blood
+mchc	continuous	30060	continuous-30060-both_sexes--irnt	Mean corpuscular haemoglobin concentration	383462	blood
+rdw	continuous	30070	continuous-30070-both_sexes--irnt	Red blood cell (erythrocyte) distribution width	383467	blood
+pct	continuous	30090	continuous-30090-both_sexes--irnt	Platelet crit	383462	blood
+mpv	continuous	30100	continuous-30100-both_sexes--irnt	Mean platelet (thrombocyte) volume	383461	blood
+pdw	continuous	30110	continuous-30110-both_sexes--irnt	Platelet distribution width	383461	blood
+retic_pct	continuous	30240	continuous-30240-both_sexes--irnt	Reticulocyte percentage	377154	blood
+retic	continuous	30250	continuous-30250-both_sexes--irnt	Reticulocyte count	377154	blood
+mrv	continuous	30260	continuous-30260-both_sexes--irnt	Mean reticulocyte volume	377154	blood
+mscv	continuous	30270	continuous-30270-both_sexes--irnt	Mean sphered cell volume	377155	blood
+irf	continuous	30280	continuous-30280-both_sexes--irnt	Immature reticulocyte fraction	377154	blood
+hlsr_pct	continuous	30290	continuous-30290-both_sexes--irnt	High light scatter reticulocyte percentage	377155	blood
+hlsr	continuous	30300	continuous-30300-both_sexes--irnt	High light scatter reticulocyte count	377154	blood
+mono	continuous	30130	continuous-30130-both_sexes--irnt	Monocyte count	382765	immune
+neut	continuous	30140	continuous-30140-both_sexes--irnt	Neutrophill count	382765	immune
+eos	continuous	30150	continuous-30150-both_sexes--irnt	Eosinophill count	382765	immune
+lymph_pct	continuous	30180	continuous-30180-both_sexes--irnt	Lymphocyte percentage	382770	immune
+mono_pct	continuous	30190	continuous-30190-both_sexes--irnt	Monocyte percentage	382770	immune
+neut_pct	continuous	30200	continuous-30200-both_sexes--irnt	Neutrophill percentage	382770	immune
+eos_pct	continuous	30210	continuous-30210-both_sexes--irnt	Eosinophill percentage	382770	immune
+baso_pct	continuous	30220	continuous-30220-both_sexes--irnt	Basophill percentage	382770	immune
+crp	continuous	30710	continuous-30710-both_sexes--irnt	C-reactive protein	376005	immune
+ualb	continuous	30500	continuous-30500-both_sexes--irnt	Microalbumin in urine	119013	kidney
+ucreat	continuous	30510	continuous-30510-both_sexes--irnt	Creatinine (enzymatic) in urine	383774	kidney
+upot	continuous	30520	continuous-30520-both_sexes--irnt	Potassium in urine	382934	kidney
+usod	continuous	30530	continuous-30530-both_sexes--irnt	Sodium in urine	382952	kidney
+dbili	continuous	30660	continuous-30660-both_sexes--irnt	Direct bilirubin	320418	liver
+tprot	continuous	30860	continuous-30860-both_sexes--irnt	Total protein	344688	liver
+apoa	continuous	30630	continuous-30630-both_sexes--irnt	Apolipoprotein A	343018	lipids
+apob	continuous	30640	continuous-30640-both_sexes--irnt	Apolipoprotein B	374968	lipids
+lpa	continuous	30790	continuous-30790-both_sexes--irnt	Lipoprotein A	299759	lipids
+pef	continuous	3064	continuous-3064-both_sexes--irnt	Peak expiratory flow (PEF)	360076	lung
+pulse	continuous	102	continuous-102-both_sexes--irnt	Pulse rate, automated reading	372555	circulatory
+dbp	continuous	4079	continuous-4079-both_sexes--irnt	Diastolic blood pressure, automated reading	372555	circulatory
+pw_reflection	continuous	4195	continuous-4195-both_sexes--irnt	Pulse wave reflection index	129986	circulatory
+pw_peak	continuous	4196	continuous-4196-both_sexes--irnt	Pulse wave peak to peak time	129917	circulatory
+pw_notch	continuous	4199	continuous-4199-both_sexes--irnt	Position of pulse wave notch	129986	circulatory
+pw_shoulder	continuous	4200	continuous-4200-both_sexes--irnt	Position of the shoulder on the pulse waveform	129986	circulatory
+asi	continuous	21021	continuous-21021-both_sexes--irnt	Pulse wave Arterial Stiffness index	129590	circulatory
+H90	icd10	131258	icd_first_occurrence-131258-both_sexes--	Date H90 first reported (conductive and sensorineural hearing loss)	5967	ear
+H91	icd10	131260	icd_first_occurrence-131260-both_sexes--	Date H91 first reported (other hearing loss)	10662	ear
+H35	icd10	131182	icd_first_occurrence-131182-both_sexes--	Date H35 first reported (other retinal disorders)	8973	eye
+H54	icd10	131212	icd_first_occurrence-131212-both_sexes--	Date H54 first reported (blindness and low vision)	2016	eye
