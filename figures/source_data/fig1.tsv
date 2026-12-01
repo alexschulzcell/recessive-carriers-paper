@@ -1,0 +1,691 @@
+panel	mask	organ	genes	trait	value	quantity	analysis	delta	ci_low	ci_high	p_perm
+B	plof	blood	180	hb	0.389	mean of centered z2 of the organ's genes					
+B	plof	blood	180	mcv	0.75	mean of centered z2 of the organ's genes					
+B	plof	blood	180	rbc	0.386	mean of centered z2 of the organ's genes					
+B	plof	blood	180	plt	0.345	mean of centered z2 of the organ's genes					
+B	plof	blood	180	wbc	0.593	mean of centered z2 of the organ's genes					
+B	plof	blood	180	lymph	0.597	mean of centered z2 of the organ's genes					
+B	plof	blood	180	creat	-0.154	mean of centered z2 of the organ's genes					
+B	plof	blood	180	cysc	0.278	mean of centered z2 of the organ's genes					
+B	plof	blood	180	urate	-0.115	mean of centered z2 of the organ's genes					
+B	plof	blood	180	urea	0.067	mean of centered z2 of the organ's genes					
+B	plof	blood	180	phosphate	0.028	mean of centered z2 of the organ's genes					
+B	plof	blood	180	alt	-0.01	mean of centered z2 of the organ's genes					
+B	plof	blood	180	ast	-0.118	mean of centered z2 of the organ's genes					
+B	plof	blood	180	ggt	-0.343	mean of centered z2 of the organ's genes					
+B	plof	blood	180	bili	0.02	mean of centered z2 of the organ's genes					
+B	plof	blood	180	albumin	0.047	mean of centered z2 of the organ's genes					
+B	plof	blood	180	ldl	0.021	mean of centered z2 of the organ's genes					
+B	plof	blood	180	hdl	0.192	mean of centered z2 of the organ's genes					
+B	plof	blood	180	tg	-0.128	mean of centered z2 of the organ's genes					
+B	plof	blood	180	chol	0.066	mean of centered z2 of the organ's genes					
+B	plof	blood	180	glucose	-0.354	mean of centered z2 of the organ's genes					
+B	plof	blood	180	hba1c	0.166	mean of centered z2 of the organ's genes					
+B	plof	blood	180	fev1	-0.22	mean of centered z2 of the organ's genes					
+B	plof	blood	180	fvc	-0.267	mean of centered z2 of the organ's genes					
+B	plof	blood	180	grip	-0.346	mean of centered z2 of the organ's genes					
+B	plof	blood	180	fluidint	-0.184	mean of centered z2 of the organ's genes					
+B	plof	blood	180	reaction	-0.172	mean of centered z2 of the organ's genes					
+B	plof	blood	180	height	-0.581	mean of centered z2 of the organ's genes					
+B	plof	blood	180	sitheight	-0.54	mean of centered z2 of the organ's genes					
+B	plof	blood	180	ebmd	-0.146	mean of centered z2 of the organ's genes					
+B	plof	blood	180	sbp	-0.268	mean of centered z2 of the organ's genes					
+B	plof	immune	235	hb	0.045	mean of centered z2 of the organ's genes					
+B	plof	immune	235	mcv	0.143	mean of centered z2 of the organ's genes					
+B	plof	immune	235	rbc	0.303	mean of centered z2 of the organ's genes					
+B	plof	immune	235	plt	0.162	mean of centered z2 of the organ's genes					
+B	plof	immune	235	wbc	0.492	mean of centered z2 of the organ's genes					
+B	plof	immune	235	lymph	0.56	mean of centered z2 of the organ's genes					
+B	plof	immune	235	creat	-0.318	mean of centered z2 of the organ's genes					
+B	plof	immune	235	cysc	-0.028	mean of centered z2 of the organ's genes					
+B	plof	immune	235	urate	-0.13	mean of centered z2 of the organ's genes					
+B	plof	immune	235	urea	0.107	mean of centered z2 of the organ's genes					
+B	plof	immune	235	phosphate	0.067	mean of centered z2 of the organ's genes					
+B	plof	immune	235	alt	0.093	mean of centered z2 of the organ's genes					
+B	plof	immune	235	ast	-0.2	mean of centered z2 of the organ's genes					
+B	plof	immune	235	ggt	-0.101	mean of centered z2 of the organ's genes					
+B	plof	immune	235	bili	0.186	mean of centered z2 of the organ's genes					
+B	plof	immune	235	albumin	0.03	mean of centered z2 of the organ's genes					
+B	plof	immune	235	ldl	-0.034	mean of centered z2 of the organ's genes					
+B	plof	immune	235	hdl	0.004	mean of centered z2 of the organ's genes					
+B	plof	immune	235	tg	-0.001	mean of centered z2 of the organ's genes					
+B	plof	immune	235	chol	-0.072	mean of centered z2 of the organ's genes					
+B	plof	immune	235	glucose	-0.07	mean of centered z2 of the organ's genes					
+B	plof	immune	235	hba1c	0.143	mean of centered z2 of the organ's genes					
+B	plof	immune	235	fev1	-0.184	mean of centered z2 of the organ's genes					
+B	plof	immune	235	fvc	-0.157	mean of centered z2 of the organ's genes					
+B	plof	immune	235	grip	-0.108	mean of centered z2 of the organ's genes					
+B	plof	immune	235	fluidint	-0.168	mean of centered z2 of the organ's genes					
+B	plof	immune	235	reaction	-0.016	mean of centered z2 of the organ's genes					
+B	plof	immune	235	height	-0.309	mean of centered z2 of the organ's genes					
+B	plof	immune	235	sitheight	-0.216	mean of centered z2 of the organ's genes					
+B	plof	immune	235	ebmd	-0.14	mean of centered z2 of the organ's genes					
+B	plof	immune	235	sbp	-0.079	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	hb	-0.307	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	mcv	-0.133	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	rbc	-0.036	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	plt	-0.003	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	wbc	-0.13	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	lymph	-0.102	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	creat	0.653	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	cysc	0.652	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	urate	0.802	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	urea	0.493	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	phosphate	0.077	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	alt	-0.101	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	ast	-0.055	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	ggt	0.403	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	bili	-0.066	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	albumin	-0.089	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	ldl	-0.248	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	hdl	-0.257	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	tg	-0.188	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	chol	-0.269	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	glucose	-0.03	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	hba1c	-0.021	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	fev1	0.103	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	fvc	0.034	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	grip	0.002	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	fluidint	-0.535	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	reaction	-0.344	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	height	-0.357	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	sitheight	-0.294	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	ebmd	0.34	mean of centered z2 of the organ's genes					
+B	plof	kidney	75	sbp	0.003	mean of centered z2 of the organ's genes					
+B	plof	liver	33	hb	0.021	mean of centered z2 of the organ's genes					
+B	plof	liver	33	mcv	-0.393	mean of centered z2 of the organ's genes					
+B	plof	liver	33	rbc	-0.018	mean of centered z2 of the organ's genes					
+B	plof	liver	33	plt	0.527	mean of centered z2 of the organ's genes					
+B	plof	liver	33	wbc	0.084	mean of centered z2 of the organ's genes					
+B	plof	liver	33	lymph	-0.453	mean of centered z2 of the organ's genes					
+B	plof	liver	33	creat	-0.122	mean of centered z2 of the organ's genes					
+B	plof	liver	33	cysc	-0.582	mean of centered z2 of the organ's genes					
+B	plof	liver	33	urate	-0.447	mean of centered z2 of the organ's genes					
+B	plof	liver	33	urea	-0.107	mean of centered z2 of the organ's genes					
+B	plof	liver	33	phosphate	-0.092	mean of centered z2 of the organ's genes					
+B	plof	liver	33	alt	0.344	mean of centered z2 of the organ's genes					
+B	plof	liver	33	ast	-0.086	mean of centered z2 of the organ's genes					
+B	plof	liver	33	ggt	1.994	mean of centered z2 of the organ's genes					
+B	plof	liver	33	bili	0.711	mean of centered z2 of the organ's genes					
+B	plof	liver	33	albumin	0.824	mean of centered z2 of the organ's genes					
+B	plof	liver	33	ldl	0.079	mean of centered z2 of the organ's genes					
+B	plof	liver	33	hdl	-0.061	mean of centered z2 of the organ's genes					
+B	plof	liver	33	tg	0.159	mean of centered z2 of the organ's genes					
+B	plof	liver	33	chol	0.068	mean of centered z2 of the organ's genes					
+B	plof	liver	33	glucose	-0.188	mean of centered z2 of the organ's genes					
+B	plof	liver	33	hba1c	-0.469	mean of centered z2 of the organ's genes					
+B	plof	liver	33	fev1	-0.041	mean of centered z2 of the organ's genes					
+B	plof	liver	33	fvc	0.092	mean of centered z2 of the organ's genes					
+B	plof	liver	33	grip	-0.304	mean of centered z2 of the organ's genes					
+B	plof	liver	33	fluidint	-0.526	mean of centered z2 of the organ's genes					
+B	plof	liver	33	reaction	-0.15	mean of centered z2 of the organ's genes					
+B	plof	liver	33	height	-0.304	mean of centered z2 of the organ's genes					
+B	plof	liver	33	sitheight	-0.278	mean of centered z2 of the organ's genes					
+B	plof	liver	33	ebmd	-0.189	mean of centered z2 of the organ's genes					
+B	plof	liver	33	sbp	-0.092	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	hb	-0.06	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	mcv	-0.326	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	rbc	-0.033	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	plt	-0.717	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	wbc	-0.594	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	lymph	-0.802	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	creat	-0.358	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	cysc	-1.227	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	urate	-0.903	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	urea	0.014	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	phosphate	-0.322	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	alt	0.094	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	ast	-0.391	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	ggt	-0.443	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	bili	-0.437	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	albumin	-0.488	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	ldl	2.197	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	hdl	5.885	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	tg	1.442	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	chol	3.331	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	glucose	-0.594	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	hba1c	0.438	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	fev1	-1.098	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	fvc	-1.218	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	grip	-0.539	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	fluidint	0.513	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	reaction	-0.275	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	height	-1.029	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	sitheight	-0.923	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	ebmd	-0.488	mean of centered z2 of the organ's genes					
+B	plof	lipids	16	sbp	-0.65	mean of centered z2 of the organ's genes					
+B	plof	lung	91	hb	0.041	mean of centered z2 of the organ's genes					
+B	plof	lung	91	mcv	-0.309	mean of centered z2 of the organ's genes					
+B	plof	lung	91	rbc	-0.195	mean of centered z2 of the organ's genes					
+B	plof	lung	91	plt	-0.146	mean of centered z2 of the organ's genes					
+B	plof	lung	91	wbc	0.038	mean of centered z2 of the organ's genes					
+B	plof	lung	91	lymph	0.251	mean of centered z2 of the organ's genes					
+B	plof	lung	91	creat	-0.392	mean of centered z2 of the organ's genes					
+B	plof	lung	91	cysc	-0.366	mean of centered z2 of the organ's genes					
+B	plof	lung	91	urate	0.043	mean of centered z2 of the organ's genes					
+B	plof	lung	91	urea	0.12	mean of centered z2 of the organ's genes					
+B	plof	lung	91	phosphate	0.145	mean of centered z2 of the organ's genes					
+B	plof	lung	91	alt	0.01	mean of centered z2 of the organ's genes					
+B	plof	lung	91	ast	-0.173	mean of centered z2 of the organ's genes					
+B	plof	lung	91	ggt	0.145	mean of centered z2 of the organ's genes					
+B	plof	lung	91	bili	0.367	mean of centered z2 of the organ's genes					
+B	plof	lung	91	albumin	-0.011	mean of centered z2 of the organ's genes					
+B	plof	lung	91	ldl	0.313	mean of centered z2 of the organ's genes					
+B	plof	lung	91	hdl	-0.125	mean of centered z2 of the organ's genes					
+B	plof	lung	91	tg	0.147	mean of centered z2 of the organ's genes					
+B	plof	lung	91	chol	0.219	mean of centered z2 of the organ's genes					
+B	plof	lung	91	glucose	0.242	mean of centered z2 of the organ's genes					
+B	plof	lung	91	hba1c	0.13	mean of centered z2 of the organ's genes					
+B	plof	lung	91	fev1	-0.165	mean of centered z2 of the organ's genes					
+B	plof	lung	91	fvc	-0.118	mean of centered z2 of the organ's genes					
+B	plof	lung	91	grip	-0.052	mean of centered z2 of the organ's genes					
+B	plof	lung	91	fluidint	0.045	mean of centered z2 of the organ's genes					
+B	plof	lung	91	reaction	-0.089	mean of centered z2 of the organ's genes					
+B	plof	lung	91	height	-0.253	mean of centered z2 of the organ's genes					
+B	plof	lung	91	sitheight	-0.009	mean of centered z2 of the organ's genes					
+B	plof	lung	91	ebmd	0.05	mean of centered z2 of the organ's genes					
+B	plof	lung	91	sbp	0.095	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	hb	-0.149	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	mcv	0.071	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	rbc	-0.178	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	plt	-0.208	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	wbc	0.195	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	lymph	-0.041	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	creat	0.096	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	cysc	-0.185	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	urate	0.156	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	urea	0.145	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	phosphate	0.063	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	alt	0.0	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	ast	0.169	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	ggt	-0.069	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	bili	-0.039	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	albumin	-0.23	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	ldl	-0.194	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	hdl	-0.074	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	tg	0.01	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	chol	-0.148	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	glucose	0.096	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	hba1c	-0.075	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	fev1	-0.075	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	fvc	-0.061	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	grip	0.037	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	fluidint	0.123	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	reaction	0.177	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	height	0.01	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	sitheight	0.167	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	ebmd	0.002	mean of centered z2 of the organ's genes					
+B	plof	muscle	190	sbp	0.211	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	hb	-0.001	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	mcv	0.001	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	rbc	0.026	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	plt	0.032	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	wbc	-0.041	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	lymph	-0.066	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	creat	0.011	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	cysc	-0.003	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	urate	-0.065	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	urea	-0.02	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	phosphate	-0.003	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	alt	0.035	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	ast	0.04	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	ggt	0.068	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	bili	-0.04	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	albumin	0.019	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	ldl	0.011	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	hdl	0.011	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	tg	0.031	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	chol	0.009	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	glucose	0.055	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	hba1c	-0.031	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	fev1	-0.008	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	fvc	-0.099	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	grip	0.055	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	fluidint	0.059	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	reaction	0.099	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	height	-0.213	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	sitheight	-0.074	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	ebmd	0.036	mean of centered z2 of the organ's genes					
+B	plof	nervous	998	sbp	0.063	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	hb	-0.159	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	mcv	-0.051	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	rbc	-0.127	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	plt	-0.226	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	wbc	-0.127	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	lymph	-0.194	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	creat	0.098	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	cysc	0.089	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	urate	-0.031	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	urea	0.029	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	phosphate	-0.089	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	alt	-0.157	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	ast	-0.054	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	ggt	-0.254	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	bili	-0.063	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	albumin	-0.113	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	ldl	0.021	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	hdl	-0.112	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	tg	-0.22	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	chol	-0.022	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	glucose	0.006	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	hba1c	-0.191	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	fev1	0.091	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	fvc	0.274	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	grip	0.096	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	fluidint	0.002	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	reaction	-0.099	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	height	0.944	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	sitheight	0.602	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	ebmd	0.028	mean of centered z2 of the organ's genes					
+B	plof	skeletal	391	sbp	0.01	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	hb	-0.026	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	mcv	-0.134	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	rbc	-0.176	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	plt	0.346	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	wbc	0.097	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	lymph	-0.033	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	creat	0.267	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	cysc	0.102	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	urate	-0.356	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	urea	0.157	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	phosphate	0.137	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	alt	0.028	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	ast	0.025	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	ggt	-0.188	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	bili	0.085	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	albumin	0.256	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	ldl	0.383	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	hdl	-0.16	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	tg	-0.053	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	chol	0.348	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	glucose	-0.094	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	hba1c	-0.074	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	fev1	-0.025	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	fvc	0.143	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	grip	-0.115	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	fluidint	-0.023	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	reaction	-0.11	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	height	-0.308	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	sitheight	-0.178	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	ebmd	-0.32	mean of centered z2 of the organ's genes					
+B	plof	circulatory	123	sbp	-0.003	mean of centered z2 of the organ's genes					
+B	syn	blood	188	hb	0.12	mean of centered z2 of the organ's genes					
+B	syn	blood	188	mcv	-0.099	mean of centered z2 of the organ's genes					
+B	syn	blood	188	rbc	0.171	mean of centered z2 of the organ's genes					
+B	syn	blood	188	plt	-0.003	mean of centered z2 of the organ's genes					
+B	syn	blood	188	wbc	0.033	mean of centered z2 of the organ's genes					
+B	syn	blood	188	lymph	0.079	mean of centered z2 of the organ's genes					
+B	syn	blood	188	creat	-0.148	mean of centered z2 of the organ's genes					
+B	syn	blood	188	cysc	-0.253	mean of centered z2 of the organ's genes					
+B	syn	blood	188	urate	0.14	mean of centered z2 of the organ's genes					
+B	syn	blood	188	urea	-0.008	mean of centered z2 of the organ's genes					
+B	syn	blood	188	phosphate	0.198	mean of centered z2 of the organ's genes					
+B	syn	blood	188	alt	0.053	mean of centered z2 of the organ's genes					
+B	syn	blood	188	ast	-0.003	mean of centered z2 of the organ's genes					
+B	syn	blood	188	ggt	-0.168	mean of centered z2 of the organ's genes					
+B	syn	blood	188	bili	0.05	mean of centered z2 of the organ's genes					
+B	syn	blood	188	albumin	-0.218	mean of centered z2 of the organ's genes					
+B	syn	blood	188	ldl	-0.026	mean of centered z2 of the organ's genes					
+B	syn	blood	188	hdl	0.072	mean of centered z2 of the organ's genes					
+B	syn	blood	188	tg	-0.019	mean of centered z2 of the organ's genes					
+B	syn	blood	188	chol	0.042	mean of centered z2 of the organ's genes					
+B	syn	blood	188	glucose	-0.036	mean of centered z2 of the organ's genes					
+B	syn	blood	188	hba1c	-0.074	mean of centered z2 of the organ's genes					
+B	syn	blood	188	fev1	-0.068	mean of centered z2 of the organ's genes					
+B	syn	blood	188	fvc	-0.044	mean of centered z2 of the organ's genes					
+B	syn	blood	188	grip	0.167	mean of centered z2 of the organ's genes					
+B	syn	blood	188	fluidint	-0.0	mean of centered z2 of the organ's genes					
+B	syn	blood	188	reaction	0.202	mean of centered z2 of the organ's genes					
+B	syn	blood	188	height	-0.009	mean of centered z2 of the organ's genes					
+B	syn	blood	188	sitheight	0.069	mean of centered z2 of the organ's genes					
+B	syn	blood	188	ebmd	-0.115	mean of centered z2 of the organ's genes					
+B	syn	blood	188	sbp	-0.107	mean of centered z2 of the organ's genes					
+B	syn	immune	250	hb	0.176	mean of centered z2 of the organ's genes					
+B	syn	immune	250	mcv	-0.047	mean of centered z2 of the organ's genes					
+B	syn	immune	250	rbc	0.165	mean of centered z2 of the organ's genes					
+B	syn	immune	250	plt	0.005	mean of centered z2 of the organ's genes					
+B	syn	immune	250	wbc	0.042	mean of centered z2 of the organ's genes					
+B	syn	immune	250	lymph	0.12	mean of centered z2 of the organ's genes					
+B	syn	immune	250	creat	-0.121	mean of centered z2 of the organ's genes					
+B	syn	immune	250	cysc	-0.135	mean of centered z2 of the organ's genes					
+B	syn	immune	250	urate	0.016	mean of centered z2 of the organ's genes					
+B	syn	immune	250	urea	-0.002	mean of centered z2 of the organ's genes					
+B	syn	immune	250	phosphate	-0.129	mean of centered z2 of the organ's genes					
+B	syn	immune	250	alt	-0.05	mean of centered z2 of the organ's genes					
+B	syn	immune	250	ast	-0.046	mean of centered z2 of the organ's genes					
+B	syn	immune	250	ggt	-0.265	mean of centered z2 of the organ's genes					
+B	syn	immune	250	bili	-0.18	mean of centered z2 of the organ's genes					
+B	syn	immune	250	albumin	-0.229	mean of centered z2 of the organ's genes					
+B	syn	immune	250	ldl	-0.02	mean of centered z2 of the organ's genes					
+B	syn	immune	250	hdl	0.15	mean of centered z2 of the organ's genes					
+B	syn	immune	250	tg	-0.162	mean of centered z2 of the organ's genes					
+B	syn	immune	250	chol	0.006	mean of centered z2 of the organ's genes					
+B	syn	immune	250	glucose	-0.011	mean of centered z2 of the organ's genes					
+B	syn	immune	250	hba1c	-0.0	mean of centered z2 of the organ's genes					
+B	syn	immune	250	fev1	0.064	mean of centered z2 of the organ's genes					
+B	syn	immune	250	fvc	0.063	mean of centered z2 of the organ's genes					
+B	syn	immune	250	grip	0.118	mean of centered z2 of the organ's genes					
+B	syn	immune	250	fluidint	0.056	mean of centered z2 of the organ's genes					
+B	syn	immune	250	reaction	0.047	mean of centered z2 of the organ's genes					
+B	syn	immune	250	height	0.291	mean of centered z2 of the organ's genes					
+B	syn	immune	250	sitheight	0.181	mean of centered z2 of the organ's genes					
+B	syn	immune	250	ebmd	-0.16	mean of centered z2 of the organ's genes					
+B	syn	immune	250	sbp	0.059	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	hb	0.005	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	mcv	-0.31	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	rbc	-0.149	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	plt	-0.492	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	wbc	-0.231	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	lymph	-0.164	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	creat	-0.136	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	cysc	0.126	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	urate	0.023	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	urea	-0.211	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	phosphate	-0.229	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	alt	-0.117	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	ast	-0.229	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	ggt	-0.22	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	bili	0.157	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	albumin	-0.127	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	ldl	-0.085	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	hdl	0.618	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	tg	0.303	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	chol	-0.019	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	glucose	0.079	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	hba1c	0.341	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	fev1	0.62	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	fvc	0.618	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	grip	-0.114	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	fluidint	0.171	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	reaction	-0.31	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	height	0.35	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	sitheight	-0.147	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	ebmd	0.088	mean of centered z2 of the organ's genes					
+B	syn	kidney	75	sbp	-0.206	mean of centered z2 of the organ's genes					
+B	syn	liver	37	hb	-0.321	mean of centered z2 of the organ's genes					
+B	syn	liver	37	mcv	0.075	mean of centered z2 of the organ's genes					
+B	syn	liver	37	rbc	-0.59	mean of centered z2 of the organ's genes					
+B	syn	liver	37	plt	-0.44	mean of centered z2 of the organ's genes					
+B	syn	liver	37	wbc	-0.399	mean of centered z2 of the organ's genes					
+B	syn	liver	37	lymph	-0.315	mean of centered z2 of the organ's genes					
+B	syn	liver	37	creat	0.633	mean of centered z2 of the organ's genes					
+B	syn	liver	37	cysc	-0.118	mean of centered z2 of the organ's genes					
+B	syn	liver	37	urate	0.038	mean of centered z2 of the organ's genes					
+B	syn	liver	37	urea	-0.009	mean of centered z2 of the organ's genes					
+B	syn	liver	37	phosphate	0.243	mean of centered z2 of the organ's genes					
+B	syn	liver	37	alt	0.111	mean of centered z2 of the organ's genes					
+B	syn	liver	37	ast	0.028	mean of centered z2 of the organ's genes					
+B	syn	liver	37	ggt	-0.006	mean of centered z2 of the organ's genes					
+B	syn	liver	37	bili	0.175	mean of centered z2 of the organ's genes					
+B	syn	liver	37	albumin	0.387	mean of centered z2 of the organ's genes					
+B	syn	liver	37	ldl	0.235	mean of centered z2 of the organ's genes					
+B	syn	liver	37	hdl	-0.289	mean of centered z2 of the organ's genes					
+B	syn	liver	37	tg	-0.137	mean of centered z2 of the organ's genes					
+B	syn	liver	37	chol	0.133	mean of centered z2 of the organ's genes					
+B	syn	liver	37	glucose	0.522	mean of centered z2 of the organ's genes					
+B	syn	liver	37	hba1c	0.578	mean of centered z2 of the organ's genes					
+B	syn	liver	37	fev1	-0.044	mean of centered z2 of the organ's genes					
+B	syn	liver	37	fvc	0.08	mean of centered z2 of the organ's genes					
+B	syn	liver	37	grip	-0.158	mean of centered z2 of the organ's genes					
+B	syn	liver	37	fluidint	0.034	mean of centered z2 of the organ's genes					
+B	syn	liver	37	reaction	0.119	mean of centered z2 of the organ's genes					
+B	syn	liver	37	height	-0.27	mean of centered z2 of the organ's genes					
+B	syn	liver	37	sitheight	-0.086	mean of centered z2 of the organ's genes					
+B	syn	liver	37	ebmd	-0.136	mean of centered z2 of the organ's genes					
+B	syn	liver	37	sbp	-0.076	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	hb	0.215	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	mcv	-0.404	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	rbc	0.154	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	plt	0.582	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	wbc	-0.398	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	lymph	-0.269	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	creat	-0.281	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	cysc	0.285	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	urate	-0.733	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	urea	-0.577	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	phosphate	0.207	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	alt	0.045	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	ast	-0.438	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	ggt	-0.283	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	bili	0.432	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	albumin	0.19	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	ldl	0.755	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	hdl	0.078	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	tg	0.174	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	chol	0.953	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	glucose	-0.326	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	hba1c	0.916	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	fev1	0.39	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	fvc	0.364	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	grip	0.811	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	fluidint	-0.324	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	reaction	-0.399	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	height	-0.34	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	sitheight	-0.699	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	ebmd	-0.296	mean of centered z2 of the organ's genes					
+B	syn	lipids	17	sbp	-0.783	mean of centered z2 of the organ's genes					
+B	syn	lung	97	hb	-0.014	mean of centered z2 of the organ's genes					
+B	syn	lung	97	mcv	-0.197	mean of centered z2 of the organ's genes					
+B	syn	lung	97	rbc	0.151	mean of centered z2 of the organ's genes					
+B	syn	lung	97	plt	-0.273	mean of centered z2 of the organ's genes					
+B	syn	lung	97	wbc	-0.124	mean of centered z2 of the organ's genes					
+B	syn	lung	97	lymph	-0.186	mean of centered z2 of the organ's genes					
+B	syn	lung	97	creat	-0.23	mean of centered z2 of the organ's genes					
+B	syn	lung	97	cysc	0.149	mean of centered z2 of the organ's genes					
+B	syn	lung	97	urate	0.015	mean of centered z2 of the organ's genes					
+B	syn	lung	97	urea	-0.092	mean of centered z2 of the organ's genes					
+B	syn	lung	97	phosphate	-0.017	mean of centered z2 of the organ's genes					
+B	syn	lung	97	alt	-0.181	mean of centered z2 of the organ's genes					
+B	syn	lung	97	ast	-0.094	mean of centered z2 of the organ's genes					
+B	syn	lung	97	ggt	-0.071	mean of centered z2 of the organ's genes					
+B	syn	lung	97	bili	-0.015	mean of centered z2 of the organ's genes					
+B	syn	lung	97	albumin	-0.218	mean of centered z2 of the organ's genes					
+B	syn	lung	97	ldl	-0.104	mean of centered z2 of the organ's genes					
+B	syn	lung	97	hdl	0.315	mean of centered z2 of the organ's genes					
+B	syn	lung	97	tg	-0.183	mean of centered z2 of the organ's genes					
+B	syn	lung	97	chol	-0.038	mean of centered z2 of the organ's genes					
+B	syn	lung	97	glucose	-0.066	mean of centered z2 of the organ's genes					
+B	syn	lung	97	hba1c	-0.173	mean of centered z2 of the organ's genes					
+B	syn	lung	97	fev1	0.508	mean of centered z2 of the organ's genes					
+B	syn	lung	97	fvc	0.579	mean of centered z2 of the organ's genes					
+B	syn	lung	97	grip	0.274	mean of centered z2 of the organ's genes					
+B	syn	lung	97	fluidint	0.041	mean of centered z2 of the organ's genes					
+B	syn	lung	97	reaction	-0.294	mean of centered z2 of the organ's genes					
+B	syn	lung	97	height	0.302	mean of centered z2 of the organ's genes					
+B	syn	lung	97	sitheight	0.098	mean of centered z2 of the organ's genes					
+B	syn	lung	97	ebmd	0.153	mean of centered z2 of the organ's genes					
+B	syn	lung	97	sbp	-0.012	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	hb	-0.195	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	mcv	-0.022	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	rbc	-0.142	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	plt	0.115	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	wbc	0.177	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	lymph	-0.054	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	creat	-0.104	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	cysc	-0.151	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	urate	0.114	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	urea	-0.096	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	phosphate	0.053	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	alt	0.16	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	ast	-0.045	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	ggt	0.113	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	bili	-0.08	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	albumin	0.1	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	ldl	-0.16	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	hdl	0.163	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	tg	0.21	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	chol	-0.094	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	glucose	-0.141	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	hba1c	0.149	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	fev1	0.127	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	fvc	0.122	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	grip	-0.025	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	fluidint	-0.07	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	reaction	-0.079	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	height	0.005	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	sitheight	-0.059	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	ebmd	-0.078	mean of centered z2 of the organ's genes					
+B	syn	muscle	202	sbp	-0.016	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	hb	-0.024	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	mcv	0.066	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	rbc	-0.007	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	plt	0.061	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	wbc	0.021	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	lymph	0.009	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	creat	-0.0	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	cysc	0.023	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	urate	-0.036	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	urea	0.034	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	phosphate	-0.014	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	alt	0.003	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	ast	-0.015	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	ggt	0.014	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	bili	-0.074	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	albumin	0.113	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	ldl	-0.001	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	hdl	-0.026	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	tg	0.057	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	chol	-0.025	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	glucose	0.006	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	hba1c	-0.104	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	fev1	-0.014	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	fvc	-0.038	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	grip	0.011	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	fluidint	0.019	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	reaction	0.037	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	height	-0.096	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	sitheight	-0.045	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	ebmd	-0.001	mean of centered z2 of the organ's genes					
+B	syn	nervous	1069	sbp	0.045	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	hb	0.014	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	mcv	-0.143	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	rbc	-0.001	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	plt	-0.185	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	wbc	-0.149	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	lymph	-0.001	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	creat	0.1	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	cysc	0.114	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	urate	-0.038	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	urea	-0.039	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	phosphate	0.034	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	alt	-0.034	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	ast	0.101	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	ggt	0.123	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	bili	0.108	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	albumin	-0.057	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	ldl	0.048	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	hdl	-0.151	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	tg	-0.076	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	chol	0.042	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	glucose	0.034	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	hba1c	-0.022	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	fev1	0.04	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	fvc	0.051	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	grip	-0.015	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	fluidint	-0.088	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	reaction	0.0	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	height	0.116	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	sitheight	0.114	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	ebmd	-0.019	mean of centered z2 of the organ's genes					
+B	syn	skeletal	410	sbp	-0.02	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	hb	-0.036	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	mcv	-0.137	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	rbc	-0.017	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	plt	-0.241	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	wbc	0.251	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	lymph	0.001	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	creat	-0.025	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	cysc	-0.048	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	urate	0.041	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	urea	-0.11	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	phosphate	0.045	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	alt	0.187	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	ast	0.091	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	ggt	-0.041	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	bili	0.124	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	albumin	-0.182	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	ldl	0.106	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	hdl	0.264	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	tg	-0.042	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	chol	0.187	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	glucose	-0.102	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	hba1c	0.052	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	fev1	0.028	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	fvc	0.052	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	grip	-0.065	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	fluidint	-0.146	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	reaction	-0.114	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	height	0.121	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	sitheight	0.05	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	ebmd	-0.245	mean of centered z2 of the organ's genes					
+B	syn	circulatory	134	sbp	-0.05	mean of centered z2 of the organ's genes					
+C	plof				10.426	Z_perm	Main analysis (N1)				
+C	plof				8.6683	Z_perm	Stratified permutation (N1s)				
+C	plof				6.9346	Z_perm	Effect size |z|/√n (N1s)				
+C	plof				7.8789	Z_perm	Carriers, lowest tertile				
+C	plof				4.437	Z_perm	Carriers, middle tertile				
+C	plof				5.9395	Z_perm	Carriers, highest tertile				
+C	plof				11.331	Z_perm	z² not capped				
+C	plof				7.4	Z_perm	One fixed trait per organ				
+C	plof				8.2	Z_perm	Synonymous signal subtracted				
+C	plof				7.6	Z_perm	Top 10 genes removed				
+C	plof				4.3	Z_perm	Top 25 genes removed				
+C	plof				2.6	Z_perm	Top 50 genes removed				
+C	plof				9.2	Z_perm	Organ threshold 0.1				
+C	plof				7.3	Z_perm	Organ threshold 0.5				
+C	plof				6.0912	Z_perm	40 new traits (pre-specified)				
+C	plof				8.7 to 9.8	Z_perm	Leave one organ out (range over 6 organs)				
+C	mislc				11.532	Z_perm	Main analysis (N1)				
+C	mislc				9.1879	Z_perm	Stratified permutation (N1s)				
+C	mislc				6.334	Z_perm	Effect size |z|/√n (N1s)				
+C	mislc				5.2809	Z_perm	Carriers, lowest tertile				
+C	mislc				5.4445	Z_perm	Carriers, middle tertile				
+C	mislc				7.9654	Z_perm	Carriers, highest tertile				
+C	mislc				11.575	Z_perm	z² not capped				
+C	mislc				8.7	Z_perm	One fixed trait per organ				
+C	mislc				9.2	Z_perm	Synonymous signal subtracted				
+C	mislc				7.9	Z_perm	Top 10 genes removed				
+C	mislc				4.2	Z_perm	Top 25 genes removed				
+C	mislc				1.7	Z_perm	Top 50 genes removed				
+C	mislc				9.6	Z_perm	Organ threshold 0.1				
+C	mislc				9.3	Z_perm	Organ threshold 0.5				
+C	mislc				6.8439	Z_perm	40 new traits (pre-specified)				
+C	mislc				9.2 to 10.3	Z_perm	Leave one organ out (range over 6 organs)				
+C	syn				2.6133	Z_perm	Main analysis (N1)				
+C	syn				2.1452	Z_perm	Stratified permutation (N1s)				
+C	syn				1.2438	Z_perm	Effect size |z|/√n (N1s)				
+C	syn				1.7419	Z_perm	Carriers, lowest tertile				
+C	syn				0.43475	Z_perm	Carriers, middle tertile				
+C	syn				2.183	Z_perm	Carriers, highest tertile				
+C	syn				2.9964	Z_perm	z² not capped				
+C	syn				2.2	Z_perm	One fixed trait per organ				
+C	syn					Z_perm	Synonymous signal subtracted				
+C	syn				0.8	Z_perm	Top 10 genes removed				
+C	syn				-0.2	Z_perm	Top 25 genes removed				
+C	syn				-1.3	Z_perm	Top 50 genes removed				
+C	syn				1.8	Z_perm	Organ threshold 0.1				
+C	syn				2.1	Z_perm	Organ threshold 0.5				
+C	syn				0.35253	Z_perm	40 new traits (pre-specified)				
+C	syn				2.1 to 2.9	Z_perm	Leave one organ out (range over 6 organs)				
+D	plof	lipids	17		9.9794	Z_perm (N1), all traits of the organ		3.724	0.2965	7.152	0.000999
+D	plof	skeletal	429		5.9261	Z_perm (N1), all traits of the organ		0.7469	0.4098	1.084	0.000999
+D	plof	immune	261		4.5146	Z_perm (N1), all traits of the organ		0.649	0.3342	0.9638	0.000999
+D	plof	liver	38		4.3284	Z_perm (N1), all traits of the organ		0.9206	-0.01627	1.858	0.000999
+D	plof	blood	197		4.1985	Z_perm (N1), all traits of the organ		0.5976	0.04551	1.15	0.001998
+D	plof	kidney	80		3.7734	Z_perm (N1), all traits of the organ		0.6667	-0.08319	1.417	0.004995
+D	plof	nervous	1144		2.6546	Z_perm (N1), all traits of the organ		0.1971	0.05508	0.339	0.002997
+D	plof	muscle	211		0.20006	Z_perm (N1), all traits of the organ		0.04332	-0.2469	0.3335	0.3956
+D	plof	circulatory	137		-0.033704	Z_perm (N1), all traits of the organ		-0.003994	-0.3927	0.3847	0.5005
+D	plof	lung	102		-0.6681	Z_perm (N1), all traits of the organ		-0.1595	-0.4795	0.1606	0.7423
+D	plof	glucose	5		-0.99958	Z_perm (N1), all traits of the organ		-0.7066	-2.877	1.464	0.8971
+D	mislc	lipids	17		12.123	Z_perm (N1), all traits of the organ		4.948	0.007458	9.888	0.000999
+D	mislc	skeletal	429		5.0426	Z_perm (N1), all traits of the organ		0.6429	0.3192	0.9665	0.000999
+D	mislc	immune	261		6.0449	Z_perm (N1), all traits of the organ		1.008	0.4063	1.61	0.000999
+D	mislc	liver	38		3.7061	Z_perm (N1), all traits of the organ		0.8202	-0.165	1.805	0.001998
+D	mislc	blood	197		3.9922	Z_perm (N1), all traits of the organ		0.5352	0.06879	1.002	0.000999
+D	mislc	kidney	80		4.7808	Z_perm (N1), all traits of the organ		0.9562	0.03019	1.882	0.000999
+D	mislc	nervous	1144		2.0967	Z_perm (N1), all traits of the organ		0.1276	0.003012	0.2522	0.02697
+D	mislc	muscle	211		1.7274	Z_perm (N1), all traits of the organ		0.2499	-0.1358	0.6355	0.04995
+D	mislc	circulatory	137		-0.82779	Z_perm (N1), all traits of the organ		-0.1384	-0.4499	0.1731	0.7982
+D	mislc	lung	102		-0.1028	Z_perm (N1), all traits of the organ		-0.02567	-0.3665	0.3152	0.5405
+D	mislc	glucose	5		0.16465	Z_perm (N1), all traits of the organ		0.06698	-0.6242	0.7581	0.3606

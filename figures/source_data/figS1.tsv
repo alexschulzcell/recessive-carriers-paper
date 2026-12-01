@@ -1,0 +1,60 @@
+panel	analysis	mask	z	p	n	organ	trait	mean_d	stratum	fraction	perm_mean	perm_sd
+A	All pairs	plof	3.004	0.001998	4570							
+A	All pairs	mislc	2.818	0.005994	4853							
+A	All pairs	syn	-0.8375	0.8002	4853							
+A	Locus-adjusted	plof	2.407	0.01299	4208							
+A	Locus-adjusted	mislc	2.962	0.001998	4511							
+A	Without top 10 genes	plof	2.18	0.02098	4534							
+A	Without top 10 genes	mislc	2.61	0.004995	4817							
+A	Without top 25 genes	plof	1.585	0.06793	4492							
+A	Without top 25 genes	mislc	2.018	0.02797	4775							
+A	Fixed primary trait	plof	2.87	0.003996	2202							
+A	Fixed primary trait	mislc	2.754	0.003996	2342							
+A	Primary trait + locus	plof	2.165	0.007992	2027							
+A	Primary trait + locus	mislc	2.745	0.005994	2168							
+A	Without blood	plof	2.938	0.000999	4030							
+A	Without immune	plof	2.793	0.002997	4102							
+A	Without liver	plof	2.916	0.001998	4405							
+A	Without lipids	plof	3.032	0.002997	4538							
+A	Without lung	plof	2.917	0.001998	4388							
+A	Without muscle	plof	2.978	0.001998	4380							
+A	Without nervous	plof	2.317	0.01499	2580							
+A	Without kidney	plof	2.589	0.005994	4345							
+A	Without skeletal	plof	2.241	0.01499	3792							
+A	Mixed pairs, descriptive	plof	1.145	0.1289	885							
+A	Mixed pairs, descriptive	mislc	-1.341	0.9091	925							
+A	Mixed pairs, descriptive	syn	-0.1746	0.5834	925							
+B					16	lipids	hdl	-0.2715				
+B					33	liver	ast	-0.1207				
+B					33	liver	albumin	-0.1124				
+B					91	lung	fev1	-0.0249				
+B					180	blood	rbc	-0.0214				
+B					91	lung	fvc	-0.002				
+B					996	nervous	reaction	0.0038				
+B					33	liver	alt	0.0161				
+B					75	kidney	urea	0.017				
+B					180	blood	hb	0.0369				
+B					234	immune	wbc	0.04				
+B					190	muscle	grip	0.0424				
+B					994	nervous	fluidint	0.049				
+B					234	immune	lymph	0.0586				
+B					33	liver	bili	0.0605				
+B					389	skeletal	sitheight	0.0869				
+B					180	blood	plt	0.1058				
+B					16	lipids	tg	0.1134				
+B					389	skeletal	height	0.1293				
+B					75	kidney	creat	0.1643				
+B					75	kidney	cysc	0.187				
+B					33	liver	ggt	0.3713				
+C		plof		0.029	4570				all	0.5311	0.5185	0.0069
+C		plof		0.1179	4133				|z| < 2 (no signal)	0.5221	0.5143	0.0069
+C		plof		0.1349	324				|z| 2-3	0.5957	0.5646	0.0281
+C		plof		0.2298	113				|z| > 3 (clear signal)	0.6726	0.6253	0.065
+C		mislc		0.036	4853				all	0.5267	0.5142	0.0068
+C		mislc		0.037	4380				|z| < 2 (no signal)	0.5235	0.5115	0.0069
+C		mislc		0.6643	338				|z| 2-3	0.5355	0.5471	0.0265
+C		mislc		0.2717	135				|z| > 3 (clear signal)	0.6074	0.5643	0.07
+C		syn		0.5964	4853				all	0.5007	0.5022	0.0066
+C		syn		0.5335	4511				|z| < 2 (no signal)	0.5008	0.5012	0.007
+C		syn		0.7133	305				|z| 2-3	0.4984	0.5153	0.027
+C		syn		0.5165	37				|z| > 3 (clear signal)	0.5135	0.5126	0.0881

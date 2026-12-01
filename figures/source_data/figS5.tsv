@@ -1,0 +1,18 @@
+panel	quantity	observed	null_mean	null_sd	z	p	n
+B	HIP sensitivity in disease conditions	0.3914	0.0002	0.0061	64.19	0.001	
+B	fraction of disease conditions with HIP also sensitive	0.5976	0.5047			0.001	
+C	diagonal	0.3914	6.352e-05	0.005771	67.82		1.956e+05
+C	compound_other_batch	0.09676	0.001083	0.006042	15.84		3.145e+04
+C	compound_same_batch	0.07914	0.0002944	0.004929	16		6.707e+04
+C	batch_other_compound	-0.02045	-0.0001045	0.001085	-18.75		2.106e+06
+D	same compound	0.3347	0.0001	0.0084	40.01		2.367e+04
+D	same compound, other day	0.1062	0.0009338	0.007963	13.22		2.225e+05
+D	same day, other compound	-0.0008081	-0.0007294	0.007123	-0.01104		8.819e+04
+E	Spearman rho of gene values	0.3221				1.525e-62	2546
+F	P3 Hoepfner-UKB	-0.0389				0.765	320
+F	P3 Hillenmeyer-UKB	0.0326				0.2875	309
+F	yeast h, batch split 0	0.1746					
+F	yeast h, batch split 1	0.1851					
+F	yeast h, batch split 2	0.1478					
+F	yeast h, batch split 3	0.169					
+F	yeast h, batch split 4	0.1839					

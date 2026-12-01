@@ -1,0 +1,82 @@
+panel	row	variant_class	value	quantity	n	p	n_genes	perm_mean	perm_sd	z
+B	UKB (gene burden)	plof	10.03	Z						
+B	UKB (gene burden)	missense_or_coding	8.794	Z						
+B	UKB (gene burden)	synonymous	-1.144	Z						
+B	UKB (gene burden)	plof_control	-0.3199	Z						
+B	G&H (gene burden)	plof	1.832	Z						
+B	G&H (gene burden)	missense_or_coding	1.32	Z						
+B	G&H (gene burden)	synonymous	-0.5152	Z						
+B	G&H (gene burden)	plof_control	-1.292	Z						
+B	G&H (variant level)	plof	3.022	Z						
+B	G&H (variant level)	missense_or_coding	1.791	Z						
+B	G&H (variant level)	synonymous		Z						
+B	G&H (variant level)	plof_control	-1.484	Z						
+B	FMS (variant level)	plof	2.662	Z						
+B	FMS (variant level)	missense_or_coding	2.164	Z						
+B	FMS (variant level)	synonymous		Z						
+B	FMS (variant level)	plof_control	0.2344	Z						
+B	Exome chip (variant level)	plof	3.225	Z						
+B	Exome chip (variant level)	missense_or_coding	5.273	Z						
+B	Exome chip (variant level)	synonymous		Z						
+B	Exome chip (variant level)	plof_control	0.01515	Z						
+B	FinnGen (variant level)	plof	4.198	Z						
+B	FinnGen (variant level)	missense_or_coding	5.894	Z						
+B	FinnGen (variant level)	synonymous		Z						
+B	FinnGen (variant level)	plof_control	-0.1394	Z						
+B	BBJ (variant level)	plof		Z						
+B	BBJ (variant level)	missense_or_coding	5.108	Z						
+B	BBJ (variant level)	synonymous		Z						
+B	BBJ (variant level)	plof_control		Z						
+C	UKB (gene burden)	plof	10.4	Z						
+C	UKB (gene burden)	missense_or_coding	11.1	Z						
+C	UKB (gene burden)	synonymous	2.6	Z						
+C	G&H (gene burden)	plof	0.7167	Z						
+C	G&H (gene burden)	missense_or_coding	3.827	Z						
+C	G&H (gene burden)	synonymous	0.2689	Z						
+C	G&H (variant level)	plof	0.4308	Z						
+C	G&H (variant level)	missense_or_coding	0.5072	Z						
+C	G&H (variant level)	synonymous		Z						
+C	FMS (variant level)	plof	0.9426	Z						
+C	FMS (variant level)	missense_or_coding	4.348	Z						
+C	FMS (variant level)	synonymous		Z						
+C	Exome chip (variant level)	plof	-0.04963	Z						
+C	Exome chip (variant level)	missense_or_coding	4.985	Z						
+C	Exome chip (variant level)	synonymous		Z						
+C	FinnGen (variant level)	plof	4.163	Z						
+C	FinnGen (variant level)	missense_or_coding	6.063	Z						
+C	FinnGen (variant level)	synonymous		Z						
+C	BBJ (variant level)	plof	0.8599	Z						
+C	BBJ (variant level)	missense_or_coding	4.561	Z						
+C	BBJ (variant level)	synonymous		Z						
+D	UKB (gene burden)	plof	5.496	Z						
+D	UKB (gene burden)	missense_or_coding	4.147	Z						
+D	UKB (gene burden)	synonymous	-0.4891	Z						
+D	G&H (gene burden)	plof	2.291	Z						
+D	G&H (gene burden)	missense_or_coding	3.177	Z						
+D	G&H (gene burden)	synonymous	0.7149	Z						
+D	G&H (variant level)	plof	1.102	Z						
+D	G&H (variant level)	missense_or_coding	1.958	Z						
+D	G&H (variant level)	synonymous		Z						
+D	FMS (variant level)	plof	-1.042	Z						
+D	FMS (variant level)	missense_or_coding	1.087	Z						
+D	FMS (variant level)	synonymous		Z						
+D	Exome chip (variant level)	plof	0.2856	Z						
+D	Exome chip (variant level)	missense_or_coding	2.568	Z						
+D	Exome chip (variant level)	synonymous		Z						
+D	FinnGen (variant level)	plof	2.657	Z						
+D	FinnGen (variant level)	missense_or_coding	3.35	Z						
+D	FinnGen (variant level)	synonymous		Z						
+D	BBJ (variant level)	plof	1.793	Z						
+D	BBJ (variant level)	missense_or_coding	-0.5518	Z						
+D	BBJ (variant level)	synonymous		Z						
+E	UKB–G&H	plof	0.0863	Spearman rho	707	0.0135				
+E	UKB–FinnGen	plof	0.0167	Spearman rho	96	0.4398				
+E	UKB–BBJ	plof	0.1818	Spearman rho	33	0.1659				
+E	FinnGen–G&H	plof	-0.0286	Spearman rho	93	0.6042				
+E	BBJ–G&H	plof	-0.0249	Spearman rho	32	0.5572				
+E	FinnGen–BBJ	plof	-0.6786	Spearman rho	7	0.949				
+E	FinnGen–BBJ	coding	0.007201	Spearman rho	861	0.4128				
+F	FG	plof	0.1012	mean z in the predicted direction	202	0.0865	94	0.0574	0.0304	1.442
+F	FG	plofmis	0.0904	mean z in the predicted direction	1934	0.029	913	0.0689	0.0115	1.876
+F	BBJ	plof	0.3015	mean z in the predicted direction	67	0.4938	35	0.2988	0.0382	0.0698
+F	BBJ	plofmis	0.0075	mean z in the predicted direction	1723	0.944	835	0.0223	0.0095	-1.551

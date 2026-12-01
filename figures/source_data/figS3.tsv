@@ -1,0 +1,24 @@
+panel	analysis	fraction_matching	fraction_other	z	p	mask	n
+A	Heterozygous (pre-specified)	0.1503	0.1202	0.9331	0.1738		
+A	Homozygous (positive control)	0.361	0.2642	7.014	0.0001		
+B	directional plof			0.248	0.4025	plof	2324
+B	directional mislc			0.6479	0.2581	mislc	2469
+B	directional syn			1.821	0.0357	syn	2469
+B	z2 plof			1.394	0.0827	plof	2324
+B	z2 mislc			1.882	0.031	mislc	2469
+B	z2 syn			0.3531	0.3634	syn	2469
+B	Without blood			-0.0515	0.5167	plof	2144
+B	Without immune			0.1826	0.4338	plof	2092
+B	Without liver			0.192	0.4238	plof	2291
+B	Without lipids			0.239	0.3998	plof	2309
+B	Without lung			0.4481	0.3258	plof	2233
+B	Without muscle			-0.311	0.6212	plof	2137
+B	Without nervous			0.4323	0.3393	plof	1329
+B	Without kidney			0.1662	0.4333	plof	2249
+B	Without skeletal			0.7451	0.2259	plof	1935
+B	Without circulatory			0.2487	0.3908	plof	2202
+B	Without glucose			0.2381	0.4118	plof	2319
+C	Tissue specificity → LOEUF (P1)			0.3691	0.3616		1410
+C	Cell-type specificity → LOEUF			0.6465	0.2604		1408
+C	Tissue specificity → $s_{het}$			1.186	0.1163		1410
+C	Tissue specificity → LoF obs/exp			0.5663	0.2887		1410

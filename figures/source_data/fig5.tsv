@@ -1,0 +1,45 @@
+panel	mask	group	value	n	cohort	definition	p	criterion_met	organ	cell_type	tissue_difference	cell_type_difference	n_genes	fraction	fraction_synonymous	quantity	observed	null_mean	null_sd	z_perm	p_perm
+A	plof	tertile 1	0.03969	624																	
+A	plof	tertile 2	0.139	620																	
+A	plof	tertile 3	0.3361	625																	
+A	mislc	tertile 1	-0.0424	670																	
+A	mislc	tertile 2	0.1426	668																	
+A	mislc	tertile 3	0.5171	674																	
+B	plof				UKB	W1	0.007999200079992	True													
+B	plof				UKB	W2a	0.120987901209879	False													
+B	plof				UKB	W2b	0.0071992800719928	True													
+B	plof				UKB	W3	0.0876912308769123	False													
+B	plof				G&H	W1	"test   set 
+T3_W1  plof    0.15097
+Name: p, dtype: float64"	True													
+B	plof				G&H	W2b	"test    set 
+T3_W2b  plof    0.137772
+Name: p, dtype: float64"	True													
+B	mislc				UKB	W1	0.0036996300369963	True													
+B	mislc				UKB	W2a	0.0247975202479752	False													
+B	mislc				UKB	W2b	9.999000099990002e-05	True													
+B	mislc				UKB	W3	0.0066993300669933	False													
+B	mislc				G&H	W1	"test   set
+T3_W1  mis    0.007598
+Name: p, dtype: float64"	True													
+B	mislc				G&H	W2b	"test    set
+T3_W2b  mis    0.0016
+Name: p, dtype: float64"	True													
+C									lipids	hepatocyte	3.369	3.291	16								
+C									liver	hepatocyte	-0.8326	1.139	32								
+C									blood	erythroid/MK	0.5011	0.8382	177								
+C									kidney	tubule cell	0.8851	0.7593	72								
+C									circulatory	cardiomyocyte	1.003	0.6796	117								
+C									muscle	myocyte	0.4886	0.4795	178								
+C									immune	leukocyte	0.08979	0.4584	228								
+C									lung	pneumocyte	0.4042	0.2178	77								
+C									glucose	β cell	-3.07	0.05597	5								
+C									nervous	neuron	0.04183	-0.1316	988								
+D		tertile 1		199	UKB									0.5126	0.5474						
+D		tertile 2		202	UKB									0.5396	0.4176						
+D		tertile 3		257	UKB									0.677	0.5333						
+D		tertile 1		19	G&H									0.421	0.619						
+D		tertile 2		29	G&H									0.6552	0.5172						
+D		tertile 3		41	G&H									0.5854	0.6071						
+E																HIP sensitivity in the gene's conditions (z)	0.3914	0.0002	0.0061	64.19	0.001
+E																Conditions with HIP also sensitive (fraction)	0.5976	0.5047			0.001

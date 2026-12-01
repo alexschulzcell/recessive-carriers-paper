@@ -1,0 +1,9 @@
+panel	status	n_pairs	cohort_size	pairs_testable
+A	confirmed	166		
+A	opposite	67		
+A	silent_measurable	2306		
+A	not_yet_measurable	3680		
+A	excluded_clonal_haematopoiesis	4		
+B			5e+05	40
+B			1.4e+06	182
+B			5e+06	1306

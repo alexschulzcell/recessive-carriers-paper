@@ -1,0 +1,185 @@
+panel	symbol	trait	sds_before_correction	sds_patients	sds_source	h	analysis	n	median_h	q1	q3	h_literature	h_ukb	median_h_other	p	rho
+A	UNC13D	plt	-3.547	-8	recalculated, log-normal											
+A	UNC13D	hb	-5.467	-5.467	recalculated, linear											
+A	ITGB2	wbc	14.32	6.358	recalculated, log-normal											
+A	CDAN1	hb	-5.4	-5.4	recalculated, linear											
+A	CDAN1	plt	0.6	0.6907	recalculated, log-normal											
+A	SLC10A1	alt	1.39	1.334	recalculated, log-normal											
+A	OBSL1	height	-4.49	-4.49	SDS reported by the study											
+A	TBCE	height	-8.8	-8	SDS reported by the study											
+A	SLC25A13	bili	32.87	8	recalculated, log-normal											
+A	SLC25A13	ggt	53.71	8	recalculated, log-normal											
+A	VDR	height	-3.3	-3.3	SDS reported by the study											
+A	SLC10A1	bili	32.12	7.955	recalculated, log-normal											
+A	ITGB2	lymph	1.786	1.615	recalculated, log-normal											
+A	PCNT	height	-10.3	-8	SDS reported by the study											
+A	SBDS	hb	-0.5333	-0.5333	recalculated, linear											
+A	SBDS	plt	-1.667	-2.066	recalculated, log-normal											
+A	IL10RA	wbc	1.042	1.062	recalculated, log-normal											
+A	TRNT1	mcv	-4.65	-4.65	recalculated, linear											
+A	TRNT1	hb	-7.372	-7.372	recalculated, linear											
+A	SERPINF1	height	-3.386	-3.386	SDS reported by the study											
+A	CDT1	height	-3.6	-3.6	SDS reported by the study											
+A	DOCK8	lymph	-1.478	-1.849	recalculated, log-normal											
+A	MOCOS	urate	-5.647	-8	recalculated, log-normal											
+A	G6PC3	lymph	-2.542	-4.268	recalculated, log-normal											
+A	TMPRSS6	mcv	-5.733	-5.733	recalculated, linear											
+A	TMPRSS6	hb	-6.133	-6.133	recalculated, linear											
+A	G6PC3	wbc	-2.24	-3.175	recalculated, log-normal											
+A	GALNS	height	-3.2	-3.2	SDS reported by the study											
+A	FAN1	creat	24.96	8	recalculated, log-normal											
+A	GPI	mcv	5.8	5.8	recalculated, linear											
+A	GPI	hb	-4.6	-4.6	recalculated, linear											
+A	TBX15	height	-5.55	-5.55	SDS reported by the study											
+A	FKBP10	height	-5.97	-5.97	SDS reported by the study											
+A	DOCK8	wbc	0.68	0.7608	recalculated, log-normal											
+A	ABCG5	tg	0.3529	0.5802	recalculated, log-normal											
+A	TONSL	height	-5.61	-5.61	SDS reported by the study											
+A	SLC26A2	height	-5.14	-5.14	SDS reported by the study											
+A	MAN2B1	height	-1.13	-1.13	SDS reported by the study											
+A	TCIRG1	height	-2.65	-2.65	SDS reported by the study											
+A	CANT1	height	-8.46	-8	SDS reported by the study											
+A	ORC1	height	-7.1	-7.1	SDS reported by the study											
+A	SLC22A12	urate	-4.978	-8	recalculated, log-normal											
+A	TMEM38B	height	-1.27	-1.27	SDS reported by the study											
+A	ZMPSTE24	height	-4.81	-4.81	SDS reported by the study											
+A	POR	height	0.72	0.72	SDS reported by the study											
+A	CTSK	height	-3.9	-3.9	SDS reported by the study											
+A	CUL7	height	-4.33	-4.33	SDS reported by the study											
+A	TAP1	wbc	0.8589	0.9022	recalculated, log-normal											
+A	ORC4	height	-5.2	-5.2	SDS reported by the study											
+A	ORC6	height	-2.5	-2.5	SDS reported by the study											
+A	ADA2	lymph	-2.736	-4.746	recalculated, log-normal											
+A	ERCC6L2	plt	-3.707	-8	recalculated, log-normal											
+A	CYP27B1	height	-4	-4	SDS reported by the study											
+A	EXOC6B	height	-4.34	-4.34	SDS reported by the study											
+A	ARSK	height	-1.77	-1.77	SDS reported by the study											
+A	IL7R	lymph	-3.118	-6.918	recalculated, log-normal											
+A	ADA2	wbc	-2.982	-5.176	recalculated, log-normal											
+A	ERCC6L2	hb	-3.47	-3.47	recalculated, linear											
+A	TMEM53	height	-3.58	-3.58	SDS reported by the study											
+A	PCYT1A	height	-7.48	-7.48	SDS reported by the study											
+A	CSGALNACT1	height	-2.29	-2.29	SDS reported by the study											
+A	DONSON	height	-4.25	-4.25	SDS reported by the study											
+A	CHST3	height	-8.53	-8	SDS reported by the study											
+A	KDELR2	height	-3.83	-3.83	SDS reported by the study											
+A	ADAMTSL2	height	-2.78	-2.78	SDS reported by the study											
+A	SNX10	height	-3.2	-3.2	SDS reported by the study											
+A	PLOD2	height	-3.78	-3.78	SDS reported by the study											
+A	NBEAL2	plt	-5.289	-8	recalculated, log-normal											
+A	MMP2	height	-3.5	-3.5	SDS reported by the study											
+A	TFR2	hb	-1.75	-1.75	recalculated, linear											
+A	NANS	height	-5.3	-5.3	SDS reported by the study											
+A	NPR3	height	3.62	3.62	SDS reported by the study											
+A	NBEAL2	hb	-2.1	-2.1	recalculated, linear											
+A	NBEAL2	mcv	-3.6	-3.6	recalculated, linear											
+A	TMEM165	height	-6.87	-6.87	SDS reported by the study											
+A	XYLT2	height	-3.2	-3.2	SDS reported by the study											
+A	KYNU	height	-3.03	-3.03	SDS reported by the study											
+A	SLC25A38	hb	-6.47	-6.47	recalculated, linear											
+A	SLC25A38	mcv	-2.375	-2.375	recalculated, linear											
+A	GALE	hb	-1.8	-1.8	recalculated, linear											
+A	GALE	plt	-3.844	-8	recalculated, log-normal											
+A	ZBTB24	lymph	-1.075	-1.183	recalculated, log-normal											
+A	IL12RB1	wbc	-0.648	-0.5896	recalculated, log-normal											
+A	CIITA	wbc	0.7326	0.8045	recalculated, log-normal											
+A	CIITA	lymph	-1.588	-1.984	recalculated, log-normal											
+B	UNC13D	plt				-0.0036										
+B	UNC13D	hb				0.0034										
+B	ITGB2	wbc				0.0327										
+B	CDAN1	hb				-0.0121										
+B	CDAN1	plt				-0.0557										
+B	SLC10A1	alt				-0.0375										
+B	OBSL1	height				0.0097										
+B	TBCE	height				-0.0006										
+B	SLC25A13	bili				0.011										
+B	SLC25A13	ggt				0.0069										
+B	VDR	height				0.0283										
+B	SLC10A1	bili				0.0012										
+B	ITGB2	lymph				0.0231										
+B	PCNT	height				0.0055										
+B	SBDS	hb				-0.0207										
+B	SBDS	plt				-0.0023										
+B	IL10RA	wbc				0.1538										
+B	TRNT1	mcv				0.0014										
+B	TRNT1	hb				-0.0016										
+B	SERPINF1	height				-0.0233										
+B	CDT1	height				0.0049										
+B	DOCK8	lymph				0.0247										
+B	MOCOS	urate				0.0091										
+B	G6PC3	lymph				0.0331										
+B	TMPRSS6	mcv				0.0717										
+B	TMPRSS6	hb				0.042										
+B	G6PC3	wbc				0.0337										
+B	GALNS	height				-0.0038										
+B	FAN1	creat				-0.0019										
+B	GPI	mcv				0.007										
+B	GPI	hb				0.0126										
+B	TBX15	height				0.0345										
+B	FKBP10	height				0.0072										
+B	DOCK8	wbc				0.0911										
+B	ABCG5	tg				0.0056										
+B	TONSL	height				-0.0018										
+B	SLC26A2	height				0.005										
+B	MAN2B1	height				0.0658										
+B	TCIRG1	height				0.0147										
+B	CANT1	height				0.0203										
+B	ORC1	height				0.0131										
+B	SLC22A12	urate				0.1814										
+B	TMEM38B	height				0.0978										
+B	ZMPSTE24	height				-0.0027										
+B	POR	height				0.1591										
+B	CTSK	height				0.0102										
+B	CUL7	height				0.0147										
+B	TAP1	wbc				-0.0926										
+B	ORC4	height				-0.0197										
+B	ORC6	height				0.0307										
+B	ADA2	lymph				0.0242										
+B	ERCC6L2	plt				-0.0018										
+B	CYP27B1	height				0.0177										
+B	EXOC6B	height				-0.0075										
+B	ARSK	height				0.0481										
+B	IL7R	lymph				0.0092										
+B	ADA2	wbc				0.0108										
+B	ERCC6L2	hb				0.0092										
+B	TMEM53	height				0.0469										
+B	PCYT1A	height				0.0099										
+B	CSGALNACT1	height				0.0503										
+B	DONSON	height				0.0096										
+B	CHST3	height				0.0232										
+B	KDELR2	height				0.0798										
+B	ADAMTSL2	height				0.0509										
+B	SNX10	height				-0.0108										
+B	PLOD2	height				-0.0489										
+B	NBEAL2	plt				0.0288										
+B	MMP2	height				0.0602										
+B	TFR2	hb				-0.0944										
+B	NANS	height				-0.0175										
+B	NPR3	height				0.1008										
+B	NBEAL2	hb				-0.0137										
+B	NBEAL2	mcv				-0.0258										
+B	TMEM165	height				-0.0075										
+B	XYLT2	height				0.0169										
+B	KYNU	height				-0.0098										
+B	SLC25A38	hb				-0.0106										
+B	SLC25A38	mcv				-0.0075										
+B	GALE	hb				0.0446										
+B	GALE	plt				0.0104										
+B	ZBTB24	lymph				-0.0863										
+B	IL12RB1	wbc				0.0124										
+B	CIITA	wbc				-0.1442										
+B	CIITA	lymph				0.0062										
+C							Height, main test (UKB)	40	0.01167	-0.002009	0.03758					
+C							Height, without capped values	36	0.01167	-0.002941	0.04717					
+C							Height, ≥ 8 patients per study	19	0.009716	0.002189	0.02431					
+C							All traits	85	0.009212	-0.003613	0.02876					
+C							All traits except height	45	0.006929	-0.007462	0.02421					
+C							All traits, without capped values	72	0.009423	-0.007482	0.03281					
+C							All traits, ≥ 8 patients per study	46	0.008154	-0.00135	0.03161					
+C							AstraZeneca carrier effects only	25	0.02876	0.00551	0.05026					
+D	TMPRSS6	mcv						8				-0.2558	0.07171			
+D	TMPRSS6	hb						8				-0.06522	0.04202			
+D	NANS	height						6				-0.01509	-0.01753			
+D	NPR3	height						2				0.3011	0.1008			
+D							H2		0.0116					0.007204	0.2163	
+D							H3	83							0.2766	0.06603
