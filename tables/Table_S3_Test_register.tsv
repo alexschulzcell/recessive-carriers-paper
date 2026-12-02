@@ -13,7 +13,7 @@ No.	Topic	Test	Status	Pre-specification document	Data	Main result	Outcome
 12	Selection	Constraint, generalized	exploratory	–	GeneBayes	follows general dosage sensitivity	descriptive
 13	Skeleton	IGF-1: local rather than systemic effect	exploratory	–	Genebass	median in the opposite direction	met
 14	Skeleton	Leg share of the height effect	exploratory	–	Genebass	Nosology genes with a height association (27) vs other height genes (256): 0.64 vs 0.57, P 0.016; recessive dysplasia genes only (15): P 0.093 (corrected; the previous version assigned P 0.016 to the 15 genes)	met
-15	Skeleton	Matrix rule outside the nosology	exploratory	–	Genebass	OR 2.6, P 0.005	met
+15	Skeleton	Matrix rule not in the Nosology	exploratory	–	Genebass	OR 2.6, P 0.005	met
 16	Skeleton	Time split: newly described dysplasia genes	exploratory	–	Genebass	adjusted P 0.08, weak AUC	not met
 17	Mouse	Heterozygous mice (IMPC)	exploratory	–	IMPC	group null; direction ρ 0.28, P 0.04	descriptive
 18	Ancestry	Non-European ancestries (AstraZeneca)	exploratory	–	AstraZeneca PheWAS	7 of 9 pairs, P 0.09	not met (power)
@@ -30,7 +30,7 @@ No.	Topic	Test	Status	Pre-specification document	Data	Main result	Outcome
 29	Replication	main-product genes, coding variants (variant level)	exploratory	–	G&H, FMS, exome chip	W1 Fisher P 2 × 10⁻⁴ (pLoF not met)	met
 30	Replication	G&H gene burden: height, organ-matched enrichment, rule	exploratory	–	G&H	missense met; pLoF height P 0.04, others not significant	partly met
 31	Cell-type specificity	W4, cell type of the main product	pre-specified	PRAEREG_stufe9.md (A)	Genebass, HPA	P 0.010; missense 0.0001	met
-32	Population	Population-level summaries	pre-specified (descriptive); deviation: triglycerides, platelets, creatinine and white pair count added	PRAEREG_stufe9.md (B)	Genebass	18.6% carry a rare pLoF variant in a recessive dysplasia gene (corrected from 59%, which included common variants not in the burden tests); carriers in genes with a height association: 0.39% of the lower tail	descriptive
+32	Population	Population-level summaries	pre-specified (descriptive); deviation: triglycerides, platelets, creatinine and white cell count added	PRAEREG_stufe9.md (B)	Genebass	18.6% carry a rare pLoF variant in a recessive dysplasia gene (corrected from 59%, which included common variants not in the burden tests); carriers in genes with a height association: 0.39% of the lower tail	descriptive
 33	Dominance	H1: h > 0 and < 0.5 (height)	pre-specified; deviation: restricted to height; β_het from Genebass with ≥ 5 carriers without quality flags	PRAEREG_stufe9.md (C)	literature, Genebass	median h 0.0117, P 0.0003	met
 34	Dominance	H2: h higher for main-product genes	pre-specified	PRAEREG_stufe9.md (C)	literature, Genebass	P 0.22	not met
 35	Dominance	H3: h correlated with s_het	pre-specified	PRAEREG_stufe9.md (C)	literature, Genebass	ρ 0.07, P 0.28	not met

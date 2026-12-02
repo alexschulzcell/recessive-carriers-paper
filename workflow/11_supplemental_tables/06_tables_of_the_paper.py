@@ -44,11 +44,12 @@ NUMBER = {"tests": 1, "docs": 2, "register": 3, "genes": 4, "traits": 5, "bias":
 
 # shorthand of the first submission -> terms of the paper (applied to text columns of the first-submission tables);
 # longer patterns first, so that "producer cell" is replaced before "cell"
-OLD_TERMS = [(r"\bdz\b", "Z_perm"),
+OLD_TERMS = [(r"\bdz\b", "Z_perm"), (r"outside the [Nn]osology", "not in the Nosology"),
              (r"[Pp]roducer[- ]cell rule", "Cell-type specificity"), (r"[Pp]roducer[- ]cell types?", "cell type of the main product"),
+             (r"Producer[- ]cells?", "Cell type of the main product"),
              (r"[Pp]roducer[- ]cells?", "cell type of the main product"), (r"[Mm]ain[- ]product rule", "main-product genes"),
              (r"[Oo]rgan[- ]diagonal", "organ-matched enrichment"), (r"\bdiagonal\b", "organ-matched enrichment"),
-             (r"\bcells\b", "pairs"), (r"\bcell\b(?! type)", "pair"),
+             (r"\bcells\b", "pairs"), (r"(?<!white )\bcell\b(?! type| count)", "pair"),
              (r"[Ff]rozen prediction", "recorded prediction"),
              (r"2,470 recessive genes \(z²\)", "1,972 organ-assigned recessive genes (z²)")]
 
@@ -114,6 +115,7 @@ tables["tests"] = ("Statistical tests", pd.DataFrame([
 
 # ---------- S2 pre-specification documents ----------
 docs = pd.read_csv(FIRST / "Table_S1_pre-specification_documents.tsv", sep="\t")
+docs["content"] = docs["content"].map(plain_terms)
 revision = config.REPO_DIR / "prespecification" / "PRAEREG_revision.md"
 docs = pd.concat([docs, pd.DataFrame([dict(
     document="PRAEREG_revision.md",
