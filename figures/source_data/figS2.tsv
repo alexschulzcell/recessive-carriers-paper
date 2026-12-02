@@ -98,7 +98,7 @@ B	VDR	height				0.0283
 B	SLC10A1	bili				0.0012										
 B	ITGB2	lymph				0.0231										
 B	PCNT	height				0.0055										
-B	SBDS	hb				-0.0207										
+B	SBDS	hb				-0.0208										
 B	SBDS	plt				-0.0023										
 B	IL10RA	wbc				0.1538										
 B	TRNT1	mcv				0.0014										
@@ -137,7 +137,7 @@ B	ORC6	height				0.0307
 B	ADA2	lymph				0.0242										
 B	ERCC6L2	plt				-0.0018										
 B	CYP27B1	height				0.0177										
-B	EXOC6B	height				-0.0075										
+B	EXOC6B	height				-0.0046										
 B	ARSK	height				0.0481										
 B	IL7R	lymph				0.0092										
 B	ADA2	wbc				0.0108										
@@ -169,17 +169,17 @@ B	ZBTB24	lymph				-0.0863
 B	IL12RB1	wbc				0.0124										
 B	CIITA	wbc				-0.1442										
 B	CIITA	lymph				0.0062										
-C							Height, main test (UKB)	40	0.01167	-0.002009	0.03758					
-C							Height, without capped values	36	0.01167	-0.002941	0.04717					
-C							Height, ≥ 8 patients per study	19	0.009716	0.002189	0.02431					
-C							All traits	85	0.009212	-0.003613	0.02876					
-C							All traits except height	45	0.006929	-0.007462	0.02421					
-C							All traits, without capped values	72	0.009423	-0.007482	0.03281					
-C							All traits, ≥ 8 patients per study	46	0.008154	-0.00135	0.03161					
+C							Height, main test (UKB)	40	0.01168	-0.00201	0.03758					
+C							Height, without capped values	36	0.01168	-0.002941	0.04717					
+C							Height, ≥ 8 patients per study	19	0.009716	0.002192	0.02431					
+C							All traits	85	0.009219	-0.003616	0.02876					
+C							All traits except height	45	0.00693	-0.007463	0.02422					
+C							All traits, without capped values	72	0.009427	-0.007463	0.03281					
+C							All traits, ≥ 8 patients per study	46	0.008155	-0.001349	0.03161					
 C							AstraZeneca carrier effects only	25	0.02876	0.00551	0.05026					
 D	TMPRSS6	mcv						8				-0.2558	0.07171			
 D	TMPRSS6	hb						8				-0.06522	0.04202			
 D	NANS	height						6				-0.01509	-0.01753			
 D	NPR3	height						2				0.3011	0.1008			
-D							H2		0.0116					0.007204	0.2163	
-D							H3	83							0.2766	0.06603
+D							H2		0.01161					0.007205	0.219	
+D							H3	83							0.2735	0.06705

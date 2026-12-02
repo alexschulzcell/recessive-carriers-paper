@@ -16,7 +16,7 @@ of the organ-label sets between genes (B = 1000), (i) free, as in `03_organ_matc
 quintile x carrier-number quintile (reviewer 2, point 15).
 Outcomes (reviewer 1 point 2, reviewer 2 points 2 and 14): z^2 capped at 50 (main), z^2 uncapped, z^2 capped at 25,
 |z| / sqrt(carriers) (effect-size proxy on the SD scale), and |beta| of the burden test (winsorised at its 99th
-percentile). Carriers: carriers_final from `02_gene_sets/03_rare_variant_carriers.py` when available, else 2 * CAF * N (gene QC).
+percentile). Carriers: carriers_final from `02_gene_sets/03_rare_variant_carriers.py` when available, else N * (1 - exp(-2 * CAF)) from the gene QC.
 Heterogeneity by power: delta within tertiles of carrier number (gene sets split; permutation within the tertile).
 
 Helpers: fe_models.py.
@@ -52,7 +52,7 @@ if rare_file.exists():
     CARRIER_SOURCE = "rare variants (`02_gene_sets/03_rare_variant_carriers.py`)"
 else:
     rare = None
-    CARRIER_SOURCE = "gene-QC CAF (2 * CAF * N)"
+    CARRIER_SOURCE = "gene-QC CAF (N * (1 - exp(-2 * CAF)))"
 print(f"Genes: {len(GENES)}; traits: {len(TRAITS)}; carriers from {CARRIER_SOURCE}", flush=True)
 
 

@@ -495,21 +495,21 @@ C	phosphate	1				-1.729	-0.5639	4	-0.988	-0.22	0.6773
 C	phosphate	-1				-2.283	0.3328	11	-0.768	-0.22	0.6773								
 D												plof	All pairs (N2)	5.632	Z_perm				
 D												plof	Stratified (N2s)	4.94	Z_perm				
-D												plof	Effect size z/√n (N2s)	5.009	Z_perm				
+D												plof	Effect size z/√n (N2s)	5.01	Z_perm				
 D												plof	Synonymous z as covariate	5.586	Z_perm				
 D												plof	Top 10 genes removed	4.785	Z_perm				
 D												plof	Top 25 genes removed	4.048	Z_perm				
 D												plof	11 traits, within trait (N2w)	4.767	Z_perm				
 D												mislc	All pairs (N2)	4.084	Z_perm				
 D												mislc	Stratified (N2s)	3.336	Z_perm				
-D												mislc	Effect size z/√n (N2s)	2.352	Z_perm				
+D												mislc	Effect size z/√n (N2s)	2.354	Z_perm				
 D												mislc	Synonymous z as covariate	4.099	Z_perm				
 D												mislc	Top 10 genes removed	3.231	Z_perm				
 D												mislc	Top 25 genes removed	2.969	Z_perm				
 D												mislc	11 traits, within trait (N2w)	3.461	Z_perm				
 D												syn	All pairs (N2)	-0.5007	Z_perm				
 D												syn	Stratified (N2s)	-0.7524	Z_perm				
-D												syn	Effect size z/√n (N2s)	-0.4045	Z_perm				
+D												syn	Effect size z/√n (N2s)	-0.4053	Z_perm				
 D												syn	Synonymous z as covariate		Z_perm				
 D												syn	Top 10 genes removed		Z_perm				
 D												syn	Top 25 genes removed		Z_perm				

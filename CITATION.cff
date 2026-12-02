@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
-title: "Heterozygous carriers of recessive disease genes show small trait differences that mirror the disease – code and data"
+title: "Heterozygous carriers of damaging variants in recessive disease genes show small trait differences that resemble the corresponding disease – code and data"
 authors:
   - family-names: Zentgraf
     given-names: Alexander
@@ -13,8 +13,8 @@ authors:
     affiliation: "Institute of Human Genetics, Universitätsklinikum Erlangen, Friedrich-Alexander-Universität Erlangen-Nürnberg"
 license: MIT
 repository-code: "https://github.com/alexschulzcell/recessive-carriers-paper"
-version: "2.1.0"
-date-released: 2026-12-01
+version: "2.1.1"
+date-released: 2026-12-02
 keywords:
   - recessive disease
   - heterozygous carriers

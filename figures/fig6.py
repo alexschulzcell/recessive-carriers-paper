@@ -68,7 +68,7 @@ R1, R2 = 12, 92
 # ---------- A skeletal gene sets ----------
 E = pd.read_csv(RES / "10_skeletal_example/height_enrichment_min10.tsv", sep="\t")
 E = E[(E.stat == "z2") & (E.ctrl == "pool")]
-rows = [("AR_nos", "height", "AR dysplasia"), ("AR_skelsyndr", "height", "AR syndromic"),
+rows = [("AR_nos", "height", "AR dysplasia"), ("AR_skelsyndr", "height", "AR other skeletal"),
         ("AR_nonskel", "height", "AR non-skeletal"), ("AD_nos", "height", "AD dysplasia"),
         ("AR_nos", "bmi", "AR dysplasia"), ("AR_nos", "ldl", "AR dysplasia")]
 ypos = [0, 1, 2, 3, 4.6, 5.6]

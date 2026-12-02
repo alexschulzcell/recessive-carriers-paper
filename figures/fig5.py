@@ -110,7 +110,7 @@ for i, o in enumerate(organs):
                        n_genes=int(cell.n[o])))
 ax.scatter([tissue_v[o] for o in organs], yb - 0.17, s=20, marker="o", facecolor=SURF, edgecolor=BLUE, lw=0.6, zorder=3, label="Tissue (bulk)")
 ax.scatter([cell_v[o] for o in organs], yb + 0.17, s=6, marker="o", color=BLUE, edgecolor="none", lw=0, zorder=4,
-           label="Cell type of main product")
+           label="Main cell type (single cell)")
 ax.set_yticks(yb, [f"{ORGAN_LABEL[o]} ({int(cell.n[o])})" for o in organs])
 ax.set_ylim(len(organs) + 2.1, -0.7)
 ax.set_xlim(-3.4, 4.7)

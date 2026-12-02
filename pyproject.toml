@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rcarriers"
-version = "2.1.0"
-description = "Shared code of the workflow for 'Heterozygous carriers of recessive disease genes show small trait differences that mirror the disease'"
+version = "2.1.1"
+description = "Shared code of the workflow for 'Heterozygous carriers of damaging variants in recessive disease genes show small trait differences that resemble the corresponding disease'"
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = ["numpy", "pandas", "scipy", "matplotlib", "statsmodels", "pyarrow"]

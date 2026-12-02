@@ -3,8 +3,11 @@
 For every gene in the Genebass gene QC this script collects: gene_id, symbol, nosology class (nos_class: AR_only, AD_only,
 AD_AR, XL, other; `02_gene_sets/01_skeletal_nosology.py`) and nosology groups, Mendelian status from HPO/OMIM (inheritance of the OMIM diseases;
 skeletal involvement = any phenotype term below HP:0000924 abnormality of the skeletal system, HP:0004322 short stature
-or HP:0000098 tall stature), gnomAD v2.1.1 LOEUF and CDS length, Genebass CAF per burden set (carriers ~ 2 * CAF * 394,841)
-and the Genebass keep flags. From these it assigns each gene to one gene set: AR_nos (recessive skeletal dysplasia genes),
+or HP:0000098 tall stature), gnomAD v2.1.1 LOEUF and CDS length, Genebass CAF per burden set and the Genebass keep flags. The number of carriers is the
+expected number of people with at least one qualifying allele, N * (1 - exp(-2 * CAF)) with N = 394,841, assuming that
+the variants of a gene occur independently. For rare burden sets this equals 2 * CAF * N; for large missense and synonymous
+sets, whose CAF (a sum of allele frequencies) can exceed 0.5, it keeps the number below N. `02_gene_sets/03_rare_variant_carriers.py`
+later replaces the number for genes whose burden set contains common variants. From these it assigns each gene to one gene set: AR_nos (recessive skeletal dysplasia genes),
 AD_nos, nos_other, AR_skelsyndr (recessive Mendelian genes outside the nosology with skeletal HPO terms), AR_nonskel
 (recessive Mendelian genes without skeletal HPO terms), AD_mendel_other, mendel_mixed, and pool (no Mendelian gene).
 
@@ -15,6 +18,7 @@ Usage:  python workflow/02_gene_sets/02_gene_annotation.py
 """
 from collections import defaultdict
 
+import numpy as np
 import pandas as pd
 
 from rcarriers import config
@@ -31,7 +35,7 @@ U = pd.DataFrame({"gene_id": sorted(set().union(*[set(q.index) for q in qc.value
 U["symbol"] = U.gene_id.map(pd.concat([q.gene_symbol for q in qc.values()]).groupby(level=0).first())
 for s, q in qc.items():
     U[f"caf_{s}"] = U.gene_id.map(q.CAF)
-    U[f"carriers_{s}"] = (2 * U[f"caf_{s}"] * N).round()
+    U[f"carriers_{s}"] = (N * -np.expm1(-2 * U[f"caf_{s}"])).round()  # people with >= 1 qualifying allele
     U[f"keep_{s}"] = U.gene_id.map(q.keep_gene_burden & q.keep_gene_coverage & q.keep_gene_n_var)
 
 # --- HGNC: symbol / alias / previous symbol -> Ensembl

@@ -3,7 +3,7 @@
 Genebass (Karczewski et al., Cell Genomics 2022) reports SAIGE-GENE burden tests for 394,841 UK Biobank exomes. This
 script uses the public API of the Genebass browser (https://main.genebass.org/api). For each phenotype x burden set
 (pLoF, missense|LC, synonymous) it stores all genes with BETA_Burden, Pvalue (SKAT-O), Pvalue_Burden and Pvalue_SKAT.
-For each burden set it also stores the gene QC (CAF = cumulative allele frequency, carriers ~ 2 * CAF * N; keep flags).
+For each burden set it also stores the gene QC (CAF = cumulative allele frequency, carriers ~ N * (1 - exp(-2 * CAF)), see 02_gene_sets/02_gene_annotation.py; keep flags).
 Synonymous variants serve as a variant-level negative control, BMI and LDL as phenotype controls.
 
 Output: config.GENEBASS_DIR / genebass_<trait>_<set>.tsv.gz and genebass_qc_<set>.tsv.gz (existing files are skipped).

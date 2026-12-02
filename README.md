@@ -1,4 +1,4 @@
-# Heterozygous carriers of recessive disease genes show small trait differences that mirror the disease
+# Heterozygous carriers of damaging variants in recessive disease genes show small trait differences that resemble the corresponding disease
 
 Code and data for the paper by **Alexander Zentgraf**, the **Genes & Health Research Team** and **Christian T. Thiel**
 (Institute of Human Genetics, Universitätsklinikum Erlangen, Friedrich-Alexander-Universität Erlangen-Nürnberg).
@@ -100,6 +100,10 @@ FinnGen, BioBank Japan or AlphaMissense are redistributed; the code computes the
 
 ## Versions
 
+- **2.1.1** (December 2026): final version for the resubmission. Carrier numbers are the expected number of people
+  with at least one qualifying variant, N * (1 - exp(-m / N)), so that large missense and synonymous variant sets no longer
+  exceed the number of participants; all scripts use the same carrier numbers. New title of the paper; two figure labels
+  renamed. The main tests are unchanged; estimates that adjust for carrier number changed slightly.
 - **2.1.0** (December 2026): version for the resubmission. Regression models for both main tests, stratified
   permutations, 40 traits added by a pre-specified rule, carrier numbers from rare variants, complete gene and
   association tables, and every figure drawn from the workflow results. The repository was reorganized by the sections

@@ -40,7 +40,7 @@ rows = []
 for t, (organ, gb) in TRAITS.items():
     genes = set(annotation[annotation.set == "AR_nos"].gene_id) if t == "height" else set(members[members.organ == organ].gene_id)
     g = pd.read_csv(config.GENEBASS_DIR / f"genebass_{gb}_plof.tsv.gz", sep="\t")[["gene_id", "Pvalue_Burden"]].dropna().merge(
-        annotation[["gene_id", "symbol", "keep_plof", "carriers_plof", "carriers_rare_plof"]], on="gene_id")
+        annotation[["gene_id", "symbol", "keep_plof", "caf_plof", "carriers_plof", "carriers_rare_plof"]], on="gene_id")
     g = g[g.gene_id.isin(genes) & (g.keep_plof == True) & (g.carriers_plof >= 10)].copy()  # noqa: E712
     g["q"] = multipletests(g.Pvalue_Burden, method="fdr_bh")[1]
     az = pd.read_csv(config.AZPHEWAS_DIR / f"az_{t}_ptv.tsv.gz", sep="\t")
@@ -48,7 +48,7 @@ for t, (organ, gb) in TRAITS.items():
     x = g[g.q < 0.05].merge(az, left_on="symbol", right_on="gene_name")
     all_f = (g.carriers_rare_plof / N).clip(upper=0.5)
     fraction_all = 1 - np.prod(1 - all_f)
-    fraction_all_gene_qc = 1 - np.prod(1 - (g.carriers_plof / N).clip(upper=0.5))   # as in the first submission
+    fraction_all_gene_qc = 1 - np.prod(1 - (2 * g.caf_plof).clip(upper=0.5))   # as in the first submission (2 x Genebass CAF)
     for analysis, sel in [("FDR<0.05", x.index == x.index), ("conservative AZ p<1e-4", x.pvalue < 1e-4)]:
         y = x[sel]
         f = (y.carriers_rare_plof / N).values

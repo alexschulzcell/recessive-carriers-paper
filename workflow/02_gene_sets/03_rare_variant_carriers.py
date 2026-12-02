@@ -14,14 +14,20 @@ them (0.000377), and over all 2,710 genes without common pLoF variants the summe
 and capture-region flags are not applied.
 Per gene and set:
   n_variants, caf_rare = sum of allele frequencies,
-  carriers = sum over variants of (allele count - homozygote count), i.e. individuals with at least one rare qualifying
-             allele, ignoring the (negligible) overlap of individuals carrying two different rare variants,
+  carriers = expected number of individuals with at least one rare qualifying allele, N * (1 - exp(-m / N)), where
+             m = sum over variants of (allele count - homozygote count) and variants are assumed to occur independently
+             (for pLoF variants m / N is small and the number equals m; for large missense and synonymous sets the formula
+             accounts for people who carry several different rare variants and keeps the number below N),
   homozygotes = sum of homozygote counts (observed individuals homozygous for a rare qualifying variant),
   expected_biallelic_hwe = N * caf_rare^2 (homozygous or compound heterozygous under Hardy-Weinberg),
   n_common_variants = filter-passing variants of the set with allele frequency >= 1 % (not in the burden test),
-  carriers_final = carrier number for downstream analyses: the gene-QC number 2 * CAF * N (`02_gene_sets/02_gene_annotation.py`) if the set has no
-             common variant, otherwise the rare-variant reconstruction (carrier_source says which),
+  carriers_final = carrier number for downstream analyses: the gene-QC number N * (1 - exp(-2 * CAF))
+             (`02_gene_sets/02_gene_annotation.py`) if the set has no common variant, otherwise the rare-variant
+             reconstruction (carrier_source says which),
 and, for comparison, the gene-QC CAF and carrier number used before.
+The script then writes carriers_final back into the carrier columns of 02_gene_sets/gene_annotation.tsv.gz (the gene-QC
+numbers are kept as carriers_gene_qc_<set>), so that all later scripts use the same carrier numbers. The >= 10 carrier
+filter is unaffected: no gene changes sides.
 
 Input: config.DATA_DIR / genebass_variant_qc / <gene_id>.tsv.gz (`01_download/05_genebass_variant_qc.py`), 02_gene_sets/gene_annotation.tsv.gz (`02_gene_sets/02_gene_annotation.py`).
 Output: 02_gene_sets/rare_variant_carriers.tsv and the log.
@@ -34,7 +40,11 @@ from rcarriers import config
 
 N = 394841
 D = config.DATA_DIR / "genebass_variant_qc"
-A = pd.read_csv(config.results("02_gene_sets/gene_annotation.tsv.gz"), sep="\t").set_index("gene_id")
+ANNOTATION = config.results("02_gene_sets/gene_annotation.tsv.gz")
+A = pd.read_csv(ANNOTATION, sep="\t").set_index("gene_id")
+for s in ["plof", "mislc", "syn"]:          # gene-QC numbers (kept when the script runs a second time)
+    if f"carriers_gene_qc_{s}" not in A.columns:
+        A[f"carriers_gene_qc_{s}"] = A[f"carriers_{s}"]
 MIN_CALL_RATE = 0.5
 MIS = {"missense_variant", "inframe_insertion", "inframe_deletion"}
 
@@ -58,18 +68,28 @@ for f in sorted(D.glob("*.tsv.gz")):
         caf = x.allele_frequency.sum()
         hom = x.homozygote_count.fillna(0).sum()
         r.update({f"n_variants_{s}": int(len(x)), f"caf_rare_{s}": caf,
-                  f"carriers_{s}": int((x.allele_count - x.homozygote_count.fillna(0)).sum()),
+                  f"carriers_{s}": int(round(N * -np.expm1(-(x.allele_count - x.homozygote_count.fillna(0)).sum() / N))),
                   f"homozygotes_{s}": int(hom), f"expected_biallelic_hwe_{s}": N * caf ** 2,
-                  f"caf_gene_qc_{s}": A[f"caf_{s}"].get(g), f"carriers_gene_qc_{s}": A[f"carriers_{s}"].get(g),
+                  f"caf_gene_qc_{s}": A[f"caf_{s}"].get(g), f"carriers_gene_qc_{s}": A[f"carriers_gene_qc_{s}"].get(g),
                   f"n_common_variants_{s}": n_common})
         # carriers used downstream: the Genebass gene-QC number when the burden set has no common variant (then the
         # gene-QC CAF describes exactly the variants in the test), else the reconstruction from the rare variants
-        qc = A[f"carriers_{s}"].get(g)
+        qc = A[f"carriers_gene_qc_{s}"].get(g)
         r[f"carriers_final_{s}"] = qc if (n_common == 0 and pd.notna(qc)) else r[f"carriers_{s}"]
         r[f"carrier_source_{s}"] = "gene_qc" if (n_common == 0 and pd.notna(qc)) else "rare_variant_reconstruction"
     rows.append(r)
 R = pd.DataFrame(rows)
 R.to_csv(config.results("02_gene_sets/rare_variant_carriers.tsv"), sep="\t", index=False, float_format="%.6g")
+
+# carrier numbers of the gene annotation := carriers_final (same numbers in every later script)
+for s in ["plof", "mislc", "syn"]:
+    old = A[f"carriers_gene_qc_{s}"]
+    # only genes with a Genebass burden test in this set (gene-QC number present); others keep NaN
+    A[f"carriers_{s}"] = R.set_index("gene_id")[f"carriers_final_{s}"].reindex(A.index).where(old.notna()).fillna(old)
+    assert ((old >= 10) == (A[f"carriers_{s}"] >= 10)).all(), f"[{s}] the >= 10 carrier filter would change"
+    assert (A[f"carriers_{s}"].dropna() <= N).all(), f"[{s}] carrier number above N"
+A.reset_index().to_csv(ANNOTATION, sep="\t", index=False, compression="gzip")
+print("gene annotation updated with carriers_final (gene-QC numbers kept as carriers_gene_qc_<set>)")
 
 pd.set_option("display.width", 250)
 print(f"Genes: {len(R)}")

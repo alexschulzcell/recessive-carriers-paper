@@ -10,7 +10,7 @@ recorded on October 20, 2026 is prespecification/recorded_prediction/ATLAS_VORHE
 the script writes a new dated prediction file (07_effect_size/carrier_atlas_prediction_<date>.tsv; an existing file is never overwritten);
 without it, it writes the open pairs to 07_effect_size/carrier_atlas_open_pairs.tsv.
 Carrier numbers (revision): pLoF carriers from rare variants (`02_gene_sets/03_rare_variant_carriers.py`, carriers_final_plof) when available, because the
-Genebass gene-QC carrier frequency includes common variants for 135 genes; otherwise 2 * CAF * N from the gene QC.
+Genebass gene-QC carrier frequency includes common variants for 124 genes; otherwise N * (1 - exp(-2 * CAF)) from the gene QC.
 
 Inputs: direction map (HPO, Genebass, gene annotation), HPA tissue consensus (reference folder, hpa_tissue.zip).
 Outputs: 07_effect_size/carrier_atlas.tsv and 07_effect_size/carrier_atlas_open_pairs.tsv (with --freeze: 07_effect_size/carrier_atlas_prediction_<today>.tsv).

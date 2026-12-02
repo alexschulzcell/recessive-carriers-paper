@@ -621,7 +621,7 @@ B	syn	circulatory	134	ebmd	-0.245	mean of centered z2 of the organ's genes
 B	syn	circulatory	134	sbp	-0.05	mean of centered z2 of the organ's genes					
 C	plof				10.426	Z_perm	Main analysis (N1)				
 C	plof				8.6683	Z_perm	Stratified permutation (N1s)				
-C	plof				6.9346	Z_perm	Effect size |z|/√n (N1s)				
+C	plof				6.9348	Z_perm	Effect size |z|/√n (N1s)				
 C	plof				7.8789	Z_perm	Carriers, lowest tertile				
 C	plof				4.437	Z_perm	Carriers, middle tertile				
 C	plof				5.9395	Z_perm	Carriers, highest tertile				
@@ -637,7 +637,7 @@ C	plof				6.0912	Z_perm	40 new traits (pre-specified)
 C	plof				8.7 to 9.8	Z_perm	Leave one organ out (range over 6 organs)				
 C	mislc				11.532	Z_perm	Main analysis (N1)				
 C	mislc				9.1879	Z_perm	Stratified permutation (N1s)				
-C	mislc				6.334	Z_perm	Effect size |z|/√n (N1s)				
+C	mislc				6.3469	Z_perm	Effect size |z|/√n (N1s)				
 C	mislc				5.2809	Z_perm	Carriers, lowest tertile				
 C	mislc				5.4445	Z_perm	Carriers, middle tertile				
 C	mislc				7.9654	Z_perm	Carriers, highest tertile				
@@ -653,7 +653,7 @@ C	mislc				6.8439	Z_perm	40 new traits (pre-specified)
 C	mislc				9.2 to 10.3	Z_perm	Leave one organ out (range over 6 organs)				
 C	syn				2.6133	Z_perm	Main analysis (N1)				
 C	syn				2.1452	Z_perm	Stratified permutation (N1s)				
-C	syn				1.2438	Z_perm	Effect size |z|/√n (N1s)				
+C	syn				1.2469	Z_perm	Effect size |z|/√n (N1s)				
 C	syn				1.7419	Z_perm	Carriers, lowest tertile				
 C	syn				0.43475	Z_perm	Carriers, middle tertile				
 C	syn				2.183	Z_perm	Carriers, highest tertile				
