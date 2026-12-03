@@ -514,6 +514,8 @@ D												syn	Synonymous z as covariate		Z_perm
 D												syn	Top 10 genes removed		Z_perm				
 D												syn	Top 25 genes removed		Z_perm				
 D												syn	11 traits, within trait (N2w)	1.539	Z_perm				
-E																Biallelic patients (3)	3.62	3.03;3.90;3.93	literature table of patient values (PMID 35233476)
-E																Heterozygous parents (2)	1.09	1.46;0.71	literature table of patient values (PMID 35233476)
-E																UKB pLoF carriers	0.365		AstraZeneca PheWAS burden estimate
+E	height		NPR3													Patients (3)	3.62	3.03;3.90;3.93	literature table of patient values (PMID 35233476)
+E	height		NPR3													Parents (2)	1.09	1.46;0.71	literature table of patient values (PMID 35233476)
+E	height		NPR3													UKB carriers	0.365		AstraZeneca PheWAS burden estimate
+E	urate		SLC22A12													Patients (9)	-8		literature patient values (PMID 36418091), SDS capped at -8
+E	urate		SLC22A12													UKB carriers	-1.451		AstraZeneca PheWAS burden estimate

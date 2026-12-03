@@ -8,7 +8,8 @@ C  Other traits with genes of both directions: mean centered z with 95% bootstra
    the contrast (traits_with_both_directions.tsv).
 D  Test 2 under the null models N2, N2s and N2w and the sensitivity analyses, as permutation Z
    (04_direction_test/direction_models.tsv, direction_by_gene_tests.tsv).
-E  NPR3: patients, heterozygous parents of patients and UK Biobank carriers (07_effect_size/dominance_coefficient.tsv).
+E  NPR3 (height): patients, heterozygous parents of patients and UK Biobank carriers; SLC22A12 (serum urate): patients and
+   UK Biobank carriers (07_effect_size/dominance_coefficient.tsv).
 Source data: figures/source_data/fig2.tsv.
 """
 import re
@@ -164,27 +165,29 @@ ax.set_xlabel("Direction test\n(permutation Z)")
 ax.legend(loc="lower left", bbox_to_anchor=(-1.1, 1.0), ncol=3, borderaxespad=0.2, columnspacing=0.8)
 ax.tick_params(axis="y", length=0)
 
-# ---------- E NPR3 ----------
-hd = pd.read_csv(RES / "07_effect_size/dominance_coefficient.tsv", sep="\t").query("symbol == 'NPR3' and trait == 'height'").iloc[0]
+# ---------- E NPR3 (height) and SLC22A12 (urate) ----------
+DOM = pd.read_csv(RES / "07_effect_size/dominance_coefficient.tsv", sep="\t")
+hd = DOM.query("symbol == 'NPR3' and trait == 'height'").iloc[0]
 patients = [float(x) for x in re.findall(r"\+([\d.]+)", hd.quotation.split("…")[0])]          # single values quoted in the source
 parents = [float(x) for x in re.findall(r"\+([\d.]+) SDS", hd.quotation.split("…", 1)[1])]
 assert abs(np.mean(patients) - hd.sds_patients) < 0.01 and abs(np.mean(parents) - hd.het_literature_mean) < 0.01
 SD_CM = 9.3   # SD of adult height in UK Biobank, cm
-axe = axes_mm(fig, 108, 104, 50, 52)
+axe = axes_mm(fig, 104, 104, 32, 52)
 ax = axe
 ax.axhline(0, color=MUTED, lw=0.5, zorder=1)
-groups = [(patients, hd.sds_patients, f"Biallelic\npatients ({int(hd.patients_n)})"),
-          (parents, hd.het_literature_mean, f"Heterozygous\nparents ({int(hd.het_n)})"),
-          ([], hd.b_het, "UKB pLoF\ncarriers")]
+groups = [(patients, hd.sds_patients, f"Patients\n({int(hd.patients_n)})"),
+          (parents, hd.het_literature_mean, f"Parents\n({int(hd.het_n)})"),
+          ([], hd.b_het, "UKB\ncarriers")]
 c, mk = UP
 for x0, (single, m, label) in enumerate(groups):
     if single:
         ax.scatter(x0 + np.linspace(-0.12, 0.12, len(single)), single, s=5, marker=mk, color=c, alpha=0.4, lw=0, zorder=2)
     ax.scatter([x0], [m], s=20, marker=mk, color=c, edgecolor=SURF, lw=0.4, zorder=3)
-    source.append(dict(panel="E", group=label.replace("\n", " "), mean_sd=m, single_values=";".join(f"{e:.2f}" for e in single),
+    source.append(dict(panel="E", symbol="NPR3", trait="height", group=label.replace("\n", " "), mean_sd=m,
+                       single_values=";".join(f"{e:.2f}" for e in single),
                        source="literature table of patient values (PMID 35233476)" if single else "AstraZeneca PheWAS burden estimate"))
 ax.text(0.2, hd.sds_patients, f"+{hd.sds_patients:.2f}", fontsize=7, color=c, va="center", ha="left", fontweight="bold")
-ax.text(1.2, hd.het_literature_mean, f"+{hd.het_literature_mean:.2f}", fontsize=7, color=c, va="center", ha="left", fontweight="bold")
+ax.text(0.8, hd.het_literature_mean, f"+{hd.het_literature_mean:.2f}", fontsize=7, color=c, va="center", ha="right", fontweight="bold")
 ax.text(2.0, hd.b_het + 0.25, f"+{hd.b_het:.2f}\n(≈ {hd.b_het * SD_CM:.1f} cm)", fontsize=7, color=c, va="bottom", ha="center",
         fontweight="bold")
 ax.set_xticks(range(3), [g[2] for g in groups])
@@ -193,6 +196,29 @@ ax.set_xlim(-0.5, 2.6)
 ax.set_ylim(-0.4, 4.6)
 ax.set_ylabel("Height (SD units)")
 ax.text(0.97, 0.98, "NPR3", transform=ax.transAxes, fontsize=7, style="italic", va="top", ha="right")
+
+# SLC22A12: renal hypouricemia lowers serum urate. Patient SDS under the log-normal model, capped at -8 (Figure S2);
+# all single patient values lie below the cap, so only the mean is shown.
+ud = DOM.query("symbol == 'SLC22A12' and trait == 'urate'").iloc[0]
+assert ud.sds_patients <= -8 + 1e-9 and ud.het_source == "AZ"
+axe2 = axes_mm(fig, 153, 104, 21, 52)
+ax = axe2
+ax.axhline(0, color=MUTED, lw=0.5, zorder=1)
+c, mk = DOWN
+ugroups = [(ud.sds_patients, f"Patients\n({int(ud.patients_n)})"), (ud.b_het, "UKB\ncarriers")]
+for x0, (m, label) in enumerate(ugroups):
+    ax.scatter([x0], [m], s=20, marker=mk, color=c, edgecolor=SURF, lw=0.4, zorder=3)
+    source.append(dict(panel="E", symbol="SLC22A12", trait="urate", group=label.replace("\n", " "), mean_sd=m, single_values="",
+                       source="literature patient values (PMID 36418091), SDS capped at -8" if x0 == 0
+                       else "AstraZeneca PheWAS burden estimate"))
+ax.text(0.2, ud.sds_patients, "≤ −8", fontsize=7, color=c, va="center", ha="left", fontweight="bold")
+ax.text(1.0, ud.b_het - 0.6, f"−{abs(ud.b_het):.2f}", fontsize=7, color=c, va="top", ha="center", fontweight="bold")
+ax.set_xticks(range(2), [g[1] for g in ugroups])
+ax.tick_params(axis="x", length=0)
+ax.set_xlim(-0.5, 1.6)
+ax.set_ylim(-9.2, 1.0)
+ax.set_ylabel("Serum urate (SD units)")
+ax.text(0.97, 0.98, "SLC22A12", transform=ax.transAxes, fontsize=7, style="italic", va="top", ha="right")
 
 panel_letters(fig, [[(axa, "a"), (axb, "b"), (axc, "c")], [(axd, "d"), (axe, "e")]])
 write_source_data(source, "fig2")
