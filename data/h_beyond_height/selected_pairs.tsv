@@ -1,0 +1,97 @@
+paar	symbol	trait	organ	expected_direction	carriers	articles_with_hits	diseases	diseases_unique
+ALAD_hb	ALAD	hb	Blut	-1	31.0	37	acute hepatic Porphyria	acute hepatic Porphyria
+CAD_hb	CAD	hb	Blut	-1	180.0	34	Developmental and epileptic encephalopathy	
+CP_hb	CP	hb	Blut	-1	299.0	34	Aceruloplasminemia	Aceruloplasminemia
+ELMO2_hb	ELMO2	hb	Blut	-1	37.0	29	Vascular malformation	Vascular malformation
+FOCAD_hb	FOCAD	hb	Blut	-1	687.0	33	Liver disease	Liver disease
+LCAT_hb	LCAT	hb	Blut	-1	49.0	32	Lecithin:cholesterol acyltransferase deficiency; Fish-Eye disease	Lecithin:cholesterol acyltransferase deficiency; Fish-Eye disease
+SLC19A2_hb	SLC19A2	hb	Blut	-1	55.0	37	Thiamine-Responsive megaloblastic anemia syndrome	Thiamine-Responsive megaloblastic anemia syndrome
+TMPRSS6_hb	TMPRSS6	hb	Blut	-1	304.0	30	Iron-Refractory iron deficiency anemia	Iron-Refractory iron deficiency anemia
+AMN_mcv	AMN	mcv	Blut	1	201.0	25	Imerslund-Grasbeck syndrome	Imerslund-Grasbeck syndrome
+CUBN_mcv	CUBN	mcv	Blut	1	2415.0	21	Megaloblastic anemia; chronic benign Proteinuria	chronic benign Proteinuria
+LPIN2_mcv	LPIN2	mcv	Blut	-1	193.0	22	Majeed syndrome	Majeed syndrome
+MMACHC_mcv	MMACHC	mcv	Blut	1	45.0	27	Methylmalonic aciduria and homocystinuria	
+PUS1_mcv	PUS1	mcv	Blut	-1	40.0	17	and sideroblastic anemia 1 lactic acidosis Myopathy	and sideroblastic anemia 1 lactic acidosis Myopathy
+SLC19A2_mcv	SLC19A2	mcv	Blut	1	55.0	26	Thiamine-Responsive megaloblastic anemia syndrome	Thiamine-Responsive megaloblastic anemia syndrome
+SLC46A1_mcv	SLC46A1	mcv	Blut	1	59.0	19	Folate malabsorption	Folate malabsorption
+TMPRSS6_mcv	TMPRSS6	mcv	Blut	-1	304.0	35	Iron-Refractory iron deficiency anemia	Iron-Refractory iron deficiency anemia
+COX4I2_ebmd	COX4I2	ebmd	Knochen	-1	239.0	38	Exocrine pancreatic insufficiency	Exocrine pancreatic insufficiency
+CSF1R_ebmd	CSF1R	ebmd	Knochen	1	58.0	34	Brain abnormalities	Brain abnormalities
+CYP27A1_ebmd	CYP27A1	ebmd	Knochen	-1	326.0	33	Cerebrotendinous xanthomatosis	Cerebrotendinous xanthomatosis
+CYP27B1_ebmd	CYP27B1	ebmd	Knochen	-1	309.0	43	Vitamin D-dependent rickets	
+CYP2R1_ebmd	CYP2R1	ebmd	Knochen	-1	276.0	32	Vitamin D hydroxylation-deficient rickets	Vitamin D hydroxylation-deficient rickets
+NFATC2_ebmd	NFATC2	ebmd	Knochen	-1	35.0	34	Joint contracture	Joint contracture
+SLC34A3_ebmd	SLC34A3	ebmd	Knochen	-1	707.0	34	Hypophosphatemic rickets with hypercalciuria	Hypophosphatemic rickets with hypercalciuria
+VDR_ebmd	VDR	ebmd	Knochen	-1	82.0	61	vitamin D-resistant Rickets	vitamin D-resistant Rickets
+AP1B1_albumin	AP1B1	albumin	Leber	-1	44.0	26	Ichthyosiform erythroderma	Ichthyosiform erythroderma
+ATP7B_albumin	ATP7B	albumin	Leber	-1	850.0	41	Wilson disease	Wilson disease
+DHCR7_albumin	DHCR7	albumin	Leber	-1	815.0	36	Smith-Lemli-Opitz syndrome	Smith-Lemli-Opitz syndrome
+MPI_albumin	MPI	albumin	Leber	-1	115.0	38	Congenital disorder of glycosylation	
+NPHS1_albumin	NPHS1	albumin	Leber	-1	1121.0	26	Nephrotic syndrome	
+PMM2_albumin	PMM2	albumin	Leber	-1	306.0	30	Congenital disorder of glycosylation	
+TRMU_albumin	TRMU	albumin	Leber	-1	340.0	41	Liver failure	Liver failure
+WDR73_albumin	WDR73	albumin	Leber	-1	1452.0	29	Galloway-Mowat syndrome	
+ABCB11_bili	ABCB11	bili	Leber	1	187.0	43	benign recurrent intrahepatic Cholestasis; progressive familial intrahepatic 2 Cholestasis; progressive familial intrahepatic Cholestasis	benign recurrent intrahepatic Cholestasis; progressive familial intrahepatic 2 Cholestasis
+ABCC2_bili	ABCC2	bili	Leber	1	1235.0	34	DUBIN-JOHNSON syndrome	DUBIN-JOHNSON syndrome
+ALDOB_bili	ALDOB	bili	Leber	1	373.0	37	Fructose intolerance	Fructose intolerance
+ATP7B_bili	ATP7B	bili	Leber	1	850.0	47	Wilson disease	Wilson disease
+FOCAD_bili	FOCAD	bili	Leber	1	687.0	30	Liver disease	Liver disease
+NR1H4_bili	NR1H4	bili	Leber	1	70.0	33	progressive familial intrahepatic Cholestasis	
+SLC25A13_bili	SLC25A13	bili	Leber	1	455.0	47	Citrullinemia	Citrullinemia
+TRMU_bili	TRMU	bili	Leber	1	340.0	55	Liver failure	Liver failure
+ALMS1_hdl	ALMS1	hdl	Lipide	-1	1701.0	33	Alstrom syndrome	Alstrom syndrome
+GALNT2_hdl	GALNT2	hdl	Lipide	-1	68.0	32	Congenital disorder of glycosylation	
+GPIHBP1_hdl	GPIHBP1	hdl	Lipide	-1	15.0	27	Hyperlipoproteinemia	
+LCAT_hdl	LCAT	hdl	Lipide	-1	49.0	53	Lecithin:cholesterol acyltransferase deficiency; Fish-Eye disease	Lecithin:cholesterol acyltransferase deficiency; Fish-Eye disease
+LIPA_hdl	LIPA	hdl	Lipide	-1	186.0	49	Lysosomal acid lipase deficiency; Wolman disease	Lysosomal acid lipase deficiency; Wolman disease
+PCYT1A_hdl	PCYT1A	hdl	Lipide	-1	139.0	19	congenital generalized Lipodystrophy; Spondylometaphyseal dysplasia with cone-rod dystrophy	Spondylometaphyseal dysplasia with cone-rod dystrophy
+SLC25A13_hdl	SLC25A13	hdl	Lipide	-1	455.0	26	Citrullinemia	Citrullinemia
+SMPD1_hdl	SMPD1	hdl	Lipide	-1	288.0	24	Niemann-pick disease	
+ABCG5_ldl	ABCG5	ldl	Lipide	1	427.0	52	Sitosterolemia	
+ABCG8_ldl	ABCG8	ldl	Lipide	1	1183.0	57	Sitosterolemia	
+GPIHBP1_ldl	GPIHBP1	ldl	Lipide	-1	15.0	30	Hyperlipoproteinemia	
+LIPA_ldl	LIPA	ldl	Lipide	1	186.0	61	Lysosomal acid lipase deficiency; Wolman disease	Lysosomal acid lipase deficiency; Wolman disease
+LIPC_ldl	LIPC	ldl	Lipide	1	561.0	51	Hepatic lipase deficiency	Hepatic lipase deficiency
+MTTP_ldl	MTTP	ldl	Lipide	-1	294.0	51	Abetalipoproteinemia	Abetalipoproteinemia
+SAR1B_ldl	SAR1B	ldl	Lipide	-1	110.0	43	Chylomicron retention disease	Chylomicron retention disease
+SLC25A13_ldl	SLC25A13	ldl	Lipide	1	455.0	27	Citrullinemia	Citrullinemia
+HAVCR2_tg	HAVCR2	tg	Lipide	1	120.0	45	T-cell lymphoma	T-cell lymphoma
+LCAT_tg	LCAT	tg	Lipide	1	49.0	38	Lecithin:cholesterol acyltransferase deficiency; Fish-Eye disease	Lecithin:cholesterol acyltransferase deficiency; Fish-Eye disease
+LDLRAP1_tg	LDLRAP1	tg	Lipide	1	109.0	54	Hypercholesterolemia	Hypercholesterolemia
+LIPA_tg	LIPA	tg	Lipide	1	186.0	47	Lysosomal acid lipase deficiency; Wolman disease	Lysosomal acid lipase deficiency; Wolman disease
+LIPC_tg	LIPC	tg	Lipide	1	561.0	41	Hepatic lipase deficiency	Hepatic lipase deficiency
+LMF1_tg	LMF1	tg	Lipide	1	269.0	42	Lipase deficiency	Lipase deficiency
+PNPLA2_tg	PNPLA2	tg	Lipide	1	107.0	41	Neutral lipid storage disease with myopathy	Neutral lipid storage disease with myopathy
+WRN_tg	WRN	tg	Lipide	1	1947.0	41	Werner syndrome	Werner syndrome
+C3_fev1	C3	fev1	Lunge	-1	288.0	39	Complement component 3 deficiency	Complement component 3 deficiency
+CD27_fev1	CD27	fev1	Lunge	-1	41.0	30	Lymphoproliferative syndrome	
+CD4_fev1	CD4	fev1	Lunge	-1	72.0	38	Immunodeficiency	
+CFI_fev1	CFI	fev1	Lunge	-1	27.0	32	Complement factor I deficiency	Complement factor I deficiency
+CFTR_fev1	CFTR	fev1	Lunge	-1	1880.0	31	Cystic fibrosis; Vas deferens	
+DNAH5_fev1	DNAH5	fev1	Lunge	-1	1295.0	29	Ciliary dyskinesia	
+GAA_fev1	GAA	fev1	Lunge	-1	543.0	37	Glycogen storage disease; Pompe disease	Pompe disease
+SERPINA1_fev1	SERPINA1	fev1	Lunge	-1	50.0	42	Alpha-1-Antitrypsin deficiency	Alpha-1-Antitrypsin deficiency
+ABCA3_fvc	ABCA3	fvc	Lunge	-1	223.0	34	Surfactant metabolism dysfunction	
+BLM_fvc	BLM	fvc	Lunge	-1	994.0	32	Bloom syndrome	Bloom syndrome
+C3_fvc	C3	fvc	Lunge	-1	288.0	36	Complement component 3 deficiency	Complement component 3 deficiency
+CD4_fvc	CD4	fvc	Lunge	-1	72.0	34	Immunodeficiency	
+CFI_fvc	CFI	fvc	Lunge	-1	27.0	30	Complement factor I deficiency	Complement factor I deficiency
+DNAH5_fvc	DNAH5	fvc	Lunge	-1	1295.0	28	Ciliary dyskinesia	
+GAA_fvc	GAA	fvc	Lunge	-1	543.0	42	Glycogen storage disease; Pompe disease	Pompe disease
+IDUA_fvc	IDUA	fvc	Lunge	-1	434.0	32	Hurler syndrome; Hurler-Scheie syndrome; Scheie syndrome	Hurler syndrome; Hurler-Scheie syndrome; Scheie syndrome
+ALDOB_phosphate	ALDOB	phosphate	Niere	-1	373.0	46	Fructose intolerance	Fructose intolerance
+CTNS_phosphate	CTNS	phosphate	Niere	-1	236.0	42	nephropathic Cystinosis; Cystinosis	nephropathic Cystinosis; Cystinosis
+CYP27B1_phosphate	CYP27B1	phosphate	Niere	-1	309.0	33	Vitamin D-dependent rickets	
+CYP2R1_phosphate	CYP2R1	phosphate	Niere	-1	276.0	55	Vitamin D hydroxylation-deficient rickets	Vitamin D hydroxylation-deficient rickets
+FAM20C_phosphate	FAM20C	phosphate	Niere	-1	110.0	41	Raine syndrome	Raine syndrome
+INPPL1_phosphate	INPPL1	phosphate	Niere	-1	294.0	39	Opsismodysplasia	Opsismodysplasia
+SLC34A3_phosphate	SLC34A3	phosphate	Niere	-1	707.0	47	Hypophosphatemic rickets with hypercalciuria	Hypophosphatemic rickets with hypercalciuria
+VDR_phosphate	VDR	phosphate	Niere	-1	82.0	38	vitamin D-resistant Rickets	vitamin D-resistant Rickets
+ALDOB_urate	ALDOB	urate	Niere	1	373.0	40	Fructose intolerance	Fructose intolerance
+ALMS1_urate	ALMS1	urate	Niere	1	1701.0	26	Alstrom syndrome	Alstrom syndrome
+ATP7B_urate	ATP7B	urate	Niere	-1	850.0	35	Wilson disease	Wilson disease
+CLDN16_urate	CLDN16	urate	Niere	1	27.0	32	renal Hypomagnesemia	
+MOCS1_urate	MOCS1	urate	Niere	-1	122.0	30	Molybdenum cofactor deficiency	
+MOCS2_urate	MOCS2	urate	Niere	-1	55.0	27	Molybdenum cofactor deficiency	
+SLC22A12_urate	SLC22A12	urate	Niere	-1	76.0	47	renal Hypouricemia	
+XDH_urate	XDH	urate	Niere	-1	1655.0	32	Xanthinuria	

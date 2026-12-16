@@ -90,6 +90,7 @@ run 07_effect_size/01_patient_values.py
 run 07_effect_size/02_patient_values_scale.py
 run 07_effect_size/03_dominance_coefficient.py
 run 07_effect_size/04_dominance_coefficient_height.py
+run 07_effect_size/09_h_beyond_height.py              # PNAS Brief Report: h beyond height (PRAEREG_h2)
 
 # --- test 2: direction of the disease, and its replication
 run 04_direction_test/01_direction_by_organ.py
@@ -137,4 +138,5 @@ run 11_supplemental_tables/03_gene_table.py
 run 11_supplemental_tables/04_association_table.py
 run 11_supplemental_tables/05_replication_gene_table.py
 run 11_supplemental_tables/06_tables_of_the_paper.py      # writes tables/ of the repository
+# Datasets S1 and S2 of the Brief Report need the figure source data: run figures/brief_report/make_brief_report.sh
 echo "== $(date +%T) done"

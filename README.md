@@ -1,40 +1,70 @@
-# Heterozygous carriers of damaging variants in recessive disease genes show small trait differences that resemble the corresponding disease
+# Human carriers of recessive disease variants show a faint version of the disease
 
-Code and data for the paper by **Alexander Zentgraf**, the **Genes & Health Research Team** and **Christian T. Thiel**
+Code and data for the Brief Report by **Alexander Zentgraf**, the **Genes & Health Research Team** and **Christian T. Thiel**
 (Institute of Human Genetics, Universitätsklinikum Erlangen, Friedrich-Alexander-Universität Erlangen-Nürnberg).
 The paper is under review; this repository will link to it once it is published.
 
 ## What the paper shows
 
-Carriers of one damaged copy of a recessive disease gene are usually considered unaffected. Carriers in genes of
-recessive skeletal dysplasias, for example, were nevertheless slightly shorter in UK Biobank, while their cholesterol did
-not differ. Across 2,470 genes that cause only recessive disease, carriers differed from noncarriers mainly in traits of
-the organs affected by their gene's disease, and in the direction of the disease: carriers in genes of tall-stature
-disorders were taller, carriers in genes of short-stature disorders shorter. The direction replicated in Genes & Health,
-FinnGen and BioBank Japan with tests written down in advance. For height, one damaged copy has about 1% of the effect of
-two. All analyses use **public summary statistics**; no individual-level data were used.
+Carriers of one damaged copy of a recessive disease gene are considered unaffected. In UK Biobank, carriers of
+loss-of-function variants in *SLC22A12*, the gene of renal hypouricemia, had lower serum urate than noncarriers, as
+patients do, but the difference was much smaller. Across 1,830 recessive disease genes, carrier associations had the
+direction of the trait change in the corresponding disease: carriers in genes of tall-stature disorders were taller,
+carriers in genes of short-stature disorders shorter. Associations were strongest in traits of the organ systems that the
+disease affects, increased with predicted variant damage, and the direction was replicated in Genes & Health, FinnGen
+and BioBank Japan. The typical carrier effect was about 1% of the patient effect. All analyses use **public summary
+statistics**; no individual-level data were used.
+
+| | |
+|---|---|
+| ![Fig. 1](figures/brief_report/fig1.png) | ![Fig. 2](figures/brief_report/fig2.png) |
+| **Fig. 1** Carriers show a faint version of the disease | **Fig. 2** The pattern holds across recessive disease genes |
+
+## Where each number of the paper comes from
+
+Script paths are relative to `workflow/`. The figure scripts list the result files they read in their first lines.
+
+| In the paper | Analysis | Figure or dataset script |
+|---|---|---|
+| Fig. 1A: share of people who carry a pLoF variant | `02_gene_sets/03_rare_variant_carriers.py`, `04_published_gene_lists.py` | `figures/brief_report/fig1.py` |
+| Fig. 1B: carriers and patients, 118 pairs | `07_effect_size/01`–`03` (literature values), `09_h_beyond_height.py`; `11_supplemental_tables/04_association_table.py` | `figures/brief_report/fig1.py` |
+| Fig. 1C: *h* for height, 40 genes | `07_effect_size/04_dominance_coefficient_height.py` | `figures/brief_report/fig1.py` |
+| *h* beyond height (text) | `07_effect_size/09_h_beyond_height.py` with `data/h_beyond_height/` | – |
+| Fig. 2A: organ-matched associations | `03_organ_matched_test/01_gene_trait_matrix.py`, `02_enrichment_models.py` | `figures/brief_report/fig2.py` |
+| Fig. 2B: direction of the disease | `04_direction_test/03`–`05` | `figures/brief_report/fig2.py` |
+| Fig. 2C: variant damage | `06_variant_damage/02_alphamissense_uk_biobank.py` | `figures/brief_report/fig2.py` |
+| Fig. 2D: replication | `05_replication/03`, `07`, `08` | `figures/brief_report/fig2.py` |
+| Datasets S1 and S2 | all of the above | `11_supplemental_tables/07_brief_report_datasets.py` → `datasets/` |
+| Dataset S3: all associations | `11_supplemental_tables/04_association_table.py` | `tables/Table_S14_Associations.tsv.gz` |
+
+The SI Appendix describes the methods in detail. The repository also contains the analyses of an earlier, longer
+version of the paper (cell-type specificity, yeast, mice, the skeleton in detail); they are listed at the end and are not
+needed for the Brief Report.
 
 ## Repository layout
 
 ```
-workflow/                 the analysis, one folder per section of the paper
+workflow/                 the analysis, one folder per topic
   01_download/              downloads of the public inputs
   02_gene_sets/             recessive gene set, gene annotation, carrier numbers, published gene lists
-  03_organ_matched_test/    test 1: stronger associations in traits of the affected organs
-  04_direction_test/        test 2: associations in the direction of the disease
-  05_replication/           Genes & Health, FinnGen, BioBank Japan, FinMetSeq, exome-chip consortia
+  03_organ_matched_test/    associations are stronger in traits of the affected organ systems
+  04_direction_test/        associations have the direction of the disease
+  05_replication/           Genes & Health, FinnGen, BioBank Japan (and further cohorts of the earlier version)
   06_variant_damage/        more damaging variants, stronger effects (AlphaMissense)
-  07_effect_size/           dominance coefficient h, power, diagnoses, mice
-  08_cell_type_specificity/ genes of the organ's main product
-  09_yeast/                 heterozygous and homozygous deletion strains in yeast
-  10_skeletal_example/      recessive skeletal dysplasia genes and height
-  11_supplemental_tables/   supplemental tables of the paper
+  07_effect_size/           dominance coefficient h for height and beyond height (and diagnoses, mice)
+  08_cell_type_specificity/ earlier version only: genes of the organ's main product
+  09_yeast/                 earlier version only: yeast deletion strains
+  10_skeletal_example/      earlier version only: skeletal dysplasia genes and height (some outputs are inputs of 05)
+  11_supplemental_tables/   tables and the datasets of the Brief Report
   run_all.sh                runs everything in the order of the dependencies
 src/rcarriers/            shared code: paths, definitions, direction map, regression models, replication tests
-figures/                  one script per figure; main/ and supplemental/ (PDF, PNG), source_data/ (values shown)
-tables/                   Supplemental Tables S1-S14 as written by the workflow; first_submission/ (starting point of S2, S3)
-prespecification/         pre-specification documents (German originals, English translations) and the recorded prediction
-data/                     description and checksums of the raw inputs, and the small inputs shipped with the repository
+figures/brief_report/     Figs. 1 and 2 of the Brief Report (scripts, PDF, PNG, source data)
+figures/                  figures of the earlier version (fig1-6, figS1-S6)
+datasets/                 Datasets S1 and S2 of the Brief Report
+data/                     description and checksums of the raw inputs; small inputs shipped with the repository,
+                          including the literature readings for h beyond height (data/h_beyond_height/)
+tables/                   tables written by the workflow (Dataset S1 is built from them)
+prespecification/         pre-specification documents (German originals, English translations)
 docs/                     mapping of the script numbers of earlier versions to the current paths
 ```
 
@@ -52,7 +82,8 @@ Each script starts with a short description of its question, inputs and outputs.
    export RC_DATA_DIR=/path/to/raw-data        # folder with the raw inputs
    export RC_RESULTS_DIR=/path/to/results      # results and logs are written here
    bash workflow/run_all.sh                    # about two hours on a laptop
-   bash figures/make_figures.sh
+   bash figures/brief_report/make_brief_report.sh   # Figs. 1 and 2 and Datasets S1, S2 of the Brief Report
+   bash figures/make_figures.sh                # figures of the earlier version (optional)
    ```
    The workflow rewrites `tables/` and the figure scripts rewrite `figures/`; `git diff` then shows any difference from
    the published versions.
@@ -60,9 +91,10 @@ Each script starts with a short description of its question, inputs and outputs.
 Permutation tests use a fixed random seed per script, so the results are deterministic. A complete run from the raw
 inputs reproduced every number reported in the paper.
 
-## Where each figure and table comes from
+## Figures and tables of the earlier version
 
-Script paths are relative to `workflow/`. Every figure script lists the result files it reads in its first lines.
+The earlier, longer version of the paper (AJHG resubmission, December 2026; git tag `ajhg-2026-12`) had six main and six
+supplemental figures and fourteen supplemental tables. Their scripts are kept here unchanged.
 
 | In the paper | Scripts | Figure script |
 |---|---|---|
@@ -85,7 +117,7 @@ Script paths are relative to `workflow/`. Every figure script lists the result f
 
 The pre-specification documents, an index with dates, topics and the scripts that implement them, and a glossary of the
 older terms used in them are in [`prespecification/`](prespecification/README.md). All tests, including those that
-failed, are listed in Supplemental Table S3.
+failed, are listed in Dataset S1 (sheet S1k) and in `tables/Table_S3_Test_register.tsv`.
 
 ## Data sources
 
@@ -100,6 +132,10 @@ FinnGen, BioBank Japan or AlphaMissense are redistributed; the code computes the
 
 ## Versions
 
+- **3.0.0** (December 2026): version for the PNAS Brief Report. Figs. 1 and 2 of the Brief Report
+  (`figures/brief_report/`), the pre-specified analysis of *h* beyond height (`workflow/07_effect_size/09_h_beyond_height.py`,
+  `prespecification/PRAEREG_h2.md`, literature readings in `data/h_beyond_height/`) and Datasets S1 and S2 (`datasets/`).
+  All other analyses and results are unchanged; the state before is tagged `ajhg-2026-12`.
 - **2.1.1** (December 2026): final version for the resubmission. Carrier numbers are the expected number of people
   with at least one qualifying variant, N * (1 - exp(-m / N)), so that large missense and synonymous variant sets no longer
   exceed the number of participants; all scripts use the same carrier numbers. New title of the paper; two figure labels

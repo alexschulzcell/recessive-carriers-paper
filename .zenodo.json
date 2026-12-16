@@ -1,8 +1,8 @@
 {
-  "title": "Heterozygous carriers of recessive disease genes show small trait differences that mirror the disease – code and data",
+  "title": "Human carriers of recessive disease variants show a faint version of the disease – code and data",
   "upload_type": "software",
-  "version": "2.1.0",
-  "description": "Analysis code, pre-specification documents, supplemental tables, figures and input documentation (sources and SHA-256 checksums) for the paper 'Heterozygous carriers of recessive disease genes show small trait differences that mirror the disease' by Alexander Zentgraf, the Genes & Health Research Team and Christian T. Thiel. All analyses use public summary statistics (UK Biobank via Genebass and the AstraZeneca PheWAS portal, Genes & Health, FinnGen, BioBank Japan, FinMetSeq, exome-chip consortia) and public resources; no individual-level data were used.",
+  "version": "3.0.0",
+  "description": "Analysis code, pre-specification documents, supplemental tables, figures and input documentation (sources and SHA-256 checksums) for the paper 'Human carriers of recessive disease variants show a faint version of the disease' by Alexander Zentgraf, the Genes & Health Research Team and Christian T. Thiel. All analyses use public summary statistics (UK Biobank via Genebass and the AstraZeneca PheWAS portal, Genes & Health, FinnGen, BioBank Japan, FinMetSeq, exome-chip consortia) and public resources; no individual-level data were used.",
   "creators": [
     {
       "name": "Zentgraf, Alexander",
@@ -27,7 +27,6 @@
     "UK Biobank",
     "Genes & Health",
     "FinnGen",
-    "BioBank Japan",
-    "yeast chemogenomics"
+    "BioBank Japan"
   ]
 }
