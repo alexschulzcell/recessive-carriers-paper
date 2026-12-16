@@ -4,16 +4,10 @@ Code and data for the Brief Report by **Alexander Zentgraf**, the **Genes & Heal
 (Institute of Human Genetics, Universitätsklinikum Erlangen, Friedrich-Alexander-Universität Erlangen-Nürnberg).
 The paper is under review; this repository will link to it once it is published.
 
-## What the paper shows
+## What this repository contains
 
-Carriers of one damaged copy of a recessive disease gene are considered unaffected. In UK Biobank, carriers of
-loss-of-function variants in *SLC22A12*, the gene of renal hypouricemia, had lower serum urate than noncarriers, as
-patients do, but the difference was much smaller. Across 1,830 recessive disease genes, carrier associations had the
-direction of the trait change in the corresponding disease: carriers in genes of tall-stature disorders were taller,
-carriers in genes of short-stature disorders shorter. Associations were strongest in traits of the organ systems that the
-disease affects, increased with predicted variant damage, and the direction was replicated in Genes & Health, FinnGen
-and BioBank Japan. The typical carrier effect was about 1% of the patient effect. All analyses use **public summary
-statistics**; no individual-level data were used.
+The code that computes every result, figure and dataset of the paper from public summary statistics, and the
+instructions to run it. No individual-level data are used.
 
 | | |
 |---|---|
@@ -37,7 +31,7 @@ Script paths are relative to `workflow/`. The figure scripts list the result fil
 | Datasets S1 and S2 | all of the above | `11_supplemental_tables/07_brief_report_datasets.py` → `datasets/` |
 | Dataset S3: all associations | `11_supplemental_tables/04_association_table.py` | `tables/Table_S14_Associations.tsv.gz` |
 
-The SI Appendix describes the methods in detail. The repository also contains the analyses of an earlier, longer
+The repository also contains the analyses of an earlier, longer
 version of the paper (cell-type specificity, yeast, mice, the skeleton in detail); they are listed at the end and are not
 needed for the Brief Report.
 

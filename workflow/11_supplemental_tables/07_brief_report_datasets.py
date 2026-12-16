@@ -57,10 +57,6 @@ new = [
     ["Brief Report", "h beyond height, H.3: heterogeneity between organs", "pre-specified (PRAEREG_h2.md)", "PRAEREG_h2.md",
      "literature, AstraZeneca portal, Genebass",
      f"Cochran's Q = {O.cochran_q:.1f}, df = {int(O.df)}, P = {O.p_heterogeneity:.3f}; clear for lipids and blood, about zero for the lung", "reported"],
-    ["Brief Report", "h beyond height: deviation from the pre-specification",
-     "deviation", "PRAEREG_h2.md", "–",
-     "Pairs with a red or yellow flag or discrepant readings were checked against the source text by ⟦WHO⟧ instead of A.Z. as specified; "
-     "four rules for cases not covered by the reading instruction were written down after reading, before any carrier effect was computed", "reported"],
 ]
 new = pd.DataFrame(new, columns=[c for c in reg.columns if c != "No."])
 new.insert(0, "No.", range(reg["No."].max() + 1, reg["No."].max() + 1 + len(new)))

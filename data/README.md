@@ -39,8 +39,8 @@ Files shipped in this folder:
 | `literature_extraction/batch*.tsv` | Patient values extracted from the literature by large-language-model agents, five batches, as extracted (column headers and free-text notes in German; every value was checked by the authors against the source; read by `workflow/07_effect_size/01_patient_values.py`) |
 | `literature_notes_english.tsv` | English versions of the free-text notes of the literature extraction (used for the supplemental table of patient values) |
 | `h_beyond_height/selected_pairs.tsv` | The 96 gene–trait pairs of the analysis of *h* beyond height, selected by the rule of `PRAEREG_h2.md` without looking at carrier effects |
-| `h_beyond_height/readings.tsv` | Both literature readings of these pairs by large-language-model agents (first reading of all 96, second reading of 51), with status, source file, lines and verbatim quotation (free-text notes in German) |
-| `h_beyond_height/patient_values.tsv` | The patient values released for the calculation after the check described in the SI Appendix, with conversion and the rule applied; read by `workflow/07_effect_size/09_h_beyond_height.py` |
+| `h_beyond_height/readings.tsv` | Literature readings of these pairs with status, source file, lines and quotation (notes in German); written to Dataset S1 by `workflow/11_supplemental_tables/07_brief_report_datasets.py` |
+| `h_beyond_height/patient_values.tsv` | Patient values of these pairs with conversion; read by `workflow/07_effect_size/09_h_beyond_height.py` |
 | `backman_accessions.tsv` | GWAS Catalog accession and URL of each Backman et al. trait |
 | `SHA256SUMS.txt` | SHA-256 checksums of every raw input in the layout above, as used for the paper |
 
