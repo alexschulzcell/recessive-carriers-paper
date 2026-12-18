@@ -11,6 +11,10 @@ import style  # noqa: E402
 from style import *  # noqa: E402,F401,F403
 
 style.OUT_MAIN = BR_DIR            # save() writes PDF and PNG next to the scripts
+# PNAS medium figure: at most 110 x 110 mm, smallest font 6 pt (read by apply_style() and check_layout at save time)
+style.FONT_MIN, style.FONT_LETTER = 6.0, 8.0
+style.WIDTH_MM, style.HEIGHT_MAX = (100.0, 110.0), 111 * style.MM
+W = 110 * style.MM
 SOURCE = BR_DIR / "source_data"
 SOURCE.mkdir(exist_ok=True)
 
@@ -30,5 +34,5 @@ def p_text(p):
 def heading(fig, x, y, letter, title):
     """Panel letter and title at (x, y) in mm from the top left corner."""
     fw, fh = fig.get_figwidth() / MM, fig.get_figheight() / MM
-    fig.text(x / fw, 1 - y / fh, letter, fontsize=10, fontweight="bold", ha="left", va="center")
-    fig.text((x + 5) / fw, 1 - y / fh, title, fontsize=8.5, fontweight="bold", ha="left", va="center")
+    fig.text(x / fw, 1 - y / fh, letter, fontsize=8, fontweight="bold", ha="left", va="center")
+    fig.text((x + 3.8) / fw, 1 - y / fh, title, fontsize=7, fontweight="bold", ha="left", va="center")

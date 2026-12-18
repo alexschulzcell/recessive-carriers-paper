@@ -41,65 +41,67 @@ DISEASE = {"SLC22A12": "Renal hypouricemia", "TMPRSS6": "Iron-refractory anemia"
       "ABCG8": "Sitosterolemia", "POR": "POR deficiency", "NPR3": "Tall stature", "TFR2": "Hemochromatosis", "PLOD2": "Bruck syndrome"}
 TRAIT_NAME = {"urate": "Urate", "mcv": "Red cell size", "hdl": "HDL cholesterol", "ldl": "LDL cholesterol", "height": "Height", "hb": "Hemoglobin"}
 
-fig = plt.figure(figsize=(W2, 112 * MM))
-# ---------- A people ----------
-heading(fig, 1, 3, "A", "Most people are carriers")
-a = axes_mm(fig, 1, 7, 50, 33); a.set_xlim(0, 50); a.set_ylim(33, 0); a.set_axis_off()
-for k in range(20): person(a, 2.9 + (k % 10) * 4.9, .4 + (k // 10) * 12.7, 11.7, GREEN if k < 15 else LIGHT_GREY)
-a.text(.6, 28, "About 3 in 4 carry a loss-of-function", fontsize=7.5, va="center"); a.text(.6, 31.4, "variant in a recessive disease gene", fontsize=7.5, va="center")
-
-# ---------- C height to scale ----------
-heading(fig, 1, 46, "C", "The typical effect is about 1%")
-h = np.sort(height_pairs.h.values * 100); med = np.median(h); dt, dp = 9.3 * height_pairs.b_het.median(), 9.3 * height_pairs.sds_patients.median()
-print(f"C: {len(h)} genes, median {med:.2f}%, carriers {dt:.2f} cm, patients {dp:.1f} cm, range {h.min():.1f} to {h.max():.1f}")
-c = axes_mm(fig, 1, 49, 50, 46); c.set_xlim(0, 50); c.set_ylim(46, 0); c.set_axis_off(); CM = 26.5 / 168; GROUND = 41.5; X3 = (8, 24.5, 41)     # 168 cm = mean height, everything to scale
-top = GROUND - 168 * CM; c.plot([1, 49], [top, top], color=MUTED, lw=.6, ls=(0, (3, 2)), zorder=1)
-for x, d, f, n in zip(X3, (0, dt, dp), (LIGHT_GREY, GREEN, INK), ("Noncarrier", "Carrier", "Patient")):
-    H = (168 + d) * CM; person(c, x, GROUND - H, H, f, zorder=2); c.text(x, 44.2, n, fontsize=7.5, fontweight="bold", ha="center", va="center")
-c.text(X3[2], top + 2.9, "−36 cm", fontsize=8, fontweight="bold", ha="center", va="center")
-LENS_X, LENS_Y, LENS_R, ENLARGE = X3[1], 6.4, 5.6, 25                                                        # lens, 25 times
-li = Circle((LENS_X, LENS_Y), LENS_R, fc=SURF, ec=INK, lw=.9, zorder=5); c.add_patch(li); y_t = LENS_Y - 1.6
-g_ = person(c, LENS_X, y_t - dt * CM * ENLARGE, (168 + dt) * CM * ENLARGE, GREEN, zorder=6); g_.set_clip_path(li)   # top of the head, truly enlarged 25 times
-q, = c.plot([LENS_X - LENS_R, LENS_X + LENS_R], [y_t, y_t], color=MUTED, lw=.8, ls=(0, (3, 2)), zorder=7); q.set_clip_path(li); c.add_patch(Circle((LENS_X, LENS_Y), LENS_R, fc="none", ec=INK, lw=.9, zorder=8))
-c.plot([LENS_X, LENS_X], [LENS_Y + LENS_R, top - .5], color=INK, lw=.7, zorder=4)
-c.text(LENS_X + LENS_R + 1.2, LENS_Y - 1.2, "−0.4 cm", fontsize=8, fontweight="bold", va="center"); c.text(LENS_X + LENS_R + 1.2, LENS_Y + 2.1, "25× enlarged", fontsize=7, va="center", color=INK2)
-e = axes_mm(fig, 3, 98.6, 46, 3.4); e.set_xlim(-7, 103); e.set_ylim(-1, 1); e.set_yticks([]); e.spines["left"].set_visible(False)
-e.scatter(h, np.zeros(len(h)), s=13, color=GREEN, alpha=.45, lw=0, zorder=3, clip_on=False); e.scatter([100], [0], s=26, color=INK, zorder=3, clip_on=False)
-e.set_xticks([0, 50, 100], ["0", "50%", "100%"]); e.set_xlabel("Patient effect reached by carriers", labelpad=1.5)
-fig.text(24.5 / (W2 / MM), 1 - 97.3 / 112, "40 genes, median 1.2%, $\\it{P}$ = " + p_text(2.0111e-4), fontsize=7, va="center", ha="center")
+FH = 110
+fig = plt.figure(figsize=(W, FH * MM)); FW = W / MM
+def t_mm(x, y, s, **k): fig.text(x / FW, 1 - y / FH, s, **{**dict(fontsize=6, va="center", color=INK2), **k})
+# ---------- A people (one row) ----------
+heading(fig, .5, 2.2, "A", "Most people are carriers")
+a = axes_mm(fig, .5, 5, 73, 9.4); a.set_xlim(0, 73); a.set_ylim(9.4, 0); a.set_axis_off()
+for k in range(20): person(a, 1.9 + k * 3.65, .2, 9, GREEN if k < 15 else LIGHT_GREY)
+for j, s in enumerate(("About 3 in 4 carry a", "loss-of-function variant in", "a recessive disease gene")): t_mm(77, 6.4 + j * 2.6, s, color=INK, fontsize=6.5)
 
 # ---------- B carriers and patients ----------
-heading(fig, 57, 3, "B", "Carriers show a faint version of the disease")
-n = len(T); Z = 8.95; X0 = 57; o = axes_mm(fig, 95, 17, 46, n * Z + 2); lim = 8.4
+heading(fig, .5, 18, "B", "Carriers show a faint version of the disease")
+n = len(T); TOP, Z = 27, 5.05; HB = n * Z + 1.2; k_mm = HB / (n + .25); XO, WO, XC = 35, 36, 78
+o = axes_mm(fig, XO, TOP, WO, HB); lim = 8.4
 o.set_xlim(-lim, lim); o.set_ylim(n + .15, -.1); o.set_yticks([]); o.spines["left"].set_visible(False)
-txt = axes_mm(fig, X0, 17, 120, n * Z + 2); txt.set_xlim(X0, X0 + 120); txt.set_ylim(n + .15, -.1); txt.set_axis_off(); txt.patch.set_alpha(0)
+txt = axes_mm(fig, 0, TOP, 108.8, HB); txt.set_xlim(0, 108.8); txt.set_ylim(n + .15, -.1); txt.set_axis_off(); txt.patch.set_alpha(0)
 n_same = int(T.same_direction.sum())
+from matplotlib.patches import Ellipse
 for i, r in T.iterrows():
     y = i + .5; s = int(np.sign(r.sds_patients)); v = int(np.sign(r.b_het))
     o.add_patch(Rectangle((0, y - .34), r.sds_patients, .68, fc=LIGHT[s], ec="none", zorder=1))
     o.add_patch(Rectangle((0, y - .17), r.b_het, .34, fc=FULL[v], ec="none", zorder=3))
-    txt.text(X0 + 5.2, y - .19, DISEASE[r.symbol], fontsize=7.5, va="center"); txt.text(X0 + 5.2, y + .2, r.symbol, fontsize=7, style="italic", color=INK2, va="center")
-    m = axes_mm(fig, X0, 17 + (n * Z + 2) * (y + .1) / (n + .25) - 4, 3.6, 8); m.set_xlim(-22.5, 22.5); m.set_ylim(100, 0); m.set_axis_off(); person(m, 0, 0, 100, LIGHT_GREY)
-    lx, ly = POSITION[r.organ]; m.scatter([lx], [ly], s=10, color=FULL[s], lw=0, zorder=3)
+    txt.text(4.6, y - .25, DISEASE[r.symbol], fontsize=6.5, va="center"); txt.text(4.6, y + .25, r.symbol, fontsize=6, style="italic", color=INK2, va="center")
+    m = axes_mm(fig, .6, TOP + (y + .1) * k_mm - 2.4, 2.6, 4.8); m.set_xlim(-22.5, 22.5); m.set_ylim(100, 0); m.set_axis_off(); person(m, 0, 0, 100, LIGHT_GREY)
+    lx, ly = POSITION[r.organ]; m.scatter([lx], [ly], s=4, color=FULL[s], lw=0, zorder=3)
     side = -s * .35
-    o.text(side, y, TRAIT_NAME[r.trait], fontsize=7, va="center", ha="left" if s < 0 else "right", color=INK) if r.same_direction else o.text(.5, y, TRAIT_NAME[r.trait], fontsize=7, va="center", ha="left")
-    # pedigree symbol, filled from the bottom up to the fraction h
-    xc = X0 + 91; b = fig.get_figheight(); rx = 2.5; ry = rx / Z
-    from matplotlib.patches import Ellipse
-    u = Ellipse((xc, y), 2 * rx, 2 * ry, fc=SURF, ec=INK, lw=.8, zorder=3); txt.add_patch(u)
+    o.text(side, y, TRAIT_NAME[r.trait], fontsize=6, va="center", ha="left" if s < 0 else "right", color=INK) if r.same_direction else o.text(.5, y, TRAIT_NAME[r.trait], fontsize=6, va="center", ha="left")
+    rx = 1.8; ry = rx / k_mm                                   # pedigree symbol, filled from the bottom up to the fraction h
+    u = Ellipse((XC, y), 2 * rx, 2 * ry, fc=SURF, ec=INK, lw=.6, zorder=3); txt.add_patch(u)
     if r.same_direction:
         t = np.linspace(-1, 1, 4001); fl = np.cumsum(np.sqrt(1 - t ** 2)); fl /= fl[-1]; ho = t[np.searchsorted(fl, r.h)]
-        f = Rectangle((xc - rx, y - ho * ry), 2 * rx, (1 + ho) * ry, fc=INK, ec="none", zorder=4); txt.add_patch(f); f.set_clip_path(u)
+        f = Rectangle((XC - rx, y - ho * ry), 2 * rx, (1 + ho) * ry, fc=INK, ec="none", zorder=4); txt.add_patch(f); f.set_clip_path(u)
         capped = abs(r.sds_patients) >= 8
-        txt.text(xc + 4.2, y, f"{'≤' if capped else ''}{100 * r.h:.0f}%", fontsize=8, fontweight="bold", va="center")
-    else: txt.text(xc + 4.2, y, "opposite", fontsize=7, va="center", color=INK2)
-    txt.text(X0 + 120, y, p_text(r.p), fontsize=7.5, va="center", ha="right")
-o.axvline(0, color=INK, lw=.6, zorder=4); o.axhline(n_same, color=MUTED, lw=.5, ls=(0, (3, 2))); txt.plot([X0, X0 + 37], [n_same] * 2, color=MUTED, lw=.5, ls=(0, (3, 2))); txt.plot([X0 + 85, X0 + 120], [n_same] * 2, color=MUTED, lw=.5, ls=(0, (3, 2)))
-o.set_xticks([-8, -4, 0, 4, 8], ["−8", "−4", "0", "4", "8"]); o.set_xlabel("Difference from the population (SD)")
-FW, FH = W2 / MM, fig.get_figheight() / MM
-def t_mm(x, y, s, **k): fig.text(x / FW, 1 - y / FH, s, **{**dict(fontsize=7, va="center", color=INK2), **k})
-t_mm(X0 + 91 + 2, 12, "Carrier effect,", ha="center"); t_mm(X0 + 91 + 2, 15, "patient = 100%", ha="center"); t_mm(X0 + 120, 15, "$\\it{P}$ (carriers)", ha="right")
-for x, w, hh, f, s in ((95, 6, 4.4, (LIGHT[-1], LIGHT[1]), "Patients"), (119, 6, 2.0, (FULL[-1], FULL[1]), "Carriers")):
-    for j in (0, 1): fig.patches.append(Rectangle(((x + j * w / 2) / FW, 1 - (13 + hh / 2) / FH), w / 2 / FW, hh / FH, transform=fig.transFigure, fc=f[j], ec="none"))
-    t_mm(x + w + 1.2, 13, s, color=INK, fontsize=7.5)
+        txt.text(XC + 3, y, f"{'≤' if capped else ''}{100 * r.h:.0f}%", fontsize=6.5, fontweight="bold", va="center")
+    else: txt.text(XC + 3, y, "opposite", fontsize=6, va="center", color=INK2)
+    txt.text(108.8, y, p_text(r.p), fontsize=6.5, va="center", ha="right")
+o.axvline(0, color=INK, lw=.5, zorder=4); o.axhline(n_same, color=MUTED, lw=.4, ls=(0, (3, 2)))
+for x0, x1 in ((74, 108.8),): txt.plot([x0, x1], [n_same] * 2, color=MUTED, lw=.4, ls=(0, (3, 2)))
+o.set_xticks([-8, -4, 0, 4, 8], ["−8", "−4", "0", "4", "8"]); o.set_xlabel("Difference from the population (SD)", labelpad=1.5)
+t_mm(XC + 2, 21.7, "Carrier effect,", ha="center"); t_mm(XC + 2, 24.2, "patient = 100%", ha="center"); t_mm(108.8, 24.2, "$\\it{P}$ (carriers)", ha="right")
+for x, w, hh, f, s in ((XO, 5, 3.4, (LIGHT[-1], LIGHT[1]), "Patients"), (XO + 18, 5, 1.6, (FULL[-1], FULL[1]), "Carriers")):
+    for j in (0, 1): fig.patches.append(Rectangle(((x + j * w / 2) / FW, 1 - (23 + hh / 2) / FH), w / 2 / FW, hh / FH, transform=fig.transFigure, fc=f[j], ec="none"))
+    t_mm(x + w + 1, 23, s, color=INK, fontsize=6.5)
+
+# ---------- C height to scale ----------
+YC = 82.2
+heading(fig, .5, YC, "C", "The typical effect is about 1%")
+h = np.sort(height_pairs.h.values * 100); med = np.median(h); dt, dp = 9.3 * height_pairs.b_het.median(), 9.3 * height_pairs.sds_patients.median()
+print(f"C: {len(h)} genes, median {med:.2f}%, carriers {dt:.2f} cm, patients {dp:.1f} cm, range {h.min():.1f} to {h.max():.1f}")
+c = axes_mm(fig, .5, YC + 2, 56, 25.5); c.set_xlim(0, 56); c.set_ylim(25.5, 0); c.set_axis_off(); CM = 12.5 / 168; GROUND = 22.6; X3 = (8, 25, 42)     # 168 cm = mean height, everything to scale
+top = GROUND - 168 * CM; c.plot([1, 55], [top, top], color=MUTED, lw=.5, ls=(0, (3, 2)), zorder=1)
+for x, d, f, nm in zip(X3, (0, dt, dp), (LIGHT_GREY, GREEN, INK), ("Noncarrier", "Carrier", "Patient")):
+    H = (168 + d) * CM; person(c, x, GROUND - H, H, f, zorder=2); c.text(x, 24.5, nm, fontsize=6.5, fontweight="bold", ha="center", va="center")
+c.text(X3[2] + 3, top + 3.8, "−36 cm", fontsize=6.5, fontweight="bold", va="center")
+LENS_X, LENS_Y, LENS_R, ENLARGE = X3[1], 3.9, 3.6, 40                                                        # lens, 40 times
+li = Circle((LENS_X, LENS_Y), LENS_R, fc=SURF, ec=INK, lw=.7, zorder=5); c.add_patch(li); y_t = LENS_Y - .9
+g_ = person(c, LENS_X, y_t - dt * CM * ENLARGE, (168 + dt) * CM * ENLARGE, GREEN, zorder=6); g_.set_clip_path(li)   # top of the head, truly enlarged 40 times
+q, = c.plot([LENS_X - LENS_R, LENS_X + LENS_R], [y_t, y_t], color=MUTED, lw=.6, ls=(0, (3, 2)), zorder=7); q.set_clip_path(li); c.add_patch(Circle((LENS_X, LENS_Y), LENS_R, fc="none", ec=INK, lw=.7, zorder=8))
+c.plot([LENS_X, LENS_X], [LENS_Y + LENS_R, top - .4], color=INK, lw=.5, zorder=4)
+c.text(LENS_X + LENS_R + 1, LENS_Y - 1.1, "−0.4 cm", fontsize=6.5, fontweight="bold", va="center"); c.text(LENS_X + LENS_R + 1, LENS_Y + 1.6, "40× enlarged", fontsize=6, va="center", color=INK2)
+e = axes_mm(fig, 63, YC + 13.5, 43, 2.6); e.set_xlim(-7, 103); e.set_ylim(-1, 1); e.set_yticks([]); e.spines["left"].set_visible(False)
+e.scatter(h, np.zeros(len(h)), s=6, color=GREEN, alpha=.45, lw=0, zorder=3, clip_on=False); e.scatter([100], [0], s=12, color=INK, zorder=3, clip_on=False)
+e.set_xticks([0, 50, 100], ["0", "50%", "100%"]); e.set_xlabel("Patient effect reached by carriers", labelpad=1.5)
+t_mm(84.5, YC + 10, "40 genes, median 1.2%, $\\it{P}$ = " + p_text(2.0111e-4), ha="center", color=INK)
 save(fig, "fig1")
